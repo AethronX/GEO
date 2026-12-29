@@ -49,13 +49,18 @@ pdftotext · pdftoppm · python-pptx · LibreOffice · Node 22 · Chromium/Playw
 1. Persistence (this file, structure, first push) ✅
 2. Course coverage map ✅
 3. Question bank from both practice collections (deduplicated, answered, explained) ✅ 222 items / 206 unique
-4. Master study guide + retrieval sheets (Priority 1 topics first)
-5. Mock exams 01–02 + answer keys
-6. Final revision sheet
-7. Adaptive engine (schemas + simple Leitner scheduler)
-8. Architecture, data model, roadmap (platform build deferred until after 2 Jan)
+4. Master study guide + retrieval sheets ✅
+5. Mock exams 01–02 + answer keys ✅
+6. Final revision sheet ✅
+7. Adaptive engine (Leitner CLI, attempt log, error categories) ✅
+8. Architecture, data model, roadmap ✅ (platform build deferred until after 2 Jan)
+
+## How to study with it
+- Read `exam-prep/MASTER_STUDY_GUIDE.md` → test yourself with `exam-prep/retrieval-sheets/` → practise `python3 adaptive-engine/quiz.py` (or `exam-prep/question-bank/QUESTIONS.md`) → mocks → `FINAL_REVISION.md` on exam morning.
 
 ## 7. Backup log
 | Milestone | Commit | Pushed |
 |---|---|---|
 | 1 Structure + status | d953ec2 | ✅ verified (`git ls-remote`) |
+| 2 Coverage map + question bank | 8695f35 | ✅ verified |
+| 3 Study guide + retrieval sheets | 8ce3871 | ✅ verified |
