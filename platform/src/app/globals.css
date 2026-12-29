@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import "@fontsource/tajawal/400.css";
+@import "@fontsource/tajawal/500.css";
+@import "@fontsource/tajawal/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/600.css";
+
+@theme {
+  --font-sans: "Inter", "Tajawal", system-ui, sans-serif;
+  --color-ink: #1f2a2e;
+  --color-muted: #64727a;
+  --color-line: #e3e6e3;
+  --color-paper: #f7f6f2;
+  --color-card: #ffffff;
+  --color-brand: #0f5c5c;
+  --color-brand-soft: #e4efed;
+  --color-amber: #b7791f;
+  --color-amber-soft: #fbf1e0;
+  --color-ok: #2f7d4f;
+  --color-ok-soft: #e5f2ea;
+  --color-bad: #b4433a;
+  --color-bad-soft: #f8e7e4;
+}
+html { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 3px solid #0f5c5c66; outline-offset: 2px; border-radius: 6px; }
+.prose-geo { font-size: 15.5px; }
+.prose-geo h2, .prose-geo h3 { color: var(--color-brand); font-weight: 700; margin: 1.6em 0 .5em; }
+.prose-geo h2 { font-size: 1.15rem; } .prose-geo h3 { font-size: 1.05rem; }
+.prose-geo p { margin: .55em 0; unicode-bidi: plaintext; }
+.prose-geo ul, .prose-geo ol { padding-inline-start: 1.4em; margin: .4em 0; }
+.prose-geo ul { list-style: disc; } .prose-geo ol { list-style: decimal; }
+.prose-geo li { margin: .25em 0; unicode-bidi: plaintext; }
+.prose-geo strong { color: #12393b; }
+.prose-geo table { width: 100%; border-collapse: collapse; margin: .9em 0; font-size: 13.5px; display: block; overflow-x: auto; }
+.prose-geo th { background: var(--color-brand-soft); text-align: start; }
+.prose-geo td, .prose-geo th { border: 1px solid var(--color-line); padding: .45em .65em; vertical-align: top; unicode-bidi: plaintext; }
+.prose-geo blockquote { background: var(--color-amber-soft); border-inline-start: 4px solid var(--color-amber); padding: .6em 1em; border-radius: 8px; margin: 1em 0; }
+.prose-geo hr { border-color: var(--color-line); margin: 1.5em 0; }
+.ltr { direction: ltr; unicode-bidi: isolate; }

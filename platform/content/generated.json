@@ -1,0 +1,838 @@
+[
+ {
+  "id": "G-08-M1",
+  "topic": 8,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match each volcano feature to its description.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 8",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "pairs": [
+   [
+    "Shield volcano",
+    "Broad, gentle slopes, basaltic"
+   ],
+   [
+    "Cinder cone",
+    "Small, steep, pyroclastic"
+   ],
+   [
+    "Composite volcano",
+    "Alternating lava and pyroclastic layers"
+   ],
+   [
+    "Caldera",
+    "Collapse depression > 1 km"
+   ],
+   [
+    "Volcanic neck",
+    "Solidified conduit exposed by erosion"
+   ]
+  ]
+ },
+ {
+  "id": "G-08-M2",
+  "topic": 8,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match each intrusive body to its description.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 8",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "pairs": [
+   [
+    "Dike",
+    "Tabular, cuts across layers"
+   ],
+   [
+    "Sill",
+    "Tabular, parallel to layers"
+   ],
+   [
+    "Laccolith",
+    "Lens that arches overlying beds"
+   ],
+   [
+    "Batholith",
+    "Pluton > 100 km²"
+   ]
+  ]
+ },
+ {
+  "id": "G-12-M1",
+  "topic": 12,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match each principle to its statement.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 12",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "pairs": [
+   [
+    "Superposition",
+    "Younger beds lie on top of older beds"
+   ],
+   [
+    "Original horizontality",
+    "Sediments are deposited horizontally"
+   ],
+   [
+    "Cross-cutting",
+    "A feature that cuts rocks is younger"
+   ],
+   [
+    "Inclusions",
+    "Fragments are older than the host rock"
+   ],
+   [
+    "Uniformitarianism",
+    "The present is the key to the past"
+   ]
+  ]
+ },
+ {
+  "id": "G-12-M2",
+  "topic": 12,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match each unconformity to its description.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 12",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "pairs": [
+   [
+    "Angular unconformity",
+    "Tilted beds below horizontal beds"
+   ],
+   [
+    "Disconformity",
+    "Parallel beds separated by an erosion surface"
+   ],
+   [
+    "Nonconformity",
+    "Sediment over igneous or metamorphic rock"
+   ]
+  ]
+ },
+ {
+  "id": "G-13-M1",
+  "topic": 13,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match each decay type to its effect on the nucleus.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 13",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "pairs": [
+   [
+    "Alpha",
+    "Atomic no. −2, mass no. −4"
+   ],
+   [
+    "Beta",
+    "Atomic no. +1, mass unchanged"
+   ],
+   [
+    "Electron capture",
+    "Atomic no. −1, mass unchanged"
+   ]
+  ]
+ },
+ {
+  "id": "G-02-M1",
+  "topic": 2,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match each boundary to its example.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 2",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "pairs": [
+   [
+    "Divergent (young ocean)",
+    "Red Sea"
+   ],
+   [
+    "Continent–continent collision",
+    "Himalaya"
+   ],
+   [
+    "Transform",
+    "San Andreas Fault"
+   ],
+   [
+    "Hot spot",
+    "Hawaii"
+   ]
+  ]
+ },
+ {
+  "id": "G-05-M1",
+  "topic": 5,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match each term to its meaning.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 5",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "pairs": [
+   [
+    "Focus",
+    "Point where rupture starts"
+   ],
+   [
+    "Epicenter",
+    "Surface point above the focus"
+   ],
+   [
+    "Richter",
+    "Largest wave amplitude"
+   ],
+   [
+    "Mercalli",
+    "Intensity / damage"
+   ]
+  ]
+ },
+ {
+  "id": "G-14-M1",
+  "topic": 14,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match each Oman unit to its description.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · general reference — verify against Topic 14 slides",
+  "dup_of": null,
+  "flags": "",
+  "conf": "medium",
+  "pairs": [
+   [
+    "Hajar Supergroup",
+    "Shallow-marine carbonate platform"
+   ],
+   [
+    "Hawasina",
+    "Deep-water sediments, radiolarian chert"
+   ],
+   [
+    "Semail",
+    "Obducted ophiolite"
+   ],
+   [
+    "Huqf Supergroup",
+    "Neoproterozoic sediments incl. Ara salt"
+   ]
+  ]
+ },
+ {
+  "id": "G-04-M1",
+  "topic": 4,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match each fault/structure to its stress.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 4",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "pairs": [
+   [
+    "Normal fault",
+    "Tension"
+   ],
+   [
+    "Reverse fault",
+    "Compression"
+   ],
+   [
+    "Strike-slip fault",
+    "Shear"
+   ],
+   [
+    "Graben",
+    "Down-dropped block between normal faults"
+   ]
+  ]
+ },
+ {
+  "id": "G-10-M1",
+  "topic": 10,
+  "type": "match",
+  "difficulty": 2,
+  "q": "Match parent rock to metamorphic rock.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 10",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "pairs": [
+   [
+    "Limestone",
+    "Marble"
+   ],
+   [
+    "Sandstone",
+    "Quartzite"
+   ],
+   [
+    "Shale (low grade)",
+    "Slate"
+   ],
+   [
+    "Shale (high grade)",
+    "Gneiss"
+   ]
+  ]
+ },
+ {
+  "id": "G-03-L1",
+  "topic": 3,
+  "type": "label",
+  "difficulty": 2,
+  "q": "Label Earth's internal layers.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 3",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "diagram": "earth-layers",
+  "markers": [
+   "Crust",
+   "Mantle",
+   "Outer core (liquid)",
+   "Inner core (solid)"
+  ]
+ },
+ {
+  "id": "G-08-L1",
+  "topic": 8,
+  "type": "label",
+  "difficulty": 2,
+  "q": "Label the parts of a composite volcano.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 8",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "diagram": "composite-volcano",
+  "markers": [
+   "Magma chamber",
+   "Conduit",
+   "Crater / vent",
+   "Pyroclastic layer",
+   "Lava flow layer"
+  ]
+ },
+ {
+  "id": "G-04-L1",
+  "topic": 4,
+  "type": "label",
+  "difficulty": 2,
+  "q": "Label the normal fault.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 4",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "diagram": "normal-fault",
+  "markers": [
+   "Hanging wall",
+   "Footwall",
+   "Fault plane"
+  ]
+ },
+ {
+  "id": "G-04-L2",
+  "topic": 4,
+  "type": "label",
+  "difficulty": 2,
+  "q": "Label the anticline.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 4",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "diagram": "anticline",
+  "markers": [
+   "Limb",
+   "Hinge / axis",
+   "Axial plane",
+   "Oldest bed (core)"
+  ]
+ },
+ {
+  "id": "G-14-L1",
+  "topic": 14,
+  "type": "label",
+  "difficulty": 2,
+  "q": "Label the ophiolite column (bottom → top).",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · general reference — verify against Topic 14 slides",
+  "dup_of": null,
+  "flags": "",
+  "conf": "medium",
+  "diagram": "ophiolite",
+  "markers": [
+   "Peridotite (mantle)",
+   "Moho",
+   "Gabbro",
+   "Sheeted dikes",
+   "Pillow basalt"
+  ]
+ },
+ {
+  "id": "G-02-L1",
+  "topic": 2,
+  "type": "label",
+  "difficulty": 2,
+  "q": "Label the convergent (ocean–continent) boundary.",
+  "options": [],
+  "answer": "",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 2",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "diagram": "subduction",
+  "markers": [
+   "Oceanic plate",
+   "Trench",
+   "Continental plate",
+   "Volcanic arc"
+  ]
+ },
+ {
+  "id": "G-04-D1",
+  "topic": 4,
+  "type": "draw",
+  "difficulty": 2,
+  "q": "Draw a normal fault and a reverse fault.",
+  "options": [],
+  "answer": "See rubric",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 4",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Inclined fault plane in both",
+   "Hanging wall correctly identified (block above plane)",
+   "Normal: hanging wall moved DOWN; arrows shown",
+   "Reverse: hanging wall moved UP; arrows shown",
+   "Stress named: tension / compression"
+  ]
+ },
+ {
+  "id": "G-04-D2",
+  "topic": 4,
+  "type": "draw",
+  "difficulty": 2,
+  "q": "Draw an anticline and a syncline.",
+  "options": [],
+  "answer": "See rubric",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 4",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Anticline arch / syncline trough",
+   "Limbs and hinge labelled",
+   "Axial plane drawn",
+   "Oldest beds in anticline core, youngest in syncline core"
+  ]
+ },
+ {
+  "id": "G-08-D1",
+  "topic": 8,
+  "type": "draw",
+  "difficulty": 2,
+  "q": "Draw shield, cinder cone and composite volcanoes side by side.",
+  "options": [],
+  "answer": "See rubric",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 8",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Shield: broad, gentle, largest",
+   "Cinder cone: small, steep",
+   "Composite: large, steep, layered",
+   "Each labelled with magma type"
+  ]
+ },
+ {
+  "id": "G-12-D1",
+  "topic": 12,
+  "type": "draw",
+  "difficulty": 2,
+  "q": "Draw the three types of unconformity.",
+  "options": [],
+  "answer": "See rubric",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 12",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Angular: tilted below, horizontal above",
+   "Disconformity: parallel beds, wavy erosion surface",
+   "Nonconformity: sediment over igneous/metamorphic",
+   "Erosion surface marked in each"
+  ]
+ },
+ {
+  "id": "G-02-D1",
+  "topic": 2,
+  "type": "draw",
+  "difficulty": 2,
+  "q": "Draw the three plate-boundary types with arrows.",
+  "options": [],
+  "answer": "See rubric",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 2",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Divergent: arrows apart + ridge",
+   "Convergent: arrows together + trench + arc",
+   "Transform: arrows side-by-side",
+   "Each labelled"
+  ]
+ },
+ {
+  "id": "G-14-D1",
+  "topic": 14,
+  "type": "draw",
+  "difficulty": 2,
+  "q": "Draw the ophiolite column and label each layer.",
+  "options": [],
+  "answer": "See rubric",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 14",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Peridotite at base",
+   "Moho between peridotite and gabbro",
+   "Gabbro → sheeted dikes → pillow basalt order",
+   "Sediment/chert on top"
+  ]
+ },
+ {
+  "id": "G-13-D1",
+  "topic": 13,
+  "type": "draw",
+  "difficulty": 2,
+  "q": "Sketch the radioactive decay curve.",
+  "options": [],
+  "answer": "See rubric",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 13",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Axes: % parent vs number of half-lives",
+   "Points 100, 50, 25, 12.5",
+   "Curve never reaches 0"
+  ]
+ },
+ {
+  "id": "G-08-S1",
+  "topic": 8,
+  "type": "short",
+  "difficulty": 2,
+  "q": "Why do felsic magmas erupt explosively?",
+  "options": [],
+  "answer": "High silica → high viscosity; gas cannot escape; pressure drop → gas expands violently → explosive pyroclastic eruption.",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 8",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "High silica / viscosity",
+   "Gas trapped",
+   "Expansion on pressure drop",
+   "Contrast with basaltic effusive"
+  ]
+ },
+ {
+  "id": "G-08-S2",
+  "topic": 8,
+  "type": "short",
+  "difficulty": 2,
+  "q": "How does a caldera form?",
+  "options": [],
+  "answer": "A large eruption empties the magma chamber; the unsupported summit collapses, forming a depression > 1 km.",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 8",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Large eruption",
+   "Chamber empties",
+   "Summit collapse",
+   "Size > 1 km"
+  ]
+ },
+ {
+  "id": "G-14-S1",
+  "topic": 14,
+  "type": "short",
+  "difficulty": 2,
+  "q": "Summarise the geological history of Oman from the Hajar Supergroup to the Hajar Mountains.",
+  "options": [],
+  "answer": "Neo-Tethys opens → Hajar carbonate platform on passive margin (Permian–Cretaceous); deep-water Hawasina offshore; Late Cretaceous obduction of Semail Ophiolite + Hawasina nappes; Tertiary carbonate cover; Oligocene–Miocene uplift of the Hajar Mountains.",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 14",
+  "dup_of": null,
+  "flags": "",
+  "conf": "medium",
+  "rubric": [
+   "Neo-Tethys / carbonate platform",
+   "Hawasina deep-water",
+   "Semail obduction, Late Cretaceous",
+   "Later uplift"
+  ]
+ },
+ {
+  "id": "G-13-S1",
+  "topic": 13,
+  "type": "short",
+  "difficulty": 2,
+  "q": "Why are sedimentary rocks not dated directly by radiometric methods, and how are they dated?",
+  "options": [],
+  "answer": "Their grains come from older rocks, so dates give source age. They are bracketed using datable igneous rocks (ash, lava, dikes) and relative-dating principles, or index fossils.",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 13",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Grains inherited from older rocks",
+   "Bracketing with igneous rocks",
+   "Relative dating / index fossils"
+  ]
+ },
+ {
+  "id": "G-13-S2",
+  "topic": 13,
+  "type": "short",
+  "difficulty": 2,
+  "q": "A rock has 25% parent and 75% daughter; t½ = 1.3 Ga. Find the age.",
+  "options": [],
+  "answer": "P = 25% = (½)² → n = 2; age = 2 × 1.3 = 2.6 Ga.",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 13",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "n = 2",
+   "Age = 2.6 billion years",
+   "Working shown"
+  ]
+ },
+ {
+  "id": "G-05-S1",
+  "topic": 5,
+  "type": "short",
+  "difficulty": 2,
+  "q": "How does the S-wave shadow zone show the outer core is liquid?",
+  "options": [],
+  "answer": "S-waves cannot travel through liquids; they are not recorded beyond ~103° from the epicentre, so a liquid layer (outer core) blocks them.",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 5",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "S-waves need solids",
+   "Absent beyond ~103°",
+   "Outer core liquid"
+  ]
+ },
+ {
+  "id": "G-12-S1",
+  "topic": 12,
+  "type": "short",
+  "difficulty": 2,
+  "q": "Beds 1–4 are tilted, eroded, covered by horizontal bed 5; a dike cuts all beds. Give the sequence.",
+  "options": [],
+  "answer": "Deposit 1–4 → tilting → erosion (angular unconformity) → deposit 5 → dike intrusion.",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 12",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Deposition first",
+   "Tilting before erosion",
+   "Angular unconformity named",
+   "Dike youngest"
+  ]
+ },
+ {
+  "id": "G-02-S1",
+  "topic": 2,
+  "type": "short",
+  "difficulty": 2,
+  "q": "Why is Earth's size not increasing despite sea-floor spreading?",
+  "options": [],
+  "answer": "Lithosphere created at ridges is balanced by lithosphere destroyed at subduction zones.",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 2",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Creation at ridges",
+   "Destruction at subduction zones",
+   "Balance"
+  ]
+ },
+ {
+  "id": "G-04-S1",
+  "topic": 4,
+  "type": "short",
+  "difficulty": 2,
+  "q": "Name four factors that control whether rocks deform brittlely or ductilely.",
+  "options": [],
+  "answer": "Temperature, confining pressure, rock type, time (strain rate).",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 4",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Temperature",
+   "Confining pressure",
+   "Rock type",
+   "Time"
+  ]
+ },
+ {
+  "id": "G-01-S1",
+  "topic": 1,
+  "type": "short",
+  "difficulty": 2,
+  "q": "Describe the nebular hypothesis.",
+  "options": [],
+  "answer": "A rotating cloud of gas and dust contracted, flattened into a disk, the Sun formed at the centre and planets accreted from planetesimals.",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 1",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Cloud of gas/dust",
+   "Contraction + rotation → disk",
+   "Sun at centre",
+   "Planets by accretion"
+  ]
+ },
+ {
+  "id": "G-03-S1",
+  "topic": 3,
+  "type": "short",
+  "difficulty": 2,
+  "q": "Compare continental and oceanic crust.",
+  "options": [],
+  "answer": "Continental: granitic, ~35–70 km, less dense (~2.7). Oceanic: basaltic, ~7 km, denser (~3.0).",
+  "why": "",
+  "trap": "",
+  "src": "Generated · based on Study Guide Topic 3",
+  "dup_of": null,
+  "flags": "",
+  "conf": "high",
+  "rubric": [
+   "Composition",
+   "Thickness",
+   "Density"
+  ]
+ }
+]
