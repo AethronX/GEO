@@ -64,3 +64,4 @@ pdftotext · pdftoppm · python-pptx · LibreOffice · Node 22 · Chromium/Playw
 | 1 Structure + status | d953ec2 | ✅ verified (`git ls-remote`) |
 | 2 Coverage map + question bank | 8695f35 | ✅ verified |
 | 3 Study guide + retrieval sheets | 8ce3871 | ✅ verified |
+| 4 Mocks + revision + engine + docs | 7494d15 | ✅ verified |
