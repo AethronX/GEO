@@ -6,6 +6,7 @@ export interface Question {
   id: string; topic: number; topic_title?: string; type: QType; difficulty: number; q: string; options: string[];
   answer: string; why: string; trap: string; src: string; flags: string; conf: 'high' | 'medium' | 'low'; origin: 'source' | 'generated';
   pairs?: [string, string][]; diagram?: string; markers?: string[]; rubric?: string[];
+  concept?: string; bloom?: string; family: string; review_status: 'ok' | 'needs_review'; review_note?: string;
 }
 export interface Topic { n: number; en: string; ar: string; sec: string; lab: string; status: 'slides' | 'lab' | 'reference'; slides: string | null; priority: number; lesson: string; }
 
@@ -25,5 +26,5 @@ export const STATUS_LABEL = {
 export const ERRORS: Record<string, string> = {
   knowledge_gap: 'فجوة معرفية', misunderstanding: 'فهم خاطئ', concept_confusion: 'خلط بين مفهومين',
   misread_question: 'قراءة خاطئة للسؤال', careless: 'خطأ سهو', diagram_interpretation: 'تفسير الرسم',
-  weak_memorization: 'حفظ ضعيف', uncertain: 'إجابة غير متأكد منها',
+  weak_memorization: 'حفظ ضعيف', uncertain: 'تخمين بثقة منخفضة', application_failure: 'فشل في التطبيق', hc_misconception: 'مفهوم خاطئ بثقة عالية', unclassified: 'غير مصنّف',
 };

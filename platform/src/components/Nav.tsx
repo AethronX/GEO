@@ -19,6 +19,7 @@ export default function Nav() {
           {items.map(x => <Link key={x.href} href={x.href} className={`rounded-lg px-3 py-1.5 text-sm ${active(x.href) ? 'bg-brand text-white' : 'text-muted hover:bg-brand-soft hover:text-ink'}`}>{x.t}</Link>)}
           <Link href="/mistakes" className={`rounded-lg px-3 py-1.5 text-sm ${active('/mistakes') ? 'bg-brand text-white' : 'text-muted hover:bg-brand-soft'}`}>أخطائي</Link>
         </nav>
+        {p !== '/login' && <form action="/auth/signout" method="post"><button className="rounded-lg px-2 py-1.5 text-xs text-muted hover:bg-bad-soft hover:text-bad">خروج</button></form>}
       </div>
     </header>
     <nav className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t border-line bg-card md:hidden" aria-label="التنقل">

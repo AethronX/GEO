@@ -1,13 +1,12 @@
-import { NextResponse } from 'next/server';
+import { route } from '@/lib/api';
 import { qById } from '@/lib/content';
 import { grade, record } from '@/lib/engine';
 export const dynamic = 'force-dynamic';
-export async function POST(req: Request) {
-  const b = await req.json(); const q = qById.get(b.qid);
-  if (!q) return NextResponse.json({ error: 'unknown question' }, { status: 404 });
-  const auto = grade(q, b.given);
-  // Auto-gradable answers are graded on the server; the student may override only a fill-in (spelling variants).
-  const correct = auto === null || (q.type === 'fill' && b.override) ? !!b.selfCorrect : auto;
-  const r = await record({ qid: b.qid, given: b.given, correct, seconds: b.seconds, confidence: b.confidence, error: b.error, mode: b.mode, examId: b.examId });
-  return NextResponse.json({ correct, ...r });
-}
+export const POST = route(async ({ sb }, b) => {
+  const q = qById.get(b.qid); if (!q) throw new Error('unknown question');
+  const g = grade(q, b.given);
+  // Server grades objective types; the student can only self-assess draw/short and accept a spelling variant on fill-ins.
+  const correct = g === null ? !!b.selfCorrect : g === 1 || (q.type === 'fill' && !!b.override);
+  let error = b.error as string | null; if (!correct && (b.confidence ?? 2) === 3 && (!error || error === 'unclassified')) error = 'hc_misconception';
+  return { correct, ...(await record(sb, { qid: b.qid, given: b.given, correct, seconds: b.seconds, confidence: b.confidence, error, mode: b.mode, examId: b.examId })) };
+});

@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import { overview } from '@/lib/stats';
+import { sbServer } from '@/lib/supabase/server';
 import { topics } from '@/lib/content';
 import { Card, Bar, Badge, Btn, Empty } from '@/components/ui';
 export const dynamic = 'force-dynamic';
 export default async function Home() {
-  const o = await overview();
+  const o = await overview(await sbServer());
   const days = Math.max(0, Math.ceil((o.examTs - Date.now()) / 86400000));
   return (<div className="space-y-5">
     <div className="flex flex-wrap items-end justify-between gap-3">
@@ -14,10 +15,10 @@ export default async function Home() {
     <div className="grid gap-4 md:grid-cols-3">
       <Card><p className="text-sm text-muted">الإتقان الكلي</p><b className="text-3xl">{o.overall}%</b><div className="mt-2"><Bar v={o.overall} /></div><p className="mt-2 text-xs text-muted">محسوب من صناديق التكرار المتباعد لكل الأسئلة</p></Card>
       <Card><p className="text-sm text-muted">مراجعات مستحقة</p><b className="text-3xl">{o.due}</b><p className="mt-2 text-xs text-muted">{o.attempts} محاولة · الدقة {o.acc === null ? '—' : o.acc + '%'}</p></Card>
-      <Card className="border-brand bg-brand-soft"><p className="text-sm text-brand">النشاط المقترح الآن</p><b className="mt-1 block">{o.next.t}</b><div className="mt-3"><Btn href={o.next.href}>ابدأ</Btn></div></Card>
+      <Card className="border-brand bg-brand-soft"><p className="text-sm text-brand">النشاط المقترح الآن</p><b className="mt-1 block">{o.next.t}</b><span className="text-xs text-brand">{o.next.why}</span><div className="mt-3"><Btn href={o.next.href}>ابدأ</Btn></div></Card>
     </div>
     <div className="grid gap-4 md:grid-cols-2">
-      <Card><h2 className="mb-3 font-bold">مهام اليوم</h2><ol className="space-y-2">{o.tasks.map((t, i) => <li key={i}><Link href={t.href} className="flex items-center gap-3 rounded-xl border border-line px-3 py-2.5 hover:bg-paper"><span className="grid h-6 w-6 place-items-center rounded-full bg-brand-soft text-xs font-bold text-brand">{i + 1}</span>{t.t}</Link></li>)}</ol></Card>
+      <Card><h2 className="mb-3 font-bold">مهام اليوم</h2><ol className="space-y-2">{o.tasks.map((t, i) => <li key={i}><Link href={t.href} className="flex items-center gap-3 rounded-xl border border-line px-3 py-2.5 hover:bg-paper"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-brand-soft text-xs font-bold text-brand">{i + 1}</span><span>{t.t}<span className="block text-xs text-muted">{t.why}</span></span></Link></li>)}</ol></Card>
       <Card><h2 className="mb-3 font-bold">أضعف المواضيع</h2>{o.weakest.length ? <ul className="space-y-3">{o.weakest.map(t => <li key={t.n}><Link href={`/practice?topics=${t.n}`} className="block"><div className="mb-1 flex justify-between text-sm"><span>{topics.find(x => x.n === t.n)!.ar}</span><span className="text-muted">{t.mastery}%</span></div><Bar v={t.mastery} tone="amber" /></Link></li>)}</ul> : <Empty>تظهر هنا بعد أول جلسة تدريب.</Empty>}</Card>
     </div>
     <Card><div className="mb-3 flex items-center justify-between"><h2 className="font-bold">التقدّم حسب الموضوع</h2><Link href="/course" className="text-sm text-brand">كل الدروس ←</Link></div>

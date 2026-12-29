@@ -1,9 +1,3 @@
-import { NextResponse } from 'next/server';
-import { db } from '@/lib/db';
+import { route } from '@/lib/api';
 export const dynamic = 'force-dynamic';
-export async function POST(req: Request) {
-  const { topic, score } = await req.json(); const d = await db();
-  await d.run('DELETE FROM lesson_progress WHERE topic = ?', [topic]);
-  await d.run('INSERT INTO lesson_progress (topic, read_ts, retrieval_score) VALUES (?,?,?)', [topic, Date.now(), score ?? null]);
-  return NextResponse.json({ ok: true });
-}
+export const POST = route(async ({ sb, user }, { topic }) => { const r = await sb.from('lesson_progress').upsert({ user_id: user.id, topic, read_at: new Date().toISOString() }); if (r.error) throw new Error(r.error.message); return { ok: true }; });
