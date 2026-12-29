@@ -65,3 +65,23 @@ pdftotext · pdftoppm · python-pptx · LibreOffice · Node 22 · Chromium/Playw
 | 2 Coverage map + question bank | 8695f35 | ✅ verified |
 | 3 Study guide + retrieval sheets | 8ce3871 | ✅ verified |
 | 4 Mocks + revision + engine + docs | 7494d15 | ✅ verified |
+
+## Milestone — Supabase backend + quality audit (2026-12-29)
+- **Database:** Supabase project `geology-intelligence` (ap-south-1), Postgres with RLS on all tables. Seeded with 1024 questions plus answer keys, 13 topics. Answer keys cannot be read by the client.
+- **Auth:** email/password (Supabase Auth). A profile is created automatically on signup.
+- **QA:** `platform/content/QA_REPORT.md`. 13 items are marked `needs_review` (kept, excluded from formal exams). 436 independent fact families. Bloom distribution is mostly *remember*, which is stated honestly.
+- **E2E (local app against the live Supabase DB, Playwright, iPhone 13 + desktop):** 11/11 PASS
+  - login
+  - lesson read
+  - practice
+  - immediate same-concept retest
+  - persistence after the browser context is closed and reopened
+  - analytics
+  - mistakes
+  - review queue
+  - exam with flag + autosave + submit + examiner report
+  - desktop
+  - no JS errors
+
+  DB check confirmed the rows were written and anonymous reads return 0. The test user was then deleted.
+- **Deployment: BLOCKED.** The Vercel connector returns 403 "You don't have permission to create the project" for team `434-s-projects1`. Next action (user): import `AethronX/GEO` in Vercel with Root Directory `platform` and set the env vars `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (publishable key only).
