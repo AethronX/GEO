@@ -1,0 +1,197 @@
+# topic|concept|difficulty|sentence with {answer}|distractor1;distractor2;distractor3   (distractor1 is used for the FALSE version)
+8|Volcano types|1|{Shield} volcanoes are broad, gently sloping cones built mainly of fluid basaltic lava.|Composite;Cinder cone;Stratovolcano
+8|Volcano types|1|{Composite volcanoes} are built of alternating layers of lava and pyroclastic material.|Shield volcanoes;Cinder cones;Fissure eruptions
+8|Volcano types|2|{Cinder cones} are small, steep volcanoes built mainly of loose pyroclastic fragments.|Shield volcanoes;Calderas;Batholiths
+8|Volcano types|2|Mauna Loa in Hawaii is an example of a {shield} volcano.|composite;cinder cone;caldera
+8|Volcano types|2|Mount St. Helens is an example of a {composite} volcano.|shield;cinder cone;fissure
+8|Volcano types|2|Parícutin in Mexico is a well-known example of a {cinder cone}.|shield volcano;caldera;batholith
+8|Volcano types|2|The average composition of large composite cones is similar to {andesite}.|basalt;peridotite;komatiite
+8|Viscosity|1|Increasing the silica content of magma {increases} its viscosity.|decreases;does not change;eliminates
+8|Viscosity|2|Raising the temperature of a magma {decreases} its viscosity.|increases;doubles;does not affect
+8|Viscosity|2|Of the common magmas, {rhyolitic} magma has the highest viscosity.|basaltic;andesitic;ultramafic
+8|Eruption style|2|Felsic, gas-rich magmas tend to produce {explosive} eruptions.|gentle effusive;quiet fissure;non-volcanic
+8|Volcanic gases|1|The most abundant gas released by volcanoes is {water vapour}.|carbon dioxide;sulfur dioxide;nitrogen
+8|Volcanic products|2|Pyroclastic fragments smaller than 2 mm are called {ash}.|lapilli;bombs;blocks
+8|Volcanic products|2|Pyroclastic fragments between 2 and 64 mm are called {lapilli}.|ash;bombs;dust
+8|Volcanic products|3|Pyroclasts larger than 64 mm ejected while still molten are called {bombs}.|blocks;lapilli;ash
+8|Lava types|2|Lava with a smooth, ropy surface is called {pahoehoe}.|aa;pillow lava;tephra
+8|Lava types|2|Lava with a rough, jagged, blocky surface is called {aa}.|pahoehoe;pillow lava;obsidian
+8|Lava types|2|Lava that erupts under water forms rounded {pillow lavas}.|aa flows;cinder cones;calderas
+8|Landforms|1|A volcanic depression larger than 1 km formed by summit collapse is a {caldera}.|crater;vent;volcanic neck
+8|Landforms|2|A {volcanic neck} is the solidified conduit left standing after erosion removes the cone.|caldera;sill;lahar
+8|Hazards|2|A volcanic mudflow is called a {lahar}.|nuée ardente;fumarole;pahoehoe
+8|Hazards|3|A hot, fast-moving cloud of gas and ash that flows down a volcano is a {pyroclastic flow}.|lahar;lava flow;fumarole
+8|Intrusive bodies|1|A tabular intrusion that cuts across existing layers is a {dike}.|sill;laccolith;batholith
+8|Intrusive bodies|1|A tabular intrusion parallel to the layering of host rock is a {sill}.|dike;volcanic neck;stock
+8|Intrusive bodies|2|A massive pluton with a surface exposure larger than 100 km² is a {batholith}.|stock;sill;dike
+8|Intrusive bodies|3|A lens-shaped intrusion that arches the overlying strata is a {laccolith}.|batholith;dike;volcanic neck
+8|Volcano distribution|2|Most composite volcanoes are located above {subduction zones}.|mid-ocean ridges;transform faults;continental interiors
+8|Volcano distribution|2|The chain of volcanoes encircling the Pacific Ocean is called the {Ring of Fire}.|Mid-Atlantic Ridge;Hawaiian chain;Zagros belt
+14|Tectonic setting|1|Oman lies on the {Arabian} Plate.|Eurasian;African;Indian
+14|Hajar Supergroup|2|The Hajar Supergroup consists mainly of shallow-marine {carbonate} rocks.|granitic;volcanic;evaporite
+14|Hajar Supergroup|3|The Hajar Supergroup was deposited on the passive margin of the {Neo-Tethys} Ocean.|Pacific;Atlantic;Iapetus
+14|Semail Ophiolite|2|The Semail Ophiolite was emplaced onto the Arabian margin during the {Late Cretaceous}.|Cambrian;Permian;Pleistocene
+14|Ophiolite|1|An ophiolite is a slice of {oceanic lithosphere} thrust onto a continent.|continental crust;inner core;sedimentary basin
+14|Ophiolite|2|The thrusting of oceanic lithosphere over continental crust is called {obduction}.|subduction;rifting;sea-floor spreading
+14|Ophiolite|2|In the ophiolite sequence, mantle peridotite lies directly {below} the gabbro.|above;inside the pillow lavas;on top of the chert
+14|Ophiolite|3|The uppermost igneous layer of an ophiolite consists of {pillow basalts}.|peridotites;gabbros;granites
+14|Hawasina|3|The Hawasina nappes consist mainly of {deep-water} sediments such as radiolarian chert.|shallow-reef;desert dune;glacial
+14|Huqf|3|The Ara salt of south Oman belongs to the {Huqf} Supergroup.|Hajar;Hawasina;Semail
+14|Collision zones|2|North of Musandam, Arabia collides with Eurasia along the {Zagros} fold-thrust belt.|Himalaya;Andes;Alps
+14|Ophiolite|2|Because of the Semail Ophiolite, the {Moho} can be seen at the surface in Oman.|inner core;outer core;Gutenberg discontinuity
+14|Mountains|2|The Hajar Mountains were uplifted mainly during the {Oligocene–Miocene}.|Precambrian;Cambrian;Jurassic
+14|Ophiolite|3|Parallel vertical basalt dikes in the middle of an ophiolite are called {sheeted dikes}.|pillow lavas;sills;laccoliths
+12|Superposition|1|In an undisturbed sequence, the {youngest} layer is at the top.|oldest;thickest;hardest
+12|Superposition|1|The principle of superposition was formulated by {Steno}.|Hutton;Wegener;Smith
+12|Original horizontality|1|The principle of {original horizontality} states that sediments are deposited in nearly horizontal layers.|superposition;inclusions;faunal succession
+12|Cross-cutting|1|A dike that cuts through sedimentary layers is {younger} than those layers.|older;the same age as;unrelated in age to
+12|Cross-cutting|2|A fault that displaces rock layers is {younger} than the layers it cuts.|older;the same age as;always Precambrian
+12|Inclusions|2|Rock fragments included in another rock are {older} than the host rock.|younger;the same age as;always igneous
+12|Faunal succession|2|The principle of faunal succession was established by {William Smith}.|James Hutton;Alfred Wegener;Charles Richter
+12|Index fossils|2|An ideal index fossil is geographically widespread and lived for a {short} time span.|long;unknown;continuous
+12|Uniformitarianism|1|The idea that "the present is the key to the past" is called {uniformitarianism}.|catastrophism;superposition;differentiation
+12|Uniformitarianism|2|Uniformitarianism is associated with {James Hutton}.|Nicolaus Steno;William Smith;Alfred Wegener
+12|Unconformities|2|Tilted rocks overlain by horizontal layers form an {angular unconformity}.|disconformity;nonconformity;conformity
+12|Unconformities|2|Sedimentary rocks lying on eroded igneous or metamorphic rock form a {nonconformity}.|disconformity;angular unconformity;conformity
+12|Unconformities|3|Parallel sedimentary layers separated by an erosion surface form a {disconformity}.|nonconformity;angular unconformity;fault
+12|Unconformities|2|An unconformity represents a gap in the rock record caused by {erosion or non-deposition}.|metamorphism only;faulting only;rapid deposition
+12|Correlation|2|Matching rock units of the same age in different places is called {correlation}.|superposition;differentiation;metasomatism
+12|Relative dating|1|Relative dating places events in {order} without assigning numerical ages.|exact years;half-lives;isotopes
+13|Isotopes|1|Atoms of the same element with different numbers of neutrons are called {isotopes}.|ions;polymorphs;minerals
+13|Half-life|1|The time required for half of the parent atoms to decay is the {half-life}.|decay constant;mean life;epoch
+13|Half-life calc|1|After one half-life, {50%} of the parent isotope remains.|25%;75%;0%
+13|Half-life calc|2|After two half-lives, {25%} of the parent isotope remains.|50%;12.5%;0%
+13|Half-life calc|2|After three half-lives, {12.5%} of the parent isotope remains.|25%;6.25%;33%
+13|Half-life calc|3|After four half-lives, {6.25%} of the parent isotope remains.|12.5%;3.125%;25%
+13|D/P ratio|3|A daughter-to-parent ratio of 3 indicates {two} half-lives have passed.|three;one;four
+13|D/P ratio|3|A daughter-to-parent ratio of 7 indicates {three} half-lives have passed.|seven;two;four
+13|Decay types|2|In alpha decay, the atomic number decreases by {2}.|1;4;0
+13|Decay types|2|In beta decay, the atomic number increases by {1}.|2;4;0
+13|Decay types|2|In electron capture, the mass number {stays the same}.|increases by 1;decreases by 4;doubles
+13|Carbon-14|1|The half-life of carbon-14 is about {5730} years.|1.3 billion;4.5 billion;50
+13|Carbon-14|2|Radiocarbon dating is used for {organic materials} younger than about 70,000 years.|Precambrian granites;meteorites;all igneous rocks
+13|U-Pb|2|Uranium-238 decays to {lead-206}.|argon-40;nitrogen-14;carbon-12
+13|K-Ar|2|Potassium-40 decays to {argon-40} and is useful for dating volcanic rocks.|lead-206;nitrogen-14;uranium-238
+13|Dating sedimentary rocks|3|Sedimentary rocks are usually dated by {bracketing} them between datable igneous rocks.|direct radiocarbon of the grains;measuring their thickness;their colour
+1|Earth age|1|The Earth is about {4.6 billion} years old.|4.6 million;10,000;13.8 billion
+1|Solar system|1|The solar system has {eight} planets.|nine;seven;ten
+1|Nebular hypothesis|1|The {nebular hypothesis} proposes that the solar system formed from a rotating cloud of gas and dust.|big crunch hypothesis;steady state theory;plate tectonic theory
+1|Nebular hypothesis|2|Planets grew by the collision and sticking together of planetesimals, a process called {accretion}.|differentiation;subduction;outgassing
+1|Planets|1|The terrestrial planets are {smaller and denser} than the Jovian planets.|larger and less dense;gaseous;icy and larger
+1|Planets|2|The largest planet in the solar system is {Jupiter}.|Saturn;Earth;Neptune
+1|Differentiation|2|Separation of the early Earth into core, mantle and crust by density is called {differentiation}.|accretion;weathering;metasomatism
+1|Atmosphere|2|Earth's early atmosphere formed mainly by volcanic {outgassing}.|photosynthesis;meteorite melting;tidal heating
+1|Atmosphere|2|Free oxygen accumulated in the atmosphere mainly through photosynthesis by {cyanobacteria}.|dinosaurs;volcanoes;lightning
+1|Geology branches|1|The study of Earth's materials and the processes acting on them is {physical geology}.|historical geology;astronomy;meteorology
+1|Geology branches|1|The study of Earth's origin and its development through time is {historical geology}.|physical geology;mineralogy;petrology
+1|Catastrophism|2|{Catastrophism} held that Earth's landscapes were shaped mainly by sudden, short-lived disasters.|Uniformitarianism;Superposition;Plate tectonics
+1|Scientific method|1|A well-tested and widely accepted explanation of observations is a scientific {theory}.|hypothesis;guess;law of superposition
+1|Earth systems|1|The Earth's spheres (geosphere, hydrosphere, atmosphere, biosphere) {interact} with one another.|never interact;are independent;exist only on Mars
+2|Continental drift|1|Continental drift was proposed by {Alfred Wegener}.|Charles Darwin;James Hutton;Charles Richter
+2|Continental drift|1|Wegener named the ancient supercontinent {Pangaea}.|Panthalassa;Gondwana Sea;Tethys
+2|Continental drift|2|The global ocean surrounding Pangaea was called {Panthalassa}.|Pangaea;Laurasia;Rodinia
+2|Continental drift|2|Pangaea began to break apart about {200 million} years ago.|100 million;20 million;2 billion
+2|Continental drift|2|Wegener's hypothesis was rejected mainly because he lacked a convincing {mechanism}.|fossil evidence;map of coastlines;rock evidence
+2|Evidence|2|Fossils of Mesosaurus found in South America and Africa support {continental drift}.|uniformitarianism;catastrophism;the nebular hypothesis
+2|Boundaries|1|At divergent boundaries, plates move {apart}.|together;past each other;downward only
+2|Boundaries|1|Ocean trenches form at {convergent} boundaries.|divergent;transform;passive
+2|Boundaries|1|The San Andreas Fault is a {transform} boundary.|divergent;convergent;subduction
+2|Boundaries|2|The Himalaya formed by collision of the Indian and {Eurasian} plates.|Pacific;African;Nazca
+2|Boundaries|2|The Red Sea is an example of a {young ocean} at a divergent boundary.|mature ocean;subduction zone;transform fault
+2|Boundaries|2|The East African Rift is an example of a {continental rift}.|mature ocean;subduction zone;hot spot chain
+2|Boundaries|2|At transform boundaries, lithosphere is {neither created nor destroyed}.|created;destroyed;doubled
+2|Sea-floor spreading|1|New oceanic crust is created at {mid-ocean ridges}.|trenches;transform faults;continental shields
+2|Sea-floor spreading|2|The age of oceanic crust {increases} with distance from the ridge.|decreases;stays constant;is random
+2|Evidence|2|Symmetric magnetic stripes parallel to ridges are evidence of {sea-floor spreading}.|continental collision;catastrophism;glaciation
+2|Hot spots|2|The Hawaiian Islands formed over a {hot spot}.|subduction zone;transform fault;continental rift
+2|Driving forces|2|Plate motion is driven mainly by mantle convection and {slab pull}.|tides;wind;the Moon's gravity
+2|Plates|1|The largest lithospheric plate is the {Pacific} plate.|Eurasian;African;Arabian
+3|Rock cycle|1|Igneous rocks form by the cooling and crystallization of {magma}.|sediment;soil;fossils
+3|Rock cycle|1|Sedimentary rocks form by compaction and cementation of {sediments}.|magma;lava;mantle rock
+3|Rock cycle|1|The breakdown of rock in place at Earth's surface is {weathering}.|erosion;deposition;metamorphism
+3|Earth layers|1|The boundary between the crust and the mantle is the {Moho}.|Gutenberg discontinuity;asthenosphere;outer core
+3|Earth layers|2|The boundary between the mantle and the core is the {Gutenberg} discontinuity.|Moho;Lehmann;Conrad
+3|Earth layers|1|The lithosphere consists of the crust and the {uppermost mantle}.|entire mantle;outer core;inner core
+3|Earth layers|2|The weak, plastic layer on which lithospheric plates move is the {asthenosphere}.|mesosphere;inner core;crust
+3|Earth layers|1|The outer core is {liquid}.|solid;gaseous;plastic
+3|Earth layers|2|The inner core is solid because of extremely high {pressure}.|temperature only;water content;silica content
+3|Earth layers|1|Earth's core is composed mainly of {iron} with some nickel.|silicon;aluminium;calcium
+3|Crust|2|Continental crust has a {granitic} composition.|basaltic;peridotitic;iron-nickel
+3|Crust|2|Oceanic crust has a {basaltic} composition.|granitic;limestone;iron
+3|Crust|2|Oceanic crust is about {7 km} thick.|70 km;700 km;0.7 km
+3|Crust|2|Continental crust is {less dense} than oceanic crust.|denser;equal in density to;liquid compared with
+4|Stress|1|Stress that squeezes rocks together is {compression}.|tension;shear;erosion
+4|Stress|1|Stress that pulls rocks apart is {tension}.|compression;shear;confining pressure
+4|Stress|2|Stress that slides rock masses past each other is {shear}.|tension;compression;uplift
+4|Faults|1|The block above an inclined fault plane is the {hanging wall}.|footwall;hinge;limb
+4|Faults|1|In a normal fault the hanging wall moves {down} relative to the footwall.|up;sideways only;not at all
+4|Faults|1|In a reverse fault the hanging wall moves {up} relative to the footwall.|down;sideways only;not at all
+4|Faults|2|Normal faults are produced by {tensional} stress.|compressional;shear;gravitational sorting
+4|Faults|2|A low-angle reverse fault is called a {thrust} fault.|normal;strike-slip;transform
+4|Faults|2|A fault with mainly horizontal movement is a {strike-slip} fault.|normal;reverse;thrust
+4|Faults|2|An uplifted block bounded by normal faults is a {horst}.|graben;syncline;basin
+4|Faults|2|A down-dropped block bounded by normal faults is a {graben}.|horst;anticline;dome
+4|Joints|1|Fractures along which no appreciable movement has occurred are {joints}.|faults;folds;foliations
+4|Folds|1|An upfolded arch of rock layers is an {anticline}.|syncline;basin;graben
+4|Folds|1|A downfolded trough of rock layers is a {syncline}.|anticline;dome;horst
+4|Folds|2|In an eroded anticline, the {oldest} rocks are found in the core.|youngest;softest;igneous
+4|Folds|3|A fold whose axial plane is nearly horizontal is a {recumbent} fold.|symmetrical;plunging;monocline
+5|Earthquake terms|1|The point within Earth where an earthquake rupture begins is the {focus}.|epicenter;seismograph;fault scarp
+5|Earthquake terms|1|The point on the surface directly above the focus is the {epicenter}.|hypocenter;fault plane;shadow zone
+5|Elastic rebound|2|The sudden release of stored strain as rocks snap back is explained by {elastic rebound}.|isostasy;differentiation;convection
+5|Seismic waves|1|The fastest seismic waves are {P waves}.|S waves;Love waves;Rayleigh waves
+5|Seismic waves|1|{S waves} cannot travel through liquids.|P waves;Compressional waves;Primary waves
+5|Seismic waves|2|Love and Rayleigh waves are {surface} waves.|body;compressional;primary
+5|Seismic waves|2|Surface waves usually cause the {most} damage during an earthquake.|least;no;only underwater
+5|Seismic waves|2|S waves shake particles {perpendicular} to the direction of wave travel.|parallel;in circles only;not at all
+5|Shadow zone|2|S waves are not recorded beyond about {103°} from the epicenter.|30°;180°;60°
+5|Magnitude|2|The Richter scale is based on the {amplitude} of the largest seismic wave.|damage caused;duration of shaking;number of aftershocks
+5|Magnitude|2|Each whole-number increase in magnitude corresponds to about {32 times} more energy.|2 times;10 times;1000 times
+5|Intensity|2|The {Mercalli} scale measures earthquake intensity based on damage.|Richter;Moment magnitude;Mohs
+5|Location|2|An epicenter is located using distances from at least {three} seismic stations.|one;two;ten
+5|Distribution|2|Deep-focus earthquakes occur at {convergent} plate boundaries.|divergent;transform;intraplate
+5|Tsunami|1|A large ocean wave generated by sea-floor displacement is a {tsunami}.|lahar;seiche;rip current
+6|Mineral definition|1|A mineral is naturally occurring, solid, generally inorganic, with an orderly {crystalline structure}.|liquid form;organic origin;glassy texture
+6|Crust elements|1|The most abundant element in Earth's crust is {oxygen}.|silicon;iron;aluminium
+6|Crust elements|2|The second most abundant element in Earth's crust is {silicon}.|carbon;oxygen;calcium
+6|Silicates|2|The silicon–oxygen tetrahedron is the building block of {silicate} minerals.|all;carbonate;oxide
+6|Properties|1|The colour of a mineral's powder is its {streak}.|luster;cleavage;hardness
+6|Properties|1|Resistance of a mineral to scratching is {hardness}.|cleavage;streak;luster
+6|Mohs scale|2|On the Mohs scale, quartz has a hardness of {7}.|5;9;3
+6|Mohs scale|2|The hardest mineral on the Mohs scale is {diamond}.|corundum;topaz;quartz
+6|Polymorphs|2|Diamond and graphite are {polymorphs} of carbon.|isotopes;ions;rocks
+6|Non-silicates|1|Calcite has the chemical formula {CaCO3}.|CaSO4;SiO2;Fe2O3
+6|Non-silicates|2|Hematite has a {red-brown} streak.|black;white;green
+6|Atoms|2|The atomic number of an element equals its number of {protons}.|neutrons;electrons shells;isotopes
+7|Texture|1|Large crystals surrounded by a fine-grained groundmass form a {porphyritic} texture.|aphanitic;vesicular;glassy
+7|Texture|1|Fine-grained igneous rocks with crystals too small to see are {aphanitic}.|phaneritic;pegmatitic;porphyritic
+7|Texture|2|Slow cooling deep underground produces {coarse-grained} igneous rocks.|fine-grained;glassy;vesicular
+7|Composition pairs|1|Basalt is the extrusive equivalent of {gabbro}.|granite;diorite;peridotite
+7|Composition pairs|1|Rhyolite is the extrusive equivalent of {granite}.|gabbro;diorite;peridotite
+7|Composition pairs|2|Andesite is the extrusive equivalent of {diorite}.|granite;gabbro;peridotite
+7|Bowen's series|2|The first mineral to crystallize from a cooling mafic magma is {olivine}.|quartz;muscovite;K-feldspar
+7|Bowen's series|2|The last mineral to crystallize in Bowen's reaction series is {quartz}.|olivine;pyroxene;Ca-plagioclase
+7|Melting|2|Adding water to hot mantle rock {lowers} its melting temperature.|raises;does not change;doubles
+7|Melting|3|Melting caused by a drop in pressure is called {decompression melting}.|flux melting;contact melting;frictional melting
+7|Composition|2|Granite is composed mainly of quartz and {potassium feldspar}.|olivine;pyroxene;calcite
+7|Composition|2|Gabbro is composed mainly of pyroxene and {calcium-rich plagioclase}.|quartz;muscovite;halite
+9|Classification|1|Detrital sedimentary rocks are classified mainly by {grain size}.|colour;fossil content;chemical formula
+9|Detrital rocks|1|A detrital rock made of rounded gravel-size clasts is a {conglomerate}.|breccia;shale;sandstone
+9|Detrital rocks|2|A detrital rock made of angular gravel-size clasts is a {breccia}.|conglomerate;siltstone;coal
+9|Detrital rocks|1|The finest-grained common detrital rock is {shale}.|sandstone;conglomerate;breccia
+9|Chemical rocks|2|Rock salt and gypsum are {evaporites}.|detrital rocks;metamorphic rocks;igneous rocks
+9|Chemical rocks|2|Limestone is composed mainly of the mineral {calcite}.|quartz;halite;feldspar
+9|Lithification|2|The process that turns loose sediment into rock is {lithification}.|weathering;metamorphism;differentiation
+9|Sorting|2|Sediment with grains of similar size is {well sorted}.|poorly sorted;angular;lithified
+9|Organic rocks|2|Coal forms from the accumulation of {plant remains}.|shells;volcanic ash;salt crystals
+9|Porosity|2|Permeability is the ability of a rock to {transmit fluids}.|store heat;resist erosion;reflect light
+10|Agents|1|Metamorphism occurs in the solid state without {melting}.|heat;pressure;fluids
+10|Contact|2|Contact metamorphism is caused mainly by high {temperature} near an intrusion.|pressure;erosion;weathering
+10|Contact|2|The zone of contact metamorphism around an intrusion is the {aureole}.|caldera;graben;batholith
+10|Grade|1|With increasing metamorphic grade, shale changes to slate, phyllite, schist and finally {gneiss}.|basalt;limestone;sandstone
+10|Foliation|2|{Quartzite} is a non-foliated metamorphic rock formed from sandstone.|Slate;Schist;Gneiss
+10|Foliation|1|Marble forms by metamorphism of {limestone}.|sandstone;shale;granite
+10|Foliation|2|Parallel alignment of platy minerals in metamorphic rocks is {foliation}.|lithification;cleavage of calcite;vesicularity
+10|Index minerals|3|Staurolite is an index mineral of {intermediate} metamorphic grade.|very low;no;igneous
+10|Index minerals|3|Sillimanite indicates {high}-grade metamorphism.|low;no;diagenetic
+10|Hydrothermal|3|Chemical alteration of rock by hot, ion-rich fluids is {metasomatism}.|lithification;weathering;accretion
