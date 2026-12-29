@@ -47,8 +47,8 @@ pdftotext · pdftoppm · python-pptx · LibreOffice · Node 22 · Chromium/Playw
 
 ## 6. Execution order
 1. Persistence (this file, structure, first push) ✅
-2. Course coverage map
-3. Question bank from both practice collections (deduplicated, answered, explained)
+2. Course coverage map ✅
+3. Question bank from both practice collections (deduplicated, answered, explained) ✅ 222 items / 206 unique
 4. Master study guide + retrieval sheets (Priority 1 topics first)
 5. Mock exams 01–02 + answer keys
 6. Final revision sheet
@@ -58,3 +58,4 @@ pdftotext · pdftoppm · python-pptx · LibreOffice · Node 22 · Chromium/Playw
 ## 7. Backup log
 | Milestone | Commit | Pushed |
 |---|---|---|
+| 1 Structure + status | d953ec2 | ✅ verified (`git ls-remote`) |
