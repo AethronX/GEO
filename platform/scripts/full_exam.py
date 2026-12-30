@@ -1,6 +1,6 @@
 """Builds MOCK_EXAM_03 (full, all topics, all 7 types, topic-tagged) as print HTML + key.
 Practice exam: styled after the supplied practice collections; NOT a prediction of the real paper."""
-import json, random, html, collections, pathlib
+import json, random, html, collections, pathlib, re
 random.seed(2027)
 Q = [q for q in json.load(open('content/questions.json')) if q['review_status'] == 'ok' and not q.get('dup_of')]
 D = json.load(open('/tmp/claude-0/s/547151505246/scratchpad/diag.json'))
@@ -25,6 +25,7 @@ match = [q for q in Q if q['type'] == 'match' and q['id'] in ('G-08-M1', 'G-14-M
 label = [q for q in Q if q['type'] == 'label']
 draw = [q for q in Q if q['type'] == 'draw' and q['id'] in ('G-08-D1', 'G-12-D1', 'G-13-D1', 'G-14-D1', 'G-04-D1')]
 short = [q for q in Q if q['type'] == 'short' and q['id'] in ('G-08-S1', 'G-14-S1', 'G-13-S1', 'G-12-S1', 'G-05-S1', 'G-02-S1', 'G-04-S1', 'G-03-S1', 'G-01-S1')]
+for _l in (mcq, tf, fill, match, label, draw, short): _l.sort(key=lambda q: q['topic'])   # group each section by topic
 tag = lambda q: f'<span class="t">T{q["topic"]}</span>'
 P, K = [], []; n = 0
 def sec(title, marks, note=''): P.append(f'<h2>{title} <small>({marks} marks)</small></h2>' + (f'<p class="note">{note}</p>' if note else ''))
@@ -80,6 +81,7 @@ H = [
  ('tf',1,"Meteorites are believed to have a composition similar to Earth's core.",None,'T','Note #14: formed from the same primordial material.','','notes'),
  ('fill',1,'Scientists know Earth has internal layers by studying ______ from earthquakes.',None,'seismic waves','They change speed/direction at layer boundaries.','','notes'),
 ]
+H.sort(key=lambda h: h[1])
 sec('Section H — Dr. Amani Style (real Quiz 1 Sp25 + her Chapter 1 notes)', sum(2 if h[0]=='tf' else 1 for h in H), 'T/F: if FALSE, correct it. ★ = item from the real Spring 2025 quiz.')
 for typ, t, qq, opts, ans, why, trap, srcx in H:
     n += 1; q = {'topic': t, 'type': typ, 'q': qq, 'options': opts or [], 'answer': ans, 'why': why, 'trap': trap, 'origin': 'source' if srcx == 'quiz' else 'generated', 'id': ('Quiz1-Sp25' if srcx == 'quiz' else 'DrAmani-Notes-Ch1')}
@@ -91,6 +93,16 @@ for typ, t, qq, opts, ans, why, trap, srcx in H:
     else:
         P.append(f'<div class="q">{tag(q)}<b>{n}.</b> {e(qq).replace("______", "<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>")}</div>'); K.append((n, q, e(ans) + f' — {e(why)}'))
 HM = sum(2 if h[0]=='tf' else 1 for h in H)
+TN = {t['n']: t['en'] for t in json.load(open('content/topics.json'))}
+_P, _cur = [], None
+for _x in P:
+    if _x.startswith('<h2>'): _cur = None
+    else:
+        _m = re.search(r'<span class="t">T(\d+)</span>', _x)
+        if _m and int(_m.group(1)) != _cur:
+            _cur = int(_m.group(1)); _P.append(f'<div class="tdiv">T{_cur} — {e(TN[_cur])}</div>')
+    _P.append(_x)
+P = _P
 
 total = HM + len(mcq) + len(tf) * 2 + len(fill) + sum(len(q['pairs']) for q in match) + sum(len(q['markers']) for q in label) + len(draw) * 4 + len(short) * 4
 cov = collections.Counter(q['topic'] for _, q, _ in K)
@@ -100,7 +112,7 @@ CSS = '''@page{size:A4;margin:16mm 15mm}body{font:11pt/1.45 Inter,Arial,sans-ser
 .m{width:100%;border-collapse:collapse;margin-top:4px}.m td{vertical-align:top;width:50%;padding:4px 8px;border:1px solid #e3e1da}.d svg{width:360px;display:block;margin:6px auto}
 .box{height:200px;border:1.5px dashed #9fb0ad;border-radius:8px;margin-top:6px}.lines{height:95px;background:repeating-linear-gradient(#fff 0 22px,#cfd6d4 22px 23px);margin-top:4px}
 .hd{display:flex;justify-content:space-between;border-bottom:2px solid #0f5c5c;padding-bottom:8px;margin-bottom:6px}.disc{background:#fdf1db;color:#7a4d00;padding:8px 10px;border-radius:6px;font-size:9.5pt}
-.k{margin:0 0 6px;break-inside:avoid;font-size:10pt}.k .w{color:#5d6b69;font-size:9pt}.k .tr{color:#b06d00;font-size:9pt}'''
+.tdiv{color:#0f5c5c;font-weight:700;font-size:10pt;border-bottom:1.5px solid #9fc7c3;margin:12px 0 7px;padding-bottom:2px;break-after:avoid}.k{margin:0 0 6px;break-inside:avoid;font-size:10pt}.k .w{color:#5d6b69;font-size:9pt}.k .tr{color:#b06d00;font-size:9pt}'''
 head = f'''<div class="hd"><div><h1>ERSC 2101 — Comprehensive Mock Final (Mock 03)</h1>Introduction to Geology I · Sultan Qaboos University</div><div style="text-align:right">Total: <b>{total} marks</b><br>{n} questions · Suggested time: 2 h 45 min<br>Name: ____________________</div></div>
 <p class="disc">Practice exam built from the course practice collections and the study guide. It is longer than the real paper on purpose. It is <b>not</b> a prediction of the actual exam. Each question shows its topic number (e.g. <b>T8</b>). Topics: ''' + ' · '.join(f'T{t}:{cov[t]}' for t in TOP) + '</p>'
 pathlib.Path('/home/user/GEO/exam-prep/mock-exams/MOCK_EXAM_03.html').write_text(f'<!DOCTYPE html><html><head><meta charset="utf-8"><title>Mock 03</title><style>{CSS}</style></head><body>{head}{"".join(P)}</body></html>')
