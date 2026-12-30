@@ -1,0 +1,5 @@
+const fs=require('fs');const {chromium}=require('playwright');
+const f=n=>fs.readFileSync('node_modules/@fontsource/'+n).toString('base64');
+const fonts=[['Tajawal','tajawal/files/tajawal-arabic-400-normal.woff2',400],['Tajawal','tajawal/files/tajawal-arabic-700-normal.woff2',700],['Inter','inter/files/inter-latin-400-normal.woff2',400],['Inter','inter/files/inter-latin-700-normal.woff2',700]].map(([n,p,w])=>'@font-face{font-family:'+n+';font-weight:'+w+';src:url(data:font/woff2;base64,'+f(p)+')}').join('');
+(async()=>{const b=await chromium.launch();const p=await b.newPage();const h=fs.readFileSync('../exam-prep/STUDY_PLAN_V2.html','utf8').replace('/*FONTS*/',fonts);
+await p.setContent(h,{waitUntil:'networkidle'});await p.pdf({path:'../exam-prep/STUDY_PLAN_V2.pdf',format:'A4',printBackground:true,displayHeaderFooter:true,headerTemplate:'<span></span>',footerTemplate:'<div style="font-size:8px;width:100%;text-align:center;color:#888"><span class=pageNumber></span> / <span class=totalPages></span></div>',margin:{top:'14mm',bottom:'15mm',left:'13mm',right:'13mm'}});await b.close()})()
