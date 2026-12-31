@@ -1,0 +1,6571 @@
+[
+ {
+  "id": "T7-04",
+  "topic": 7,
+  "type": "T/F",
+  "answer": "TRUE — porphyritic = two crystal sizes (phenocrysts in fine groundmass) = two-stage cooling",
+  "why": "Porphyritic: بلورات كبيرة (phenocrysts) داخل أرضية ناعمة (groundmass). تبرد الصهارة ببطء في العمق ثم بسرعة قرب السطح.",
+  "trap": "",
+  "verify": false,
+  "concept": "Porphyritic texture",
+  "pages": [
+   6,
+   12,
+   54,
+   90,
+   162,
+   174,
+   187,
+   189,
+   213,
+   229
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "ONL-A",
+   "ONL-B",
+   "QZ-MCQ",
+   "QZ2-SUM20",
+   "T1-2009"
+  ],
+  "occ": 10,
+  "nsrc": 7,
+  "fin": 2,
+  "score": 31.0,
+  "rank": 1,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 213,
+    "source": "ONL-A",
+    "text": "Porphyritic texture has two distinct crystal sizes. (T/F) → T"
+   },
+   {
+    "page": 229,
+    "source": "QZ2-SUM20",
+    "text": "(same, SUM20 Quiz 2)"
+   },
+   {
+    "page": 90,
+    "source": "FIN-2020",
+    "text": "Which processes create an igneous rock with porphyritic texture? → crystallized partly at depth, then magma moved to a shallower level"
+   },
+   {
+    "page": 187,
+    "source": "T1-2009",
+    "text": "Porphyritic texture indicates two stages of cooling. → T"
+   },
+   {
+    "page": 12,
+    "source": "QZ-MCQ",
+    "text": "Porphyritic texture = large crystals in a fine-grained matrix (quiz)"
+   },
+   {
+    "page": 174,
+    "source": "QZ-MCQ",
+    "text": "(copy)"
+   },
+   {
+    "page": 162,
+    "source": "ONL-B",
+    "text": "The fine-grained matrix of a porphyritic rock is called ___ → groundmass"
+   },
+   {
+    "page": 189,
+    "source": "T1-2009",
+    "text": "(same)"
+   },
+   {
+    "page": 54,
+    "source": "ONL-A",
+    "text": "Porphyritic texture composed of two distinctly different crystal sizes. (T/F) → T"
+   },
+   {
+    "page": 6,
+    "source": "FIN-W",
+    "text": "23. Porphyritic textures in igneous rocks result from crystallization of magmas due to a. low silica b. high dissolved gasses c. a two-stage process, first slow and then rapid cooling d. a two-stage process, first rapid and then slow cooling → c"
+   }
+  ]
+ },
+ {
+  "id": "T1-04",
+  "topic": 1,
+  "type": "T/F",
+  "answer": "FALSE — terrestrial (inner) planets are SMALLER and DENSER",
+  "why": "الكواكب الداخلية Mercury, Venus, Earth, Mars صخرية صغيرة كثيفة. الخارجية Jupiter, Saturn, Uranus, Neptune غازية كبيرة قليلة الكثافة.",
+  "trap": "heavier ≠ denser: Jupiter أثقل كتلة لكن الأرض أكثف.",
+  "verify": false,
+  "concept": "Terrestrial vs Jovian planets",
+  "pages": [
+   10,
+   159,
+   166,
+   176,
+   179,
+   193,
+   202,
+   246,
+   250
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "MID-C",
+   "ONL-B",
+   "QZ-B",
+   "QZ1-2004",
+   "QZ1-ORIGIN"
+  ],
+  "occ": 9,
+  "nsrc": 7,
+  "fin": 1,
+  "score": 28.0,
+  "rank": 2,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "Terrestrial (inner) planets are larger in size than Jovian (outer) planets. (T,F) → F"
+   },
+   {
+    "page": 176,
+    "source": "QZ1-ORIGIN",
+    "text": "Terrestrial (inner) planets are larger in size than Jovian (outer) planets. → F"
+   },
+   {
+    "page": 179,
+    "source": "QZ1-2004",
+    "text": "The Terrestrial planets are heavier than the Jovian planets. → F (they are denser, not more massive)"
+   },
+   {
+    "page": 202,
+    "source": "QZ-B",
+    "text": "Terrestrial planets are relatively small and dense. → T"
+   },
+   {
+    "page": 246,
+    "source": "QZ-B",
+    "text": "Terrestrial planets are relatively small and dense. → T (copy)"
+   },
+   {
+    "page": 250,
+    "source": "QZ1-ORIGIN",
+    "text": "Jovian planets are (inner, outer) planets of the solar system. → outer"
+   },
+   {
+    "page": 10,
+    "source": "FIN-W",
+    "text": "9.B) Study the following diagram, label the planets of the solar system, and indicate their two groups. Why they are grouped in this way? (6 points)"
+   },
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "___ is an example of Terrestrial planet. → Mercury / Venus / Earth / Mars"
+   },
+   {
+    "page": 166,
+    "source": "ONL-B",
+    "text": "Earth is one of the gas giant planets. (T/F) → F"
+   }
+  ]
+ },
+ {
+  "id": "T12-03",
+  "topic": 12,
+  "type": "MCQ",
+  "answer": "e) Both including fragments and superposition (relative dating principles)",
+  "why": "مبادئ التأريخ النسبي: superposition، original horizontality، lateral continuity، cross-cutting relationships، inclusions، faunal succession. Radioactivity = تأريخ مطلق.",
+  "trap": "",
+  "verify": false,
+  "concept": "Relative-dating principles",
+  "pages": [
+   5,
+   108,
+   149,
+   180,
+   190,
+   222,
+   223,
+   224
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-2020",
+   "FIN-W",
+   "ONL-A",
+   "QZ2",
+   "T1-2009"
+  ],
+  "occ": 9,
+  "nsrc": 6,
+  "fin": 2,
+  "score": 27.5,
+  "rank": 3,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 5,
+    "source": "FIN-W",
+    "text": "17. Which of the following is related to relative dating? a. Radioactivity b. Including fragments c. Superposition d. All of the above e. Both including fragments and superposition"
+   },
+   {
+    "page": 190,
+    "source": "T1-2009",
+    "text": "In undisturbed layers the oldest is at the bottom: principle of ___ → superposition"
+   },
+   {
+    "page": 149,
+    "source": "COLL",
+    "text": "(same, typed)"
+   },
+   {
+    "page": 108,
+    "source": "FIN-2020",
+    "text": "Included fragments in rocks are always older than the rock in which they occur. (T/F) → T"
+   },
+   {
+    "page": 222,
+    "source": "ONL-A",
+    "text": "The principle of Faunal Succession suggests that: a. None b. The succession of fossils determines the order and time of deposition c. The age of trilobites is a good indicator of age of index fossils d. not possible → b"
+   },
+   {
+    "page": 224,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 223,
+    "source": "ONL-A",
+    "text": "Included fragments in rocks are always older than the rock in which they occur. (T/F) → T"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "D- List 4 of the basic principles in geology → original horizontality, superposition, cross-cutting relationships, inclusions"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "Tongue stones were believed to have been put in rocks by devils, however, Steno was able to illustrate that these were actually: a. fossil shark teeth ... → a"
+   }
+  ]
+ },
+ {
+  "id": "T5-08",
+  "topic": 5,
+  "type": "T/F",
+  "answer": "FALSE — surface waves are slowest and arrive AFTER S ; L-waves travel along the surface (F)",
+  "why": "ترتيب الوصول: P ثم S ثم surface waves (L / Rayleigh). موجات السطح أبطأ وأكثر تدميرًا. Rayleigh: حركة إهليلجية تراجعية (retrograde).",
+  "trap": "جزء من العبارة صحيح (slowest) والآخر خاطئ (arrive before S).",
+  "verify": false,
+  "concept": "Seismic wave behaviour",
+  "pages": [
+   32,
+   64,
+   152,
+   158,
+   159,
+   160,
+   161,
+   171,
+   172,
+   173,
+   186,
+   201
+  ],
+  "srcs": [
+   "COLL",
+   "MID-A",
+   "MID-D",
+   "ONL-A",
+   "ONL-B",
+   "QZ-2007",
+   "T2-1999"
+  ],
+  "occ": 12,
+  "nsrc": 7,
+  "fin": 0,
+  "score": 27.0,
+  "rank": 4,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "Surface waves are the slowest seismic waves and are seen on a seismogram to arrive before secondary waves. → F"
+   },
+   {
+    "page": 201,
+    "source": "MID-D",
+    "text": "(same) → F"
+   },
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "L-waves travel through the body of the earth. → F"
+   },
+   {
+    "page": 173,
+    "source": "QZ-2007",
+    "text": "(same) → F"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "S-waves travel faster than P-waves. → F"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "(same) → F"
+   },
+   {
+    "page": 152,
+    "source": "COLL",
+    "text": "The slowest wave type is: a) Shear b) Compressional c) Surface waves d) None → c"
+   },
+   {
+    "page": 161,
+    "source": "COLL",
+    "text": "Rayleigh waves particle motion forms an elliptical retrograde motion. → T"
+   },
+   {
+    "page": 64,
+    "source": "T2-1999",
+    "text": "Maximum damage in earthquakes is caused by ___ waves → surface"
+   },
+   {
+    "page": 171,
+    "source": "ONL-B",
+    "text": "Body waves are seismic waves that: a. spread out from the focus in all directions ... (Arabic-UI)"
+   },
+   {
+    "page": 32,
+    "source": "ONL-A",
+    "text": "S-waves particle motion: a. one motion up and down vertical to propagation b. one motion side to side c. two motions d. none"
+   },
+   {
+    "page": 172,
+    "source": "ONL-B",
+    "text": "The S-waves comprised of: (same)"
+   }
+  ]
+ },
+ {
+  "id": "T10-02",
+  "topic": 10,
+  "type": "MCQ",
+  "answer": "Contact metamorphism → hornfels (non-foliated, in the aureole)",
+  "why": "Contact metamorphism: حرارة من صهارة متداخلة، والضغط قليل، فتتكون هالة (aureole) وصخر hornfels غير متورّق. Regional: حرارة + ضغط موجّه على مساحة واسعة، فتنتج صخور متورّقة.",
+  "trap": "",
+  "verify": false,
+  "concept": "Contact metamorphism",
+  "pages": [
+   46,
+   132,
+   140,
+   149,
+   162,
+   175,
+   181,
+   222,
+   224,
+   227
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-2020",
+   "MID-A",
+   "ONL-A",
+   "ONL-B",
+   "QZ-MCQ"
+  ],
+  "occ": 10,
+  "nsrc": 6,
+  "fin": 1,
+  "score": 25.5,
+  "rank": 5,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 140,
+    "source": "FIN-2020",
+    "text": "Hornfels forms by ___ metamorphism"
+   },
+   {
+    "page": 132,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 46,
+    "source": "ONL-A",
+    "text": "(same, online)"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "Hornfels forms during ___ metamorphism → contact"
+   },
+   {
+    "page": 227,
+    "source": "ONL-A",
+    "text": "Contact metamorphism with differential stress gives foliated rocks. (T/F) → F"
+   },
+   {
+    "page": 224,
+    "source": "ONL-A",
+    "text": "Shallow crustal rocks are metamorphosed because of? a. heat from deeply buried strata b. subducting earth block c. pressure from subsiding block d. heat from the rising magma → d"
+   },
+   {
+    "page": 222,
+    "source": "ONL-A",
+    "text": "Because contact metamorphism involves differential stress, the resulting metamorphic rocks are foliated. (T/F) → F"
+   },
+   {
+    "page": 149,
+    "source": "COLL",
+    "text": "metamorphic aureole (typed collection)"
+   },
+   {
+    "page": 175,
+    "source": "QZ-MCQ",
+    "text": "metamorphic aureole (quiz)"
+   },
+   {
+    "page": 162,
+    "source": "ONL-B",
+    "text": "Hornfels ... (fill, Arabic-UI exam)"
+   }
+  ]
+ },
+ {
+  "id": "T12-06",
+  "topic": 12,
+  "type": "MCQ",
+  "answer": "a) flat lying cherts + e) flat lying sandstones (sedimentary, parallel to beds above)",
+  "why": "Disconformity: سطح تعرية بين طبقات رسوبية متوازية. Angular unconformity: طبقات مائلة/مطوية تحت طبقات أفقية. Nonconformity: صخر ناري أو متحوّل تحت صخر رسوبي.",
+  "trap": "",
+  "verify": false,
+  "concept": "Unconformity types",
+  "pages": [
+   9,
+   11,
+   121,
+   122,
+   142,
+   180,
+   198,
+   218,
+   221,
+   227
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "MID-C",
+   "ONL-A",
+   "QZ2"
+  ],
+  "occ": 10,
+  "nsrc": 5,
+  "fin": 2,
+  "score": 25.0,
+  "rank": 6,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 221,
+    "source": "ONL-A",
+    "text": "The rocks beneath a disconformity can be — Select one or more: a. flat lying cherts b. dipping conglomerates c. metamorphic or igneous rocks d. dipping sandstones e. flat lying sandstones"
+   },
+   {
+    "page": 218,
+    "source": "ONL-A",
+    "text": "(same, reordered)"
+   },
+   {
+    "page": 227,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 121,
+    "source": "FIN-2020",
+    "text": "(same, Final 2020)"
+   },
+   {
+    "page": 122,
+    "source": "FIN-2020",
+    "text": "(same, other student)"
+   },
+   {
+    "page": 142,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 198,
+    "source": "MID-C",
+    "text": "Draw: Angular unconformity ; Nonconformity"
+   },
+   {
+    "page": 9,
+    "source": "FIN-W",
+    "text": "7.d What type of unconformity is represented by surface M?"
+   },
+   {
+    "page": 11,
+    "source": "FIN-W",
+    "text": "10.B) There is a major unconformity within Supersequence ___ and the type of the unconformity is ___"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "One of the following involves tilting of strata: a. Angular unconformity b. Paraconformity c. Disconformity d. Nonconformity → a"
+   }
+  ]
+ },
+ {
+  "id": "T3-08",
+  "topic": 3,
+  "type": "Diagram",
+  "answer": "Path B (igneous → sediments) = uplift, weathering & erosion, deposition ; Path A (sediments → sedimentary) = burial & lithification ; metamorphic → melt → igneous = cooling/crystallization",
+  "why": "دورة الصخور: igneous ← (weathering, erosion, deposition, lithification) ← sedimentary ← (heat & pressure) ← metamorphic ← (melting) ← magma ← (cooling/crystallization) ← igneous.",
+  "trap": "",
+  "verify": false,
+  "concept": "Rock cycle",
+  "pages": [
+   160,
+   164,
+   165,
+   179,
+   188,
+   193,
+   194,
+   196,
+   211,
+   216
+  ],
+  "srcs": [
+   "COLL",
+   "MID-C",
+   "ONL-A",
+   "ONL-B",
+   "QZ1-2004",
+   "T1-2009"
+  ],
+  "occ": 12,
+  "nsrc": 6,
+  "fin": 0,
+  "score": 24.0,
+  "rank": 7,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 164,
+    "source": "ONL-B",
+    "text": "Referring to the diagram above, path B is ... (rock-cycle diagram)"
+   },
+   {
+    "page": 165,
+    "source": "ONL-B",
+    "text": "Referring to the diagram above, path A is ..."
+   },
+   {
+    "page": 196,
+    "source": "MID-C",
+    "text": "A. Complete the following rock cycle (6 Points): Igneous rocks e.g. ___ ; 1 Weathering 2 ___ 3 ___ 4 Lithification ..."
+   },
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "The processes by which the various rock types can evolve and change over time is called the ___ → rock cycle"
+   },
+   {
+    "page": 216,
+    "source": "ONL-A",
+    "text": "The circle that involves the processes by which one rock changes to another is called the rock cycle. → T"
+   },
+   {
+    "page": 211,
+    "source": "ONL-A",
+    "text": "The rock cycle represents the continuous interactions between igneous, sedimentary and metamorphic ... → T"
+   },
+   {
+    "page": 194,
+    "source": "MID-C",
+    "text": "One of the three major categories of rock in the rock cycle is a. Granitic b. Sedimentary c. Ultramafic d. Basaltic → b"
+   },
+   {
+    "page": 179,
+    "source": "QZ1-2004",
+    "text": "Metamorphic and sedimentary rocks may be exposed, weathered and form new metamorphic rocks. → F (they form sediments → sedimentary)"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "A rock cycle describes how rocks get transformed and recycle. → T"
+   },
+   {
+    "page": 188,
+    "source": "T1-2009",
+    "text": "The rock cycle illustrates the origin of the three basic rock types ... → T"
+   },
+   {
+    "page": 164,
+    "source": "ONL-B",
+    "text": "Referring to the diagram above, path B is: a. deposition, lithification and crystallization b. uplift, weathering and erosion, deposition c. deposition, heat & pressure, weathering d. melting, crystallization, heat & pressure → b (official ✓)"
+   },
+   {
+    "page": 165,
+    "source": "ONL-B",
+    "text": "Referring to the diagram above, path A is: a. cooling and uplift b. weathering and deposition c. burial and lithification d. cooling and crystallization → c (official ✓)"
+   }
+  ]
+ },
+ {
+  "id": "T6-01",
+  "topic": 6,
+  "type": "MCQ",
+  "answer": "c) CaCO3",
+  "why": "Calcite = CaCO3 (كربونات الكالسيوم)، يفور مع HCl المخفف. Dolomite = CaMg(CO3)2. Gypsum = CaSO4·2H2O. Halite = NaCl.",
+  "trap": "كربونات (CO3) ≠ كبريتات (SO4). والـ dolomite فيه Mg.",
+  "verify": false,
+  "concept": "Mineral formulas",
+  "pages": [
+   131,
+   148,
+   162,
+   175,
+   189,
+   237
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-2020",
+   "ONL-B",
+   "QZ-MCQ",
+   "QZ2-SUM20",
+   "T1-2009"
+  ],
+  "occ": 6,
+  "nsrc": 6,
+  "fin": 1,
+  "score": 23.5,
+  "rank": 8,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 162,
+    "source": "ONL-B",
+    "text": "The mineral that reacts readily with hydrochloric acid producing visible bubbles of carbon dioxide gas is ___ → calcite"
+   },
+   {
+    "page": 189,
+    "source": "T1-2009",
+    "text": "The mineral that reacts readily with hydrochloric acid producing visible bubbles of carbon dioxide gas is ___ → calcite"
+   },
+   {
+    "page": 237,
+    "source": "QZ2-SUM20",
+    "text": "Calcium sulfate mineral with water is called gypsum. (T/F) → T"
+   },
+   {
+    "page": 131,
+    "source": "FIN-2020",
+    "text": "Which minerals contain magnesium (Mg)? Select one or more: Galena, Olivine, Calcite, Dolomite, Magnetite → Olivine, Dolomite"
+   },
+   {
+    "page": 148,
+    "source": "COLL",
+    "text": "The chemical formula of calcite: CaCO3 (typed collection MCQ)"
+   },
+   {
+    "page": 175,
+    "source": "QZ-MCQ",
+    "text": "Calcite formula (quiz, copy)"
+   }
+  ]
+ },
+ {
+  "id": "T13-01",
+  "topic": 13,
+  "type": "Calc",
+  "answer": "After n half-lives: remaining = (1/2)^n → 1 HL 50%, 2 HL 25%, 3 HL 12.5%, 4 HL 6.25%",
+  "why": "جدول عمر النصف: النسبة الباقية من الأم بعد n عمر نصف = (½)^n. والعمر = n × عمر النصف. ونسبة الابن إلى الأم = (2^n − 1) : 1، فمثلًا 1:7 تعني 3 أعمار نصف.",
+  "trap": "أرقام تتغير. انتبه: \"ratio 1:7\" يعني 1/8 باقٍ وليس 1/7.",
+  "verify": false,
+  "concept": "Half-life calculation",
+  "pages": [
+   3,
+   6,
+   13,
+   18,
+   84,
+   92,
+   195,
+   253,
+   254,
+   255
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "MID-C",
+   "ONL-A"
+  ],
+  "occ": 12,
+  "nsrc": 4,
+  "fin": 2,
+  "score": 23.0,
+  "rank": 9,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 3,
+    "source": "FIN-W",
+    "text": "Half-life 50,000 years; sample is 200,000 years old → fraction of parent left? → 1/16 (4 HL)"
+   },
+   {
+    "page": 254,
+    "source": "FIN-W",
+    "text": "(copy)"
+   },
+   {
+    "page": 6,
+    "source": "FIN-W",
+    "text": "Half-life 10,000 years; 12.5% parent left → age? → 30,000 years"
+   },
+   {
+    "page": 253,
+    "source": "FIN-W",
+    "text": "(copy)"
+   },
+   {
+    "page": 18,
+    "source": "ONL-A",
+    "text": "After 4 half-lives, % parent remaining? → 6.25%"
+   },
+   {
+    "page": 195,
+    "source": "MID-C",
+    "text": "Parent : daughter ratio 1 : 7, half-life 10,000 years → age? → 30,000 years"
+   },
+   {
+    "page": 84,
+    "source": "FIN-2020",
+    "text": "1000 atoms, half-life 50 years; after 200 years how many parent atoms remain? → 62.5 ≈ 62 atoms (4 HL)"
+   },
+   {
+    "page": 92,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 13,
+    "source": "ONL-A",
+    "text": "2 billion years old sample, half-life 2.2 BY → slightly less than 1 HL (≈53% left) (online)"
+   },
+   {
+    "page": 255,
+    "source": "ONL-A",
+    "text": "(copy)"
+   },
+   {
+    "page": 13,
+    "source": "ONL-A",
+    "text": "A rock was dated using Carbon-14 (half life = 5730 years). Percentage of parent atoms 12.5% → age? → 3 × 5730 = 17,190 years"
+   },
+   {
+    "page": 6,
+    "source": "FIN-W",
+    "text": "26. If a radioactive isotope has a half-life of 10,000 years and 12.5% of it remains, the mineral is? a. 10,000 b. 20,000 c. 30,000 d. 40,000 years → c"
+   }
+  ]
+ },
+ {
+  "id": "T10-05",
+  "topic": 10,
+  "type": "T/F",
+  "answer": "g223 FALSE (all four agents can act together) ; g221/g226 c) minerals + texture + possibly chemical ; g217 unstable ; g216 low→high grade ; g030 TRUE (stays solid)",
+  "why": "عوامل التحول: الحرارة (أهمها)، الضغط المحيط والموجّه، والسوائل النشطة كيميائيًا. التحول = تغيّر المعادن والنسيج (وأحيانًا التركيب) في الحالة الصلبة.",
+  "trap": "",
+  "verify": false,
+  "concept": "Agents of metamorphism",
+  "pages": [
+   6,
+   30,
+   149,
+   175,
+   185,
+   216,
+   217,
+   221,
+   223,
+   226
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "MID-A",
+   "ONL-A",
+   "QZ-MCQ"
+  ],
+  "occ": 10,
+  "nsrc": 5,
+  "fin": 1,
+  "score": 22.5,
+  "rank": 10,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 223,
+    "source": "ONL-A",
+    "text": "The agents of metamorphism include heat, pressure, differential stress and chemically active fluids. During metamorphism, rocks may be subjected to only three metamorphic agents simultaneously. (T/F) → F"
+   },
+   {
+    "page": 221,
+    "source": "ONL-A",
+    "text": "Metamorphism is the process where a. the rock might melt b. the rock change minerals and texture but not chemical composition c. the rock change minerals and texture and possibly chemical composition d. None → c"
+   },
+   {
+    "page": 226,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 217,
+    "source": "ONL-A",
+    "text": "Temperature plays a key role during metamorphism. When metamorphic rocks are heated, they eventually reach a temperature at which one or more minerals become chemically ___ a. Neutralized b. All c. Stable d. Unstable → d"
+   },
+   {
+    "page": 216,
+    "source": "ONL-A",
+    "text": "The mineral content in metamorphic rocks is ideally a change from a. high→medium b. high→low c. low grade to high grade d. medium→hydrothermal → c"
+   },
+   {
+    "page": 30,
+    "source": "ONL-A",
+    "text": "During metamorphism the rock must remain essentially solid. (T/F) → T"
+   },
+   {
+    "page": 149,
+    "source": "COLL",
+    "text": "regional metamorphism (typed collection)"
+   },
+   {
+    "page": 175,
+    "source": "QZ-MCQ",
+    "text": "regional metamorphism (quiz)"
+   },
+   {
+    "page": 185,
+    "source": "MID-A",
+    "text": "Define: Regional metamorphism (2 points)"
+   },
+   {
+    "page": 6,
+    "source": "FIN-W",
+    "text": "25. One of the following is not an agent of metamorphism: a. migrating solutions b. erosion c. heat d. pressure → b"
+   }
+  ]
+ },
+ {
+  "id": "T8-01",
+  "topic": 8,
+  "type": "MCQ",
+  "answer": "d) A shield volcano, produced by a non-viscous (basaltic) magma",
+  "why": "Shield volcano: منحدرات لطيفة، لابة بازلتية سائلة منخفضة السيليكا (Hawaii, Mauna Loa). Composite/strato: مخروط حاد، طبقات لابة ورماد، صهارة andesitic لزجة، ثورات متكررة. Cinder cone: صغير حاد من فتات pyroclastic.",
+  "trap": "",
+  "verify": false,
+  "concept": "Volcano types",
+  "pages": [
+   5,
+   6,
+   17,
+   56,
+   162,
+   187,
+   189,
+   214,
+   231,
+   234
+  ],
+  "srcs": [
+   "FIN-W",
+   "ONL-A",
+   "ONL-B",
+   "QZ2-SUM20",
+   "T1-2009"
+  ],
+  "occ": 10,
+  "nsrc": 5,
+  "fin": 1,
+  "score": 22.5,
+  "rank": 11,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 5,
+    "source": "FIN-W",
+    "text": "21. On the island of Mauna Loa, in Hawaii, you see a volcano with a topographic profile that looks like the following sketch: What kind of volcano would this be, and what kind of magma it produced? a. strato, viscous b. strato, non-viscous c. shield, viscous d. shield, non-viscous"
+   },
+   {
+    "page": 56,
+    "source": "ONL-A",
+    "text": "Shield volcano main composition → basaltic"
+   },
+   {
+    "page": 214,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 231,
+    "source": "QZ2-SUM20",
+    "text": "Shield volcanoes are pouring lava that has a. high viscosity b. low silica content c. high gas content d. low temperature → b"
+   },
+   {
+    "page": 187,
+    "source": "T1-2009",
+    "text": "Shield volcanoes are mafic. → T ; cinder cones are steep, built of pyroclastics → T"
+   },
+   {
+    "page": 234,
+    "source": "QZ2-SUM20",
+    "text": "Stratovolcanoes are produced by many repetitive eruptions. (T/F) → T"
+   },
+   {
+    "page": 162,
+    "source": "ONL-B",
+    "text": "A ___ volcano is built of alternating lava and pyroclastic layers. → composite"
+   },
+   {
+    "page": 189,
+    "source": "T1-2009",
+    "text": "(same) → composite (andesitic)"
+   },
+   {
+    "page": 17,
+    "source": "ONL-A",
+    "text": "What is the main composition in a shield type volcano? a. Intermediate b. Carbonates ... → basaltic"
+   },
+   {
+    "page": 6,
+    "source": "FIN-W",
+    "text": "24. Kilauea is one of the world's most famous a. shield volcano b. cinder cone c. flood basalt d. stratovolcano → a (student chose d: marked ✗)"
+   }
+  ]
+ },
+ {
+  "id": "T2-24",
+  "topic": 2,
+  "type": "T/F",
+  "answer": "TRUE (Hawaii over a hot spot); FALSE: transform faults run perpendicular to ridge segments",
+  "why": "Hawaii جزر بركانية بازلتية فوق نقطة ساخنة، وهو بركان داخل الصفيحة (intraplate). صدوع التحويل تقطع الحافة وتكون عمودية على محورها.",
+  "trap": "",
+  "verify": false,
+  "concept": "Hot spots & transform faults",
+  "pages": [
+   64,
+   78,
+   133,
+   160,
+   186,
+   209,
+   216
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-2020",
+   "MID-A",
+   "ONL-A",
+   "T2-1999"
+  ],
+  "occ": 9,
+  "nsrc": 5,
+  "fin": 1,
+  "score": 22.0,
+  "rank": 12,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "The Hawaiian Islands formed on top of a hot spot. → T"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "(same) → T"
+   },
+   {
+    "page": 216,
+    "source": "ONL-A",
+    "text": "Hawaii Island is made mainly of ___ a. Granite b. Salts c. Andesite d. Basalt → d"
+   },
+   {
+    "page": 78,
+    "source": "FIN-2020",
+    "text": "The transform faults are running parallel to divergent centres. (T/F) → F"
+   },
+   {
+    "page": 133,
+    "source": "FIN-2020",
+    "text": "(same, other student) → F"
+   },
+   {
+    "page": 209,
+    "source": "T2-1999",
+    "text": "(Q10) What is meant by intraplate volcanism? Give an example. (3+1 points)"
+   },
+   {
+    "page": 64,
+    "source": "T2-1999",
+    "text": "Intraplate volcanoes are caused by ___ → hot spots / mantle plumes"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "Transform plate boundaries are places where shear stresses dominate. → T"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "(same) → T"
+   }
+  ]
+ },
+ {
+  "id": "T2-22",
+  "topic": 2,
+  "type": "Fill",
+  "answer": "sea-floor spreading ; divergent boundaries / mid-ocean ridges ; convection currents",
+  "why": "آلية بناء القشرة عند الحافة = sea-floor spreading. والمحرك المقترح للصفائح = تيارات الحمل في الوشاح (convection currents)، مع ridge push و slab pull.",
+  "trap": "",
+  "verify": false,
+  "concept": "Sea-floor spreading",
+  "pages": [
+   2,
+   160,
+   163,
+   180,
+   181,
+   186
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "MID-A",
+   "ONL-B",
+   "QZ2"
+  ],
+  "occ": 8,
+  "nsrc": 5,
+  "fin": 1,
+  "score": 21.5,
+  "rank": 13,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 2,
+    "source": "FIN-W",
+    "text": "The mechanism responsible for creating the crust at the mid-ocean ridge is referred to as ___"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "Sea floor spreading is the mechanism by which new oceanic crust was created in the Atlantic Ocean. → T"
+   },
+   {
+    "page": 163,
+    "source": "ONL-B",
+    "text": "New oceanic crust forms at ___"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "New oceanic crust forms at ___"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "The driving mechanism for plate movements is ___ currents. → convection"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "The regions where oceanic crust is being consumed are called subduction zones. → T"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "Old oceanic crust is destroyed along subduction zones. → T"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "(same) → T"
+   }
+  ]
+ },
+ {
+  "id": "T10-04",
+  "topic": 10,
+  "type": "MCQ",
+  "answer": "Foliation = parallel alignment of platy minerals (micas) due to differential stress",
+  "why": "Foliation: ترتيب متوازٍ للمعادن الصفائحية (mica) عموديًا على الضغط الموجّه. أنواعه: slaty cleavage (slate)، schistosity (schist، بلورات mica مرئية)، gneissic banding (gneiss، أشرطة فاتحة وداكنة بانفصال المعادن).",
+  "trap": "schistosity (medium-high grade, mica مرئي) ≠ gneissic banding (high grade، انفصال المعادن في أشرطة).",
+  "verify": true,
+  "concept": "Foliation types",
+  "pages": [
+   10,
+   87,
+   91,
+   127,
+   183,
+   184,
+   216,
+   224
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "MID-A",
+   "ONL-A"
+  ],
+  "occ": 8,
+  "nsrc": 4,
+  "fin": 2,
+  "score": 21.0,
+  "rank": 14,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 183,
+    "source": "MID-A",
+    "text": "Parallel alignment of mica minerals is termed → foliation"
+   },
+   {
+    "page": 10,
+    "source": "FIN-W",
+    "text": "9.A) Define the metamorphic foliation, and explain how it develops. (4 Points) — student answer about weathering marked ✗"
+   },
+   {
+    "page": 184,
+    "source": "MID-A",
+    "text": "Matching: light & dark bands → gneiss ; porphyroblast → garnet schist"
+   },
+   {
+    "page": 127,
+    "source": "FIN-2020",
+    "text": "Schistosity is ... a. high-grade, segregation b. ... d. planar or layered structure evident"
+   },
+   {
+    "page": 87,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 91,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 216,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 224,
+    "source": "ONL-A",
+    "text": "(same)"
+   }
+  ]
+ },
+ {
+  "id": "T2-07",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "Pacific plate",
+  "why": "أكبر صفيحة اليوم = Pacific (محيطية بالكامل تقريبًا). الصفيحة العربية من الصفائح الصغيرة.",
+  "trap": "عبارة \"largest and fastest\": الجزء الأول صحيح؛ الثاني يحتاج تأكيد من شرائح الدكتورة.",
+  "verify": false,
+  "concept": "Largest plate",
+  "pages": [
+   94,
+   116,
+   158,
+   173,
+   181,
+   247
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-2020",
+   "MID-A",
+   "MID-D",
+   "QZ-2007"
+  ],
+  "occ": 6,
+  "nsrc": 5,
+  "fin": 1,
+  "score": 20.5,
+  "rank": 15,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 94,
+    "source": "FIN-2020",
+    "text": "The largest today's plate is the ___ Plate. a. African b. Arabian c. Eurasian d. Pacific"
+   },
+   {
+    "page": 116,
+    "source": "FIN-2020",
+    "text": "(same, other student) a. Eurasian b. Pacific c. African d. Arabian"
+   },
+   {
+    "page": 173,
+    "source": "QZ-2007",
+    "text": "The largest tectonic plate is known as ___"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "The largest lithospheric plate is ___ plate."
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "The pacific plate is the largest and fastest moving plate. (T,F)"
+   },
+   {
+    "page": 247,
+    "source": "MID-D",
+    "text": "The Pacific plate is the largest and ... (copy)"
+   }
+  ]
+ },
+ {
+  "id": "T3-04",
+  "topic": 3,
+  "type": "MCQ",
+  "answer": "B) 40–70 km (continental) ; oceanic ≈ 7 km ; oceanic crust is NOT enriched in K, Na, Si",
+  "why": "القشرة القارية سميكة (≈35–70 km) وأقل كثافة، وتركيبها granitic (felsic). القشرة المحيطية رقيقة (≈7 km) وأكثف، وتركيبها basaltic (mafic).",
+  "trap": "نصف العبارة صحيح والنصف الآخر خاطئ (thicker ✓ لكن denser ✗).",
+  "verify": false,
+  "concept": "Crust types",
+  "pages": [
+   149,
+   151,
+   154,
+   159,
+   164,
+   179,
+   180,
+   190,
+   244
+  ],
+  "srcs": [
+   "COLL",
+   "ONL-B",
+   "QZ1-2004",
+   "QZ2",
+   "T1-2009"
+  ],
+  "occ": 11,
+  "nsrc": 5,
+  "fin": 0,
+  "score": 20.5,
+  "rank": 16,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 149,
+    "source": "COLL",
+    "text": "The approximate thickness of the continental crust is about ..."
+   },
+   {
+    "page": 190,
+    "source": "T1-2009",
+    "text": "The approximate thickness of the continental crust is about A. 2-5 km B. 40-70 km C. 100-200 km D. 2000-3000 km"
+   },
+   {
+    "page": 151,
+    "source": "COLL",
+    "text": "Which statement about the crust is NOT true: a) thinnest layer b) thickest under mountains c) Oceanic crust is enriched in K, Na, Si ... → c"
+   },
+   {
+    "page": 244,
+    "source": "COLL",
+    "text": "(copy)"
+   },
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "Continental crust is thicker and denser than the oceanic crust. → F (thicker but LESS dense)"
+   },
+   {
+    "page": 179,
+    "source": "QZ1-2004",
+    "text": "The oceanic crust is thin, heavy and composed mainly of Granite. → F (basalt)"
+   },
+   {
+    "page": 179,
+    "source": "QZ1-2004",
+    "text": "The continental crust is composed mainly of darker elements. → F"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "The average continental elevation is ___"
+   },
+   {
+    "page": 154,
+    "source": "COLL",
+    "text": "Does lithosphere have thickness of? (≈100 km)"
+   },
+   {
+    "page": 164,
+    "source": "ONL-B",
+    "text": "The ___ is the thinnest layer of the Earth: a. Mesosphere b. Crust c. Asthenosphere d. Outer core e. Inner core → b (official ✓)"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "Complete: The deepest point in ocean is ___ km (Mariana trench) ; highest point on land ___ km (Everest) ; average continental elevation ___"
+   }
+  ]
+ },
+ {
+  "id": "T3-05",
+  "topic": 3,
+  "type": "T/F",
+  "answer": "TRUE — temperature & density (& pressure) increase with depth ; geotherm & geothermal gradient TRUE",
+  "why": "Geotherm = تغيّر درجة الحرارة مع العمق، وميله = geothermal gradient. الكثافة والحرارة والضغط تزداد مع العمق.",
+  "trap": "",
+  "verify": false,
+  "concept": "Interior gradients",
+  "pages": [
+   1,
+   159,
+   163,
+   165,
+   181,
+   191
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "MID-A",
+   "ONL-B",
+   "PETM-2006"
+  ],
+  "occ": 6,
+  "nsrc": 5,
+  "fin": 1,
+  "score": 20.5,
+  "rank": 17,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "Earth's interior is characterized by a gradual increase in temperature and density with depth. → T"
+   },
+   {
+    "page": 191,
+    "source": "PETM-2006",
+    "text": "(same, PETM 2006)"
+   },
+   {
+    "page": 163,
+    "source": "ONL-B",
+    "text": "Going from earth's surface to interior, density and temperature will ___ → increase"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "(same) → increase"
+   },
+   {
+    "page": 1,
+    "source": "FIN-W",
+    "text": "The change in temperature with depth is known as geotherm, and the slope of the geotherm is called the geothermal gradient. → T"
+   },
+   {
+    "page": 165,
+    "source": "ONL-B",
+    "text": "Density and temperature increase from: a. outer core to inner core b. upper to lower mantle c. crust to inner core d. all of above e. none → d (official ✓)"
+   }
+  ]
+ },
+ {
+  "id": "T5-07",
+  "topic": 5,
+  "type": "Fill",
+  "answer": "focus (hypocenter) ; epicenter = point on surface above focus",
+  "why": "Focus: نقطة بدء الكسر داخل الأرض. Epicenter: النقطة فوقها مباشرة على السطح. الطاقة تنطلق من البؤرة وليس من المركز السطحي.",
+  "trap": "استبدال focus بـ epicenter.",
+  "verify": false,
+  "concept": "Focus vs epicenter",
+  "pages": [
+   114,
+   159,
+   173,
+   181,
+   200
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-2020",
+   "MID-A",
+   "QZ-2007",
+   "T2-1999"
+  ],
+  "occ": 5,
+  "nsrc": 5,
+  "fin": 1,
+  "score": 20.0,
+  "rank": 18,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 114,
+    "source": "FIN-2020",
+    "text": "The ___ is the point at which earthquake is generated. → focus"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "The point of the first release of energy that causes an earthquake is called ___ whereas its equivalent point on the earth's surface is called ___"
+   },
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "During an earthquake energy is released from the epicenter point. → F"
+   },
+   {
+    "page": 173,
+    "source": "QZ-2007",
+    "text": "(same) → F"
+   },
+   {
+    "page": 200,
+    "source": "T2-1999",
+    "text": "Draw a figure with labels showing different earthquake parameters as discussed in the class. (4 Points)"
+   }
+  ]
+ },
+ {
+  "id": "T5-04",
+  "topic": 5,
+  "type": "T/F",
+  "answer": "TRUE (intensity = damage-based, Mercalli)",
+  "why": "Intensity (Modified Mercalli) تعتمد على الضرر والشعور في مكان معيّن. Magnitude (Richter) = الطاقة، رقم واحد للزلزال.",
+  "trap": "",
+  "verify": false,
+  "concept": "Intensity vs magnitude",
+  "pages": [
+   3,
+   68,
+   165,
+   172,
+   219,
+   222
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "ONL-A",
+   "ONL-B"
+  ],
+  "occ": 6,
+  "nsrc": 4,
+  "fin": 2,
+  "score": 20.0,
+  "rank": 19,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 68,
+    "source": "FIN-2020",
+    "text": "The scale of earthquake intensity uses observed property damage to estimate the amount of ground shaking at a particular location. (T/F)"
+   },
+   {
+    "page": 172,
+    "source": "ONL-B",
+    "text": "(same, Arabic-UI exam)"
+   },
+   {
+    "page": 222,
+    "source": "ONL-A",
+    "text": "(same, SUM20)"
+   },
+   {
+    "page": 3,
+    "source": "FIN-W",
+    "text": "The degree of earthquake shaking at a given locale based on the amount of damage is a measurement referred to as a. intensity b. displacement c. stress d. magnitude → a"
+   },
+   {
+    "page": 219,
+    "source": "ONL-A",
+    "text": "The amount of damage to human-made structures attributable to the vibrations depends on several factors, including (select more): a. duration of vibrations b. intensity c. nature of the material on which structures rest d. building materials and construction practices e. the structure age → a, b, c, d"
+   },
+   {
+    "page": 165,
+    "source": "ONL-B",
+    "text": "While magnitude of an earthquake can describe the size of an earthquake, the intensity of an earthquake will vary depending on where you are. (T/F) → T (official ✓)"
+   }
+  ]
+ },
+ {
+  "id": "T3-01",
+  "topic": 3,
+  "type": "MCQ",
+  "answer": "c) permits plate motion ; located in the upper mantle",
+  "why": "Asthenosphere: طبقة ضعيفة لدنة في الوشاح العلوي، تسمح بحركة الصفائح فوقها، وتنقل موجات P. Lithosphere = القشرة + أعلى الوشاح، وهي صلبة وهشة.",
+  "trap": "",
+  "verify": false,
+  "concept": "Lithosphere vs asthenosphere",
+  "pages": [
+   56,
+   150,
+   153,
+   161,
+   166,
+   168,
+   180,
+   183,
+   214
+  ],
+  "srcs": [
+   "COLL",
+   "MID-A",
+   "ONL-A",
+   "ONL-B",
+   "QZ2"
+  ],
+  "occ": 9,
+  "nsrc": 5,
+  "fin": 0,
+  "score": 19.5,
+  "rank": 20,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 150,
+    "source": "COLL",
+    "text": "The asthenosphere a) does not transmit P-waves b) occurs only near subduction zones c) permits plates motion d) is a layer of great strength within the mantle"
+   },
+   {
+    "page": 183,
+    "source": "MID-A",
+    "text": "The asthenosphere ___ (same options; student chose b — marked wrong)"
+   },
+   {
+    "page": 153,
+    "source": "COLL",
+    "text": "The asthenosphere is located a) within the crust b) in the upper mantle c) between mantle and outer core d) at the Moho e) within the outer core → b"
+   },
+   {
+    "page": 168,
+    "source": "ONL-B",
+    "text": "The asthenosphere is mainly comprised of: ... (Arabic-UI exam)"
+   },
+   {
+    "page": 166,
+    "source": "ONL-B",
+    "text": "The crust and part of the upper mantle can be called: a. asthenosphere b. lithosphere c. mantle → b"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "The lithosphere comprises the crust and ___ → upper mantle"
+   },
+   {
+    "page": 56,
+    "source": "ONL-A",
+    "text": "Brittle (cool and rigid) rock can be found in the crust, while ductile (hot and weak) rocks can be found in the asthenosphere. → T"
+   },
+   {
+    "page": 214,
+    "source": "ONL-A",
+    "text": "(same) → T"
+   },
+   {
+    "page": 161,
+    "source": "COLL",
+    "text": "The lithosphere has a brittle behavior. → T"
+   }
+  ]
+ },
+ {
+  "id": "T6-03",
+  "topic": 6,
+  "type": "MCQ",
+  "answer": "cleavage = tendency to break along planes of weak bonding ; hardness = resistance to scratching (Mohs)",
+  "why": "Cleavage: انكسار على مستويات ضعيفة ملساء. Fracture: انكسار غير منتظم (quartz = conchoidal). Hardness: مقاومة الخدش (Mohs 1 talc … 10 diamond). Streak: لون المسحوق. Luster: لمعان.",
+  "trap": "color أقل الخواص موثوقية، والـ streak أوثق منه.",
+  "verify": false,
+  "concept": "Physical properties",
+  "pages": [
+   12,
+   19,
+   157,
+   162,
+   174,
+   188,
+   189
+  ],
+  "srcs": [
+   "COLL",
+   "ONL-A",
+   "ONL-B",
+   "QZ-MCQ",
+   "T1-2009"
+  ],
+  "occ": 8,
+  "nsrc": 5,
+  "fin": 0,
+  "score": 19.0,
+  "rank": 21,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 12,
+    "source": "QZ-MCQ",
+    "text": "Cleavage is the tendency of a mineral to a) break along planes of weak bonding ..."
+   },
+   {
+    "page": 174,
+    "source": "QZ-MCQ",
+    "text": "(copy)"
+   },
+   {
+    "page": 162,
+    "source": "ONL-B",
+    "text": "The resistance of a mineral to scratching is called ___ → hardness"
+   },
+   {
+    "page": 189,
+    "source": "T1-2009",
+    "text": "(same) → hardness"
+   },
+   {
+    "page": 189,
+    "source": "T1-2009",
+    "text": "Matching (6 pts): diamond → hardest; gold → high specific gravity / metallic luster; ..."
+   },
+   {
+    "page": 19,
+    "source": "ONL-A",
+    "text": "Streak is ... (online)"
+   },
+   {
+    "page": 157,
+    "source": "COLL",
+    "text": "Cleavage ... (typed T/F)"
+   },
+   {
+    "page": 188,
+    "source": "T1-2009",
+    "text": "Cleavage ... (T/F)"
+   }
+  ]
+ },
+ {
+  "id": "T3-03",
+  "topic": 3,
+  "type": "MCQ",
+  "answer": "b) mantle and crust",
+  "why": "Moho = الحد بين القشرة والوشاح. Gutenberg = الحد بين الوشاح واللب الخارجي (~2900 km). Lehmann = بين اللب الخارجي والداخلي.",
+  "trap": "g222: \"Moho scale\" — Moho اسمه discontinuity وليس scale، فالكلمة مقصودة لتجعل العبارة خاطئة غالبًا.",
+  "verify": true,
+  "concept": "Discontinuities",
+  "pages": [
+   152,
+   180,
+   204,
+   210,
+   219,
+   250
+  ],
+  "srcs": [
+   "COLL",
+   "ONL-A",
+   "QZ-B",
+   "QZ1-ORIGIN",
+   "QZ2"
+  ],
+  "occ": 7,
+  "nsrc": 5,
+  "fin": 0,
+  "score": 18.5,
+  "rank": 22,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 152,
+    "source": "COLL",
+    "text": "The Moho is the boundary between: a) core and mantle b) mantle and crust c) mantle and outer core d) outer core and inner core"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "The discontinuity between the crust and mantle is known as ___ → Moho"
+   },
+   {
+    "page": 219,
+    "source": "ONL-A",
+    "text": "The boundary separating the crust from the underlying mantle is known as Moho scale. (T/F)"
+   },
+   {
+    "page": 204,
+    "source": "QZ-B",
+    "text": "The Gutenberg discontinuity separates between: a) oceanic–continental crust b) mantle–core c) inner–outer core d) crust–upper mantle → b"
+   },
+   {
+    "page": 210,
+    "source": "ONL-A",
+    "text": "The boundary between the lower mantle and outer core at depth of about a. 700 km b. 5100 km c. 100 km d. 2900 km → d"
+   },
+   {
+    "page": 250,
+    "source": "QZ1-ORIGIN",
+    "text": "The bottom of the mantle is 2900 km deep. (Yes/No) → Yes"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "The discontinuity between the crust and mantle is known as ___ → Moho"
+   }
+  ]
+ },
+ {
+  "id": "T4-01",
+  "topic": 4,
+  "type": "Fill",
+  "answer": "normal (hanging wall moves DOWN) ; reverse = hanging wall UP ; horsts & grabens bounded by normal faults",
+  "why": "Normal fault (شد tension): الـ hanging wall ينزل. Reverse/thrust (ضغط compression): الـ hanging wall يصعد. Horst = كتلة مرتفعة، و graben = منخفضة، وكلاهما بين صدوع عادية.",
+  "trap": "",
+  "verify": false,
+  "concept": "Fault types",
+  "pages": [
+   3,
+   158,
+   193,
+   201
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "MID-C",
+   "MID-D"
+  ],
+  "occ": 7,
+  "nsrc": 4,
+  "fin": 1,
+  "score": 18.0,
+  "rank": 23,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "A(n) ___ fault is one in which the rock above the fault plane moves downward relative to the rock below. → normal"
+   },
+   {
+    "page": 3,
+    "source": "FIN-W",
+    "text": "When the rock above the fault plane moves up relative to the rock below, a ___ fault a. Normal b. strike-slip c. transform d. reverse → d"
+   },
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "Horsts and grabens are bounded by ___ faults. → normal"
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "An elevated block bounded by extensional faults is known as horst. → T"
+   },
+   {
+    "page": 201,
+    "source": "MID-D",
+    "text": "(same) → T"
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "The block above the fault plane is known as hanging wall. → T"
+   },
+   {
+    "page": 201,
+    "source": "MID-D",
+    "text": "(same) → T"
+   }
+  ]
+ },
+ {
+  "id": "T5-05",
+  "topic": 5,
+  "type": "MCQ",
+  "answer": "d) No (direct P or S) waves ; P-wave shadow zone = 103°–142° (103°–180° = FALSE)",
+  "why": "منطقة ظل P: من 103° إلى 142° (لأن اللب السائل يكسر الموجات). منطقة ظل S: من 103° إلى 180° (لأن S لا تمر في السائل). محطة عند 140° لا تسجل P ولا S.",
+  "trap": "خلط مدى ظل P (103–142) ومدى ظل S (103–180).",
+  "verify": true,
+  "concept": "Shadow zones",
+  "pages": [
+   4,
+   158,
+   160,
+   161,
+   184,
+   186,
+   201
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "MID-A",
+   "MID-D"
+  ],
+  "occ": 7,
+  "nsrc": 4,
+  "fin": 1,
+  "score": 18.0,
+  "rank": 24,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 4,
+    "source": "FIN-W",
+    "text": "16. If a seismic recording station is in the 103° to 142° shadow zone of a particular earthquake, which waves will be recorded from the earthquake: a. Only P-waves b. Only S-waves c. Both d. No waves"
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "The P-wave shadow zone range in between 103° and 180°. → F"
+   },
+   {
+    "page": 201,
+    "source": "MID-D",
+    "text": "(same) → F"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "If a seismic recording station is in the 140° S-wave shadow zone of an earthquake, both P-waves and S-waves will not be recorded. → T"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "(same)"
+   },
+   {
+    "page": 184,
+    "source": "MID-A",
+    "text": "A. What is a seismic \"S-Wave Shadow Zone\"? What does it tell us about the Earth's internal composition? (3 Points) → outer core is liquid"
+   },
+   {
+    "page": 161,
+    "source": "COLL",
+    "text": "S-waves can propagate in the outer core and mantle. → F"
+   }
+  ]
+ },
+ {
+  "id": "T7-05",
+  "topic": 7,
+  "type": "T/F",
+  "answer": "TRUE (aphanitic = crystals too small to see) ; phaneritic = visible (granite, gabbro)",
+  "why": "Aphanitic: ناعم الحبيبات (تبريد سريع، بركاني). Phaneritic: خشن الحبيبات (تبريد بطيء، جوفي). Glassy: بلا بلورات (obsidian). Vesicular: فقاعات (pumice, scoria).",
+  "trap": "diorite (خشن) ↔ andesite (ناعم): نفس التركيب، ونسيج مختلف.",
+  "verify": false,
+  "concept": "Igneous textures & pairs",
+  "pages": [
+   48,
+   50,
+   53,
+   55,
+   62,
+   162,
+   187,
+   189,
+   210,
+   213,
+   214,
+   230
+  ],
+  "srcs": [
+   "ONL-A",
+   "ONL-B",
+   "QZ2-SUM20",
+   "T1-2009"
+  ],
+  "occ": 12,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 18.0,
+  "rank": 25,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 214,
+    "source": "ONL-A",
+    "text": "Aphanitic texture: crystals are too small to be seen without a microscope. (T/F)"
+   },
+   {
+    "page": 187,
+    "source": "T1-2009",
+    "text": "Granite and gabbro have phaneritic texture. → T"
+   },
+   {
+    "page": 230,
+    "source": "QZ2-SUM20",
+    "text": "Intermediate aphanitic rock is diorite. (T/F) → F (andesite; diorite is phaneritic)"
+   },
+   {
+    "page": 162,
+    "source": "ONL-B",
+    "text": "Basalt is the fine-grained equivalent of ___ → gabbro"
+   },
+   {
+    "page": 189,
+    "source": "T1-2009",
+    "text": "(same) → gabbro"
+   },
+   {
+    "page": 210,
+    "source": "ONL-A",
+    "text": "Cooling of intermediate composition lava produces andesite. (T/F) → T"
+   },
+   {
+    "page": 50,
+    "source": "ONL-A",
+    "text": "(same, online)"
+   },
+   {
+    "page": 213,
+    "source": "ONL-A",
+    "text": "Which pairs of intrusive and extrusive rocks have the same chemical composition? a. granite & andesite b. gabbro & basalt c. diorite & basalt d. gabbro & granite → b"
+   },
+   {
+    "page": 48,
+    "source": "ONL-A",
+    "text": "Pairs with same composition — Select one or more: a. granite and rhyolite b. gabbro and basalt c. diorite and basalt ... → a, b"
+   },
+   {
+    "page": 53,
+    "source": "ONL-A",
+    "text": "(same, online)"
+   },
+   {
+    "page": 62,
+    "source": "T1-2009",
+    "text": "Which igneous rocks exhibit phaneritic texture? → granite, gabbro"
+   },
+   {
+    "page": 55,
+    "source": "ONL-A",
+    "text": "Aphanitic texture ... (online, copy)"
+   }
+  ]
+ },
+ {
+  "id": "T7-02",
+  "topic": 7,
+  "type": "MCQ",
+  "answer": "Granite (felsic: highest quartz) ; basalt/gabbro lowest",
+  "why": "كمية الكوارتز والسيليكا تزيد هكذا: ultramafic (peridotite) < mafic (basalt/gabbro) < intermediate (andesite/diorite) < felsic (rhyolite/granite).",
+  "trap": "",
+  "verify": false,
+  "concept": "Composition series",
+  "pages": [
+   6,
+   52,
+   56,
+   58,
+   102,
+   211,
+   214,
+   215
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "ONL-A"
+  ],
+  "occ": 8,
+  "nsrc": 3,
+  "fin": 2,
+  "score": 18.0,
+  "rank": 26,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 52,
+    "source": "ONL-A",
+    "text": "Which of the following rocks has the highest content of quartz? a. Basalt b. Granite c. Andesite d. Peridotite"
+   },
+   {
+    "page": 102,
+    "source": "FIN-2020",
+    "text": "(same, Final 2020)"
+   },
+   {
+    "page": 211,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 56,
+    "source": "ONL-A",
+    "text": "Three rocks A, B, C crystallized at 1200, 900 and 750 °C; correct order of silica content from low to high → A-B-C"
+   },
+   {
+    "page": 214,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 58,
+    "source": "ONL-A",
+    "text": "Obsidian glass is generally ___ in composition → felsic"
+   },
+   {
+    "page": 215,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 6,
+    "source": "FIN-W",
+    "text": "Q4.A) Complete the table with the magma types and the MOST COMMON igneous rocks they produce (9 points): silica 45–55% / 55–65% / >65% → magma type, volcanic rock, plutonic rock"
+   }
+  ]
+ },
+ {
+  "id": "T12-07",
+  "topic": 12,
+  "type": "MCQ",
+  "answer": "c) Index fossils (widespread, abundant, short time span, easily identified)",
+  "why": "Index fossil: انتشار جغرافي واسع، وفرة، عمر قصير، وسهل التمييز. تستخدم للمضاهاة (correlation).",
+  "trap": "",
+  "verify": false,
+  "concept": "Index fossils",
+  "pages": [
+   5,
+   157,
+   159,
+   177,
+   218,
+   253
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "ONL-A",
+   "QZ1-ORIGIN"
+  ],
+  "occ": 6,
+  "nsrc": 4,
+  "fin": 1,
+  "score": 17.5,
+  "rank": 27,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 5,
+    "source": "FIN-W",
+    "text": "19. ___ provides an important method of dating and matching rocks of the same age. They are wide spread geographically and limited to a short span of geologic time. a. Angular unconformities b. Inclusions c. Index fossils d. Igneous rocks"
+   },
+   {
+    "page": 253,
+    "source": "FIN-W",
+    "text": "(copy)"
+   },
+   {
+    "page": 218,
+    "source": "ONL-A",
+    "text": "Index fossils are — Select one or more: a. distinctive or easily recognizable b. abundant c. very rare d. widespread geographically e. limited to a short span of geologic time → a, b, d, e"
+   },
+   {
+    "page": 157,
+    "source": "COLL",
+    "text": "index fossil (typed T/F)"
+   },
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "index fossil (typed)"
+   },
+   {
+    "page": 177,
+    "source": "QZ1-ORIGIN",
+    "text": "index fossil (quiz)"
+   }
+  ]
+ },
+ {
+  "id": "T2-21",
+  "topic": 2,
+  "type": "T/F",
+  "answer": "Pangaea split ~200 Ma (100 Ma = F); Panthalassa = ocean (F); Earth size constant (F); area created = destroyed (T)",
+  "why": "Pangaea بدأت تتفكك قبل حوالي 200 مليون سنة. Panthalassa هو المحيط العالمي الذي أحاط بـ Pangaea. حجم الأرض ثابت لأن ما يُبنى عند الحواف يُهدم عند الاندساس.",
+  "trap": "أرقام معدّلة (100 بدل 200)، وأسماء مبدّلة (ocean ↔ supercontinent)، وأماكن مبدّلة (created ↔ destroyed).",
+  "verify": false,
+  "concept": "Pangaea & plate balance",
+  "pages": [
+   158,
+   159,
+   160,
+   161,
+   173,
+   186,
+   247
+  ],
+  "srcs": [
+   "COLL",
+   "MID-A",
+   "MID-D",
+   "QZ-2007"
+  ],
+  "occ": 11,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 17.5,
+  "rank": 28,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "Pangaea started to split into many continents about 100 million years ago. → F"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "(same) → F"
+   },
+   {
+    "page": 161,
+    "source": "COLL",
+    "text": "Panthalassa is a super-continent that broke apart 200 million years ago. → F"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "Since oceanic crust is continually being produced, the size of Earth is increasing. → F"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "(same) → F"
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "On average plate area created each year is equal to plate area destroyed each year. → T"
+   },
+   {
+    "page": 247,
+    "source": "MID-D",
+    "text": "(copy) → T"
+   },
+   {
+    "page": 161,
+    "source": "COLL",
+    "text": "Along subduction zones lithosphere is created and it is balanced by destruction along divergent plate boundaries. → F (reversed)"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "The opening of the Atlantic ocean is the result of divergent movement of the South American Plate away from the African Plate. → T"
+   },
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "Atlantic ocean is opening due to sea-floor spreading. → T"
+   },
+   {
+    "page": 173,
+    "source": "QZ-2007",
+    "text": "(same) → T"
+   }
+  ]
+ },
+ {
+  "id": "T6-02",
+  "topic": 6,
+  "type": "MCQ",
+  "answer": "b) smaller than oxygen ; SiO4 tetrahedron = 1 Si + 4 O",
+  "why": "وحدة السيليكات الأساسية = رباعي الأوجه SiO4: ذرة سيليكون صغيرة في الوسط و4 أكسجين كبيرة حولها. O و Si أكثر عنصرين في القشرة.",
+  "trap": "\"NOT a silicate\": اختر الكبريتات/الكربونات/الهاليدات.",
+  "verify": false,
+  "concept": "Silicate structure",
+  "pages": [
+   5,
+   12,
+   62,
+   149,
+   174,
+   187
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "QZ-MCQ",
+   "T1-2009"
+  ],
+  "occ": 6,
+  "nsrc": 4,
+  "fin": 1,
+  "score": 17.5,
+  "rank": 29,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 12,
+    "source": "QZ-MCQ",
+    "text": "The silicon atom is a) larger than oxygen b) smaller than oxygen c) same size d) ..."
+   },
+   {
+    "page": 174,
+    "source": "QZ-MCQ",
+    "text": "(copy)"
+   },
+   {
+    "page": 187,
+    "source": "T1-2009",
+    "text": "Halite is a silicate mineral. → F (halide)"
+   },
+   {
+    "page": 5,
+    "source": "FIN-W",
+    "text": "20. Which one of the following is NOT a silicate mineral? a. Feldspar b. Gypsum c. Quartz d. Olivine → b"
+   },
+   {
+    "page": 149,
+    "source": "COLL",
+    "text": "The most abundant elements in Earth's crust are ... → O and Si"
+   },
+   {
+    "page": 62,
+    "source": "T1-2009",
+    "text": "Which of the following minerals is not a silicate? A. quartz B. muscovite C. feldspar D. (calcite/halite)"
+   }
+  ]
+ },
+ {
+  "id": "T2-08",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "Convergent (continent–continent collision: India + Eurasia)",
+  "why": "الهيمالايا ونيبال على حد متقارب قاري–قاري، من تصادم الصفيحة الهندية مع الأوراسية. Zagros = العربية + الأوراسية.",
+  "trap": "",
+  "verify": false,
+  "concept": "Himalaya collision",
+  "pages": [
+   71,
+   173,
+   181,
+   204,
+   246
+  ],
+  "srcs": [
+   "FIN-2020",
+   "MID-A",
+   "QZ-2007",
+   "QZ-B"
+  ],
+  "occ": 5,
+  "nsrc": 4,
+  "fin": 1,
+  "score": 17.0,
+  "rank": 30,
+  "tier": "A",
+  "variants": [
+   {
+    "page": 71,
+    "source": "FIN-2020",
+    "text": "An earthquake took place along Nepal within Himalaya mountain range which is situated in: a. transform b. conservative c. convergent d. divergent plate boundary"
+   },
+   {
+    "page": 173,
+    "source": "QZ-2007",
+    "text": "The Himalayan mountain chain is formed due to collision of ___ plate and ___ plate."
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "The Himalayan Mountains were formed due to collision of the ___ plate with the ___ plate."
+   },
+   {
+    "page": 204,
+    "source": "QZ-B",
+    "text": "The collision of the Indian Plate and Asian Plate resulted in the formation of a) Himalayan b) Appalachian c) Zagros d) Andes Mountains"
+   },
+   {
+    "page": 246,
+    "source": "QZ-B",
+    "text": "(copy)"
+   }
+  ]
+ },
+ {
+  "id": "T2-10",
+  "topic": 2,
+  "type": "T/F",
+  "answer": "FALSE — San Andreas = transform (conservative)",
+  "why": "صدع سان أندرياس حد تحويلي (transform)، والقشرة فيه لا تُبنى ولا تُهدم.",
+  "trap": "",
+  "verify": false,
+  "concept": "Transform boundary",
+  "pages": [
+   9,
+   180,
+   181,
+   204
+  ],
+  "srcs": [
+   "FIN-W",
+   "MID-A",
+   "QZ-B",
+   "QZ2"
+  ],
+  "occ": 4,
+  "nsrc": 4,
+  "fin": 1,
+  "score": 16.5,
+  "rank": 31,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "The San Andreas Fault is an example of a divergent plate boundary. → F"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "San Andreas fault is an example of ___ fault. → transform"
+   },
+   {
+    "page": 9,
+    "source": "FIN-W",
+    "text": "Q8 matching: San Andreas Fault is example of → Conservative boundary"
+   },
+   {
+    "page": 204,
+    "source": "QZ-B",
+    "text": "In conservative plate boundary crust is a) created b) destroyed c) neither created nor destroyed"
+   }
+  ]
+ },
+ {
+  "id": "T12-08",
+  "topic": 12,
+  "type": "MCQ",
+  "answer": "Thrust (reverse) fault — older rocks pushed over younger",
+  "why": "لو كانت الطبقة الأحدث (fossils أحدث) تحت الطبقة الأقدم، فالمبدأ superposition انقلب بصدع دسر (thrust) أو طية مقلوبة.",
+  "trap": "",
+  "verify": false,
+  "concept": "Younger-under-older → thrust",
+  "pages": [
+   9,
+   40,
+   83,
+   110,
+   257
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "ONL-A"
+  ],
+  "occ": 5,
+  "nsrc": 3,
+  "fin": 2,
+  "score": 16.5,
+  "rank": 32,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 83,
+    "source": "FIN-2020",
+    "text": "Sediment A has younger fossils than B but A is below B — type of contact? → thrust fault"
+   },
+   {
+    "page": 110,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 40,
+    "source": "ONL-A",
+    "text": "(same, online)"
+   },
+   {
+    "page": 257,
+    "source": "ONL-A",
+    "text": "(same, copy)"
+   },
+   {
+    "page": 9,
+    "source": "FIN-W",
+    "text": "Q8 matching: Thrust faults → older rocks placed on top of younger"
+   }
+  ]
+ },
+ {
+  "id": "T9-02",
+  "topic": 9,
+  "type": "MCQ",
+  "answer": "2–256 mm gravel → conglomerate (rounded) / breccia (angular) ; 1/16–2 sand → sandstone ; 0.004–0.062 silt → siltstone ; <1/256 clay → shale ; exam MCQ: rounded > 4 mm → conglomerate",
+  "why": "Conglomerate: حصى مستديرة خشنة. Breccia: فتات زاوي. Sandstone: 1/16–2 mm. Shale: طين ناعم، يتشقق صفائحيًا.",
+  "trap": "rounded → conglomerate؛ angular → breccia.",
+  "verify": false,
+  "concept": "Clastic rock names",
+  "pages": [
+   6,
+   103,
+   134,
+   181
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "MID-A"
+  ],
+  "occ": 4,
+  "nsrc": 3,
+  "fin": 2,
+  "score": 16.0,
+  "rank": 33,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 6,
+    "source": "FIN-W",
+    "text": "4 B) Complete the table: sediment grain size (mm) 2–256 / 1/16–2 / 0.004–0.062 / <1/256 → sediment name & common clastic rock (8 points)"
+   },
+   {
+    "page": 134,
+    "source": "FIN-2020",
+    "text": "Sedimentary rock composed of rounded particles > 4 mm is named ___ → conglomerate"
+   },
+   {
+    "page": 103,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "Q14 fill: rock of rounded particles > 4 mm → conglomerate"
+   }
+  ]
+ },
+ {
+  "id": "T9-04",
+  "topic": 9,
+  "type": "MCQ-multi",
+  "answer": "sabkha + dry lakes (playa) — saline lakes possibly also; NOT aeolian dunes",
+  "why": "Evaporites (halite, gypsum) تتكون بتبخر الماء في بيئات جافة مغلقة: sabkha (شائعة في عُمان والخليج)، playa lakes، lagoons.",
+  "trap": "",
+  "verify": true,
+  "concept": "Evaporite environments",
+  "pages": [
+   9,
+   43,
+   97,
+   99
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "ONL-A"
+  ],
+  "occ": 4,
+  "nsrc": 3,
+  "fin": 2,
+  "score": 16.0,
+  "rank": 34,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 43,
+    "source": "ONL-A",
+    "text": "Which of the following depositional environments will create evaporites? Select one or more: a. aeolian dunes b. lakes c. dry lakes d. ocean beds e. sabkha"
+   },
+   {
+    "page": 97,
+    "source": "FIN-2020",
+    "text": "(same, Final 2020) a. Lakes b. Ocean beds c. Aeolian dunes d. Dry lakes e. sabkha"
+   },
+   {
+    "page": 99,
+    "source": "FIN-2020",
+    "text": "(same, other student)"
+   },
+   {
+    "page": 9,
+    "source": "FIN-W",
+    "text": "Q8 matching: Eolian → siliciclastic environment"
+   }
+  ]
+ },
+ {
+  "id": "T3-02",
+  "topic": 3,
+  "type": "MCQ",
+  "answer": "Iron and nickel",
+  "why": "اللب (core) أساسًا Fe + Ni. الخارجي سائل والداخلي صلب. اللب أكثف من الوشاح.",
+  "trap": "",
+  "verify": false,
+  "concept": "Core composition & state",
+  "pages": [
+   149,
+   151,
+   159,
+   161,
+   190,
+   191,
+   250
+  ],
+  "srcs": [
+   "COLL",
+   "PETM-2006",
+   "QZ1-ORIGIN",
+   "T1-2009"
+  ],
+  "occ": 7,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 15.5,
+  "rank": 35,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 149,
+    "source": "COLL",
+    "text": "The two most abundant elements in the Earth's core, by weight, are a) Iron and nickel b) Oxygen and silicon c) Carbon and oxygen d) Hydrogen and helium"
+   },
+   {
+    "page": 190,
+    "source": "T1-2009",
+    "text": "(same, Test 1 2009)"
+   },
+   {
+    "page": 151,
+    "source": "COLL",
+    "text": "Earth's dense core is thought to consist predominantly of a) Nickel b) Lead c) Iron d) None → c"
+   },
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "The inner core of the earth is solid, the outer core is liquid. → T"
+   },
+   {
+    "page": 191,
+    "source": "PETM-2006",
+    "text": "(same) → T"
+   },
+   {
+    "page": 250,
+    "source": "QZ1-ORIGIN",
+    "text": "The inner core of the earth is in liquid form. (Yes/No) → No"
+   },
+   {
+    "page": 161,
+    "source": "COLL",
+    "text": "The mantle is heavier than core. → F"
+   }
+  ]
+ },
+ {
+  "id": "T7-01",
+  "topic": 7,
+  "type": "MCQ",
+  "answer": "Silica (increasing silica INCREASES viscosity)",
+  "why": "اللزوجة تزيد بزيادة السيليكا وتقل بزيادة الحرارة والغازات/الماء. فالسيليكا هي الوحيدة التي لا تخفض اللزوجة.",
+  "trap": "صيغة \"NOT decreasing\" و\"EXCEPT\".",
+  "verify": false,
+  "concept": "Magma viscosity",
+  "pages": [
+   41,
+   51,
+   150,
+   187,
+   190,
+   211,
+   232
+  ],
+  "srcs": [
+   "COLL",
+   "ONL-A",
+   "QZ2-SUM20",
+   "T1-2009"
+  ],
+  "occ": 7,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 15.5,
+  "rank": 36,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 51,
+    "source": "ONL-A",
+    "text": "Which of the following is not decreasing the magma viscosity: a. Gas b. Silica c. Water d. Temperature"
+   },
+   {
+    "page": 41,
+    "source": "ONL-A",
+    "text": "(same, online)"
+   },
+   {
+    "page": 211,
+    "source": "ONL-A",
+    "text": "(same, Spring21)"
+   },
+   {
+    "page": 190,
+    "source": "T1-2009",
+    "text": "Viscosity of magma depends on all of the following EXCEPT a) temperature b) silica c) dissolved gases d) age of parent material → d"
+   },
+   {
+    "page": 150,
+    "source": "COLL",
+    "text": "(same, typed)"
+   },
+   {
+    "page": 232,
+    "source": "QZ2-SUM20",
+    "text": "Which one shows the correct order (left to right) of decreasing magma viscosity? a. Rhyolite, andesite, basalt b. Andesite, rhyolite, basalt c. Basalt, rhyolite, andesite d. Basalt, andesite, rhyolite → a"
+   },
+   {
+    "page": 187,
+    "source": "T1-2009",
+    "text": "Explosive eruptions are associated with high-silica magma. → T"
+   }
+  ]
+ },
+ {
+  "id": "T12-01",
+  "topic": 12,
+  "type": "MCQ",
+  "answer": "d) Precambrian – Paleozoic – Mesozoic – Cenozoic",
+  "why": "ترتيب الدهور والحقب من الأقدم: Precambrian ثم Paleozoic ثم Mesozoic ثم Cenozoic. والعصور: ... Triassic ثم Jurassic ثم Cretaceous، ثم Tertiary (Paleogene + Neogene) ثم Quaternary.",
+  "trap": "الطالب اختار (a) وأخذ ✗. احفظ: Pre → Paleo → Meso → Ceno.",
+  "verify": false,
+  "concept": "Geologic time scale order",
+  "pages": [
+   4,
+   39,
+   123
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W",
+   "ONL-A"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 2,
+  "score": 15.5,
+  "rank": 37,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 4,
+    "source": "FIN-W",
+    "text": "14. Which of the following shows the right sequence from oldest to youngest? a. Precambrian-Cenozoic-Mesozoic-Paleozoic b. Paleozoic-Mesozoic-Precambrian-Cenozoic c. Precambrian-Mesozoic-Paleozoic-Cenozoic d. Precambrian-Paleozoic-Mesozoic-Cenozoic"
+   },
+   {
+    "page": 123,
+    "source": "FIN-2020",
+    "text": "Which sequences are ordered older to younger? Select one or more: Precambrian-Paleozoic-Mesozoic-Cenozoic ; Jurassic-Cretaceous-Tertiary-Quaternary ..."
+   },
+   {
+    "page": 39,
+    "source": "ONL-A",
+    "text": "(online, same idea)"
+   }
+  ]
+ },
+ {
+  "id": "T2-16",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "a) MOR + c) Rifting (not convergent) ; for divergent: ocean trenches",
+  "why": "المتقارب: خنادق (trenches)، زلازل، براكين. المتباعد: حافة MOR، تصدع (rifting)، زلازل ضحلة، براكين بازلتية. الخنادق لا توجد عند الحد المتباعد.",
+  "trap": "صيغة NOT تُعكس بين convergent و divergent في امتحانات مختلفة.",
+  "verify": false,
+  "concept": "Features of each boundary",
+  "pages": [
+   3,
+   130,
+   158
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-2020",
+   "FIN-W"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 2,
+  "score": 15.5,
+  "rank": 38,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 130,
+    "source": "FIN-2020",
+    "text": "Which of the following is not associated with convergent plate boundaries? a. MOR b. Earthquakes c. Rifting d. Ocean trenches e. Volcanism"
+   },
+   {
+    "page": 3,
+    "source": "FIN-W",
+    "text": "Which of the following is not associated with divergent plate boundaries? a. Rifting b. Ocean trenches c. Volcanism d. Earthquakes → b"
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "Trenches are found at both convergent and divergent plate boundaries. (T,F) → F"
+   }
+  ]
+ },
+ {
+  "id": "T9-03",
+  "topic": 9,
+  "type": "MCQ",
+  "answer": "b) physically deposited particles (= detrital/clastic) ; chemical = precipitation",
+  "why": "Siliciclastic (detrital): فتات صخري منقول ومترسّب ميكانيكيًا. Chemical: ترسيب من الماء (evaporites مثل halite و gypsum). Biochemical: من بقايا كائنات (limestone, coquina, coal, chert).",
+  "trap": "coquina يُصنَّف biochemical في Tarbuck، والسؤال كتب \"chemical\".",
+  "verify": true,
+  "concept": "Clastic vs chemical vs biochemical",
+  "pages": [
+   5,
+   24,
+   57,
+   181,
+   184,
+   185,
+   212,
+   215
+  ],
+  "srcs": [
+   "FIN-W",
+   "MID-A",
+   "ONL-A"
+  ],
+  "occ": 8,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 15.5,
+  "rank": 39,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 5,
+    "source": "FIN-W",
+    "text": "22. Siliciclastic sediments form from ___ a. rapid cooling b. physically deposited particles c. precipitation from sea water d. accumulation of CaCO3 shells"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "Gypsum is a ___ sedimentary rock → chemical (evaporite)"
+   },
+   {
+    "page": 184,
+    "source": "MID-A",
+    "text": "Matching: biochemical → limestone ; microcrystalline → chert"
+   },
+   {
+    "page": 185,
+    "source": "MID-A",
+    "text": "Define: Coal (2 points)"
+   },
+   {
+    "page": 215,
+    "source": "ONL-A",
+    "text": "The chemical sedimentary rock that contains loose shell fragments seen by unaided eye is called ___ → coquina"
+   },
+   {
+    "page": 57,
+    "source": "ONL-A",
+    "text": "(same, online)"
+   },
+   {
+    "page": 212,
+    "source": "ONL-A",
+    "text": "The rock that is formed from the silica precipitates from solution is called ___ → chert"
+   },
+   {
+    "page": 24,
+    "source": "ONL-A",
+    "text": "All of the followings are biochemical sedimentary rocks except for — a. Chalk b. Coquina c. Dolomite d. Travertine"
+   }
+  ]
+ },
+ {
+  "id": "T4-06",
+  "topic": 4,
+  "type": "T/F",
+  "answer": "TRUE (overturned fold) ; FALSE (inclined vs overfold differ in axial-plane tilt/limb attitude, not interlimb angle)",
+  "why": "Overturned fold: الجناحان يميلان في نفس الاتجاه، وأحدهما تجاوز الوضع الرأسي. Interlimb angle يحدد open/tight/isoclinal، وليس inclined/overturned.",
+  "trap": "استخدام مصطلح صحيح (interlimb angle) في مكان خاطئ.",
+  "verify": false,
+  "concept": "Fold classification",
+  "pages": [
+   158,
+   170,
+   201,
+   217,
+   222,
+   227
+  ],
+  "srcs": [
+   "COLL",
+   "MID-D",
+   "ONL-A",
+   "ONL-B"
+  ],
+  "occ": 6,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 15.0,
+  "rank": 40,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 170,
+    "source": "ONL-B",
+    "text": "Both limbs of an overturned fold dip in the same direction ... → T"
+   },
+   {
+    "page": 217,
+    "source": "ONL-A",
+    "text": "Both limbs of an overturned fold dip in the same direction, but one has been tilted beyond the vertical. → T"
+   },
+   {
+    "page": 222,
+    "source": "ONL-A",
+    "text": "(same) → T"
+   },
+   {
+    "page": 227,
+    "source": "ONL-A",
+    "text": "(same) → T"
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "The difference between inclined fold and overfold is in the amount of the interlimb angle. → F"
+   },
+   {
+    "page": 201,
+    "source": "MID-D",
+    "text": "(same) → F"
+   }
+  ]
+ },
+ {
+  "id": "T5-02",
+  "topic": 5,
+  "type": "MCQ",
+  "answer": "≈32× (≈30-fold) energy per whole unit; 10× amplitude",
+  "why": "زيادة درجة واحدة في ريختر = 10× سعة الموجة، و ≈32× الطاقة. عبارة \"10 times energy\" خاطئة، و\"32 times energy\" صحيحة.",
+  "trap": "خلط 10× (سعة) و 32× (طاقة).",
+  "verify": false,
+  "concept": "Magnitude & energy",
+  "pages": [
+   160,
+   170,
+   173,
+   181,
+   183,
+   186
+  ],
+  "srcs": [
+   "COLL",
+   "MID-A",
+   "ONL-B",
+   "QZ-2007"
+  ],
+  "occ": 6,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 15.0,
+  "rank": 41,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 183,
+    "source": "MID-A",
+    "text": "Going up one whole unit on the Richter scale represents about a. 10-fold increase in energy b. 30-fold increase in energy c. 10-fold increase in damage d. 10-fold increase in P wave amplitude → b"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "An earthquake measuring 6 on the Richter Scale will release 32 times more energy than an earthquake of magnitude 5. → T"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "(same) → T"
+   },
+   {
+    "page": 170,
+    "source": "ONL-B",
+    "text": "In Richter scale an earthquake of a magnitude 6 will have an energy 10 times greater than an earthquake of magnitude 5. → F"
+   },
+   {
+    "page": 173,
+    "source": "QZ-2007",
+    "text": "The energy released due to a 4 magnitude earthquake ... (fill)"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "The Richter scale is based on measuring the ___ of the largest seismic wave recorded on a seismograph. → amplitude"
+   }
+  ]
+ },
+ {
+  "id": "T5-11",
+  "topic": 5,
+  "type": "T/F",
+  "answer": "TRUE (mostly along plate boundaries) ; \"most away from boundaries\" = FALSE ; ocean quake → tsunami",
+  "why": "أغلب الزلازل على حدود الصفائح: الاندساس، الحواف، صدوع التحويل. الزلزال تحت المحيط يولّد tsunami.",
+  "trap": "",
+  "verify": false,
+  "concept": "Earthquake distribution",
+  "pages": [
+   151,
+   158,
+   160,
+   186,
+   201,
+   207
+  ],
+  "srcs": [
+   "COLL",
+   "MID-A",
+   "MID-D",
+   "T2-1999"
+  ],
+  "occ": 6,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 15.0,
+  "rank": 42,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "Earthquakes occur mostly along plate boundaries i.e. at subduction zone, mid-oceanic ridges and transform faults. → T"
+   },
+   {
+    "page": 201,
+    "source": "MID-D",
+    "text": "(same) → T"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "Most of earthquakes are located away from plate boundaries. → F"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "(same) → F"
+   },
+   {
+    "page": 151,
+    "source": "COLL",
+    "text": "If an earthquake occurs in the ocean it would generate a) aftershock b) foreshocks c) tremors d) tsunami → d"
+   },
+   {
+    "page": 207,
+    "source": "T2-1999",
+    "text": "Essay: What is an earthquake? What happens in the focal region that causes an earthquake? (4 Points) → elastic rebound"
+   }
+  ]
+ },
+ {
+  "id": "T4-11",
+  "topic": 4,
+  "type": "MCQ",
+  "answer": "Tectonic forces ; confining pressure increases ; grains flatten & elongate",
+  "why": "Differential/directed stress مصدره القوى التكتونية. الحجم يقل بزيادة الضغط المحيط. في السلوك اللدن (ductile) تتسطح الحبيبات وتستطيل.",
+  "trap": "",
+  "verify": false,
+  "concept": "Stress & strain",
+  "pages": [
+   88,
+   96,
+   104,
+   118,
+   167,
+   216,
+   222
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A",
+   "ONL-B"
+  ],
+  "occ": 7,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 15.0,
+  "rank": 43,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 104,
+    "source": "FIN-2020",
+    "text": "Directed pressure, which produces distortion in rocks, is due to? a. increasing fluid b. tectonic forces c. increasing temperature d. forces built up during burial → b"
+   },
+   {
+    "page": 88,
+    "source": "FIN-2020",
+    "text": "The volume of rocks decreases as? a. confining pressure increases b. temperature decreases c. differential pressure decreases d. active fluids interact → a"
+   },
+   {
+    "page": 96,
+    "source": "FIN-2020",
+    "text": "(same, other student) → a"
+   },
+   {
+    "page": 118,
+    "source": "FIN-2020",
+    "text": "When rocks exhibit ductile behaviour, their mineral grains tend to? a. variation in texture b. flatten and elongate when subjected to differential stress c. compress lower layers d. none → b"
+   },
+   {
+    "page": 216,
+    "source": "ONL-A",
+    "text": "Compression results in a. initiation of oceans b. crust displaced horizontally c. thinning crust by forming rift d. thickens the crust by forming mountains → d"
+   },
+   {
+    "page": 222,
+    "source": "ONL-A",
+    "text": "Tectonic processes are processes that deform Earth's crust to create major structural features, such as folds, faults and joints. → T"
+   },
+   {
+    "page": 167,
+    "source": "ONL-B",
+    "text": "Vertical displacements along dip-slip faults tend to produce long, low cliffs called fault scarps. → T"
+   }
+  ]
+ },
+ {
+  "id": "T7-06",
+  "topic": 7,
+  "type": "MCQ",
+  "answer": "Ca-plagioclase (first in continuous series) ; olivine first in discontinuous ; quartz last",
+  "why": "Bowen's reaction series: أول ما يتبلور (أعلى حرارة): olivine (السلسلة المتقطعة) و Ca-plagioclase (السلسلة المستمرة). آخر ما يتبلور: K-feldspar، muscovite، quartz. Na-plagioclase يتبلور في حرارة منخفضة.",
+  "trap": "",
+  "verify": false,
+  "concept": "Bowen's reaction series",
+  "pages": [
+   58,
+   77,
+   106,
+   107,
+   159,
+   215,
+   228
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-2020",
+   "ONL-A"
+  ],
+  "occ": 7,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 15.0,
+  "rank": 44,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 228,
+    "source": "ONL-A",
+    "text": "According to Bowen Series, the mineral solidified first of the continuous series is: → Ca-plagioclase (official reviewed answer shown)"
+   },
+   {
+    "page": 77,
+    "source": "FIN-2020",
+    "text": "According to Bowen, minerals that crystallize first form at higher temperature. (T/F) → T"
+   },
+   {
+    "page": 106,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 107,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 58,
+    "source": "ONL-A",
+    "text": "Na-plagioclase forms at low temperature contrary to Ca-plagioclase. (T/F) → T"
+   },
+   {
+    "page": 215,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "Last minerals to crystallize ... quartz (typed T/F)"
+   }
+  ]
+ },
+ {
+  "id": "T1-02",
+  "topic": 1,
+  "type": "MCQ",
+  "answer": "d) cyanobacteria — via photosynthesis",
+  "why": "الأكسجين في الغلاف الجوي المبكر جاء من البكتيريا الزرقاء (cyanobacteria) بعملية البناء الضوئي (photosynthesis).",
+  "trap": "",
+  "verify": false,
+  "concept": "Origin of atmospheric oxygen",
+  "pages": [
+   23,
+   157,
+   176,
+   177,
+   193
+  ],
+  "srcs": [
+   "COLL",
+   "MID-C",
+   "ONL-A",
+   "QZ1-ORIGIN"
+  ],
+  "occ": 5,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 14.5,
+  "rank": 45,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 23,
+    "source": "ONL-A",
+    "text": "Oxygen production in the early stages of earth development was mainly because of the a. impact of planetesimals b. Ozone layer in the atmosphere c. increasing heat d. cyanobacteria"
+   },
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "In the early history of Earth Carbon Dioxide was converted to oxygen by early organisms (cyanobacteria) through a process known as ___  → photosynthesis"
+   },
+   {
+    "page": 157,
+    "source": "COLL",
+    "text": "Photosynthesis is the process through which cyanobacteria purified the early poisonous atmosphere. (T,F) → T"
+   },
+   {
+    "page": 176,
+    "source": "QZ1-ORIGIN",
+    "text": "Photosynthesis is the process through which cyanobacteria purified the early poisonous atmosphere. ( ) → T"
+   },
+   {
+    "page": 177,
+    "source": "QZ1-ORIGIN",
+    "text": "Photosynthesis is the process through which cyanobacteria purified the early poisonous atmosphere. → T"
+   }
+  ]
+ },
+ {
+  "id": "T1-06",
+  "topic": 1,
+  "type": "Fill",
+  "answer": "4.6 billion years (≈4.5–4.6). \"4.7 billion\" = FALSE",
+  "why": "عمر الأرض المقبول ≈ 4.6 مليار سنة. الدكتورة تغيّر الرقم إلى 4.7 في عبارات T/F لتكون خاطئة.",
+  "trap": "رقم معدّل قليلًا (4.7 بدل 4.6) يقلب العبارة إلى False.",
+  "verify": false,
+  "concept": "Age of Earth",
+  "pages": [
+   63,
+   159,
+   162,
+   176,
+   189
+  ],
+  "srcs": [
+   "COLL",
+   "ONL-B",
+   "QZ1-ORIGIN",
+   "T1-2009"
+  ],
+  "occ": 5,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 14.5,
+  "rank": 46,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 63,
+    "source": "T1-2009",
+    "text": "The currently accepted age of Earth is ___ billion years."
+   },
+   {
+    "page": 162,
+    "source": "ONL-B",
+    "text": "The currently accepted age of Earth is ___ billion years."
+   },
+   {
+    "page": 189,
+    "source": "T1-2009",
+    "text": "The currently accepted age of Earth is ___ billion years."
+   },
+   {
+    "page": 159,
+    "source": "COLL",
+    "text": "The Earth is about 4.7 billion years old and is part of a family of planets and one star known as the solar system. (T,F) → F"
+   },
+   {
+    "page": 176,
+    "source": "QZ1-ORIGIN",
+    "text": "The Earth is about 4.7 billion years old ... → F"
+   }
+  ]
+ },
+ {
+  "id": "T1-10",
+  "topic": 1,
+  "type": "Fill",
+  "answer": "differentiation (chemical differentiation) — heavy elements (Fe, Ni) sank to the core",
+  "why": "التمايز (differentiation): الأرض انفصلت إلى core و mantle و crust حسب الكثافة. ونتج عنه أيضًا الغلاف الجوي والمائي (outgassing).",
+  "trap": "",
+  "verify": false,
+  "concept": "Differentiation",
+  "pages": [
+   155,
+   176,
+   179,
+   210
+  ],
+  "srcs": [
+   "COLL",
+   "ONL-A",
+   "QZ1-2004",
+   "QZ1-ORIGIN"
+  ],
+  "occ": 5,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 14.5,
+  "rank": 47,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 176,
+    "source": "QZ1-ORIGIN",
+    "text": "The process by which the Earth was separated into three layers of different chemical composition (core, mantle and crust) is known as ___"
+   },
+   {
+    "page": 179,
+    "source": "QZ1-2004",
+    "text": "The formation of layered Earth, atmosphere and hydrosphere are believed to be the products of differentiation ... → T"
+   },
+   {
+    "page": 210,
+    "source": "ONL-A",
+    "text": "An important consequence of the early period of chemical differentiation is that heavy elements sank down the ... (T/F) → T"
+   },
+   {
+    "page": 155,
+    "source": "COLL",
+    "text": "The earth layering was a result of? a. Earth spinning b. Fractionation during melting c. Condensation after melting d. Evaporation → b"
+   },
+   {
+    "page": 179,
+    "source": "QZ1-2004",
+    "text": "The Earth originally formed as a relatively cold body of homogenous composition ... (T/F)"
+   }
+  ]
+ },
+ {
+  "id": "T5-01",
+  "topic": 5,
+  "type": "MCQ",
+  "answer": "logarithmic",
+  "why": "مقياس ريختر لوغاريتمي: كل درجة = 10× في سعة الموجة، و ≈32× في الطاقة.",
+  "trap": "الخيار exponential مشتّت قريب.",
+  "verify": false,
+  "concept": "Richter scale type",
+  "pages": [
+   59,
+   70,
+   80,
+   82,
+   209,
+   217
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A",
+   "T2-1999"
+  ],
+  "occ": 6,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 14.5,
+  "rank": 48,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 59,
+    "source": "ONL-A",
+    "text": "The scale used in Richter scale is a. arithmatic b. linear c. exponential d. logarithmic"
+   },
+   {
+    "page": 70,
+    "source": "FIN-2020",
+    "text": "(same) a. linear b. logarithmic c. exponential d. arithmatic"
+   },
+   {
+    "page": 80,
+    "source": "FIN-2020",
+    "text": "(same) a. logarithmic ..."
+   },
+   {
+    "page": 82,
+    "source": "FIN-2020",
+    "text": "(same, other student)"
+   },
+   {
+    "page": 217,
+    "source": "ONL-A",
+    "text": "(same, SUM20)"
+   },
+   {
+    "page": 209,
+    "source": "T2-1999",
+    "text": "What is the scale used to measure earthquake magnitude? (Richter scale)"
+   }
+  ]
+ },
+ {
+  "id": "T1-07",
+  "topic": 1,
+  "type": "Fill",
+  "answer": "star ; hydrogen and helium (TRUE)",
+  "why": "الشمس نجم (star) مكوّن أساسًا من الهيدروجين والهيليوم. والسدم أيضًا أغلبها H و He.",
+  "trap": "",
+  "verify": false,
+  "concept": "Sun & nebula composition",
+  "pages": [
+   162,
+   179,
+   189,
+   211
+  ],
+  "srcs": [
+   "ONL-A",
+   "ONL-B",
+   "QZ1-2004",
+   "T1-2009"
+  ],
+  "occ": 4,
+  "nsrc": 4,
+  "fin": 0,
+  "score": 14.0,
+  "rank": 49,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 162,
+    "source": "ONL-B",
+    "text": "The sun is a ___, which is made up of the two elements hydrogen and helium."
+   },
+   {
+    "page": 189,
+    "source": "T1-2009",
+    "text": "The Sun is a ___, which is made up of the two elements hydrogen and helium."
+   },
+   {
+    "page": 179,
+    "source": "QZ1-2004",
+    "text": "The Sun is a star, which is made up of the two elements hydrogen and helium. → T"
+   },
+   {
+    "page": 211,
+    "source": "ONL-A",
+    "text": "What are the two most abundant elements in nebula (gas clouds) in the universe? a. iron and nickel b. nitrogen and oxygen c. oxygen and silicon d. hydrogen and helium → d"
+   }
+  ]
+ },
+ {
+  "id": "T10-03",
+  "topic": 10,
+  "type": "MCQ",
+  "answer": "Calcite grains grow larger (recrystallization) ; quartz sandstone → quartzite",
+  "why": "Limestone → marble: إعادة تبلور الكالسيت فتكبر حبيباته (بلا تغيير في المعادن). Sandstone → quartzite. Shale → slate.",
+  "trap": "",
+  "verify": false,
+  "concept": "Marble & recrystallization",
+  "pages": [
+   79,
+   112,
+   145,
+   183,
+   190
+  ],
+  "srcs": [
+   "FIN-2020",
+   "MID-A",
+   "T1-2009"
+  ],
+  "occ": 5,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 14.0,
+  "rank": 50,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 79,
+    "source": "FIN-2020",
+    "text": "What major change occurs during metamorphism of limestone to marble? a. calcite grains grow larger b. dissolved ... c. clays to micas d. quartz and feldspar"
+   },
+   {
+    "page": 112,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 145,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 190,
+    "source": "T1-2009",
+    "text": "In metamorphism, minerals are recrystallized ... (Test 1 2009)"
+   },
+   {
+    "page": 183,
+    "source": "MID-A",
+    "text": "All are sedimentary EXCEPT: marble → marble is metamorphic"
+   }
+  ]
+ },
+ {
+  "id": "T5-03",
+  "topic": 5,
+  "type": "MCQ-multi",
+  "answer": "b) compressional + d) propagate parallel to the direction of movement",
+  "why": "موجات P (primary): ضاغطة (compressional / push-pull)، تهتز موازية لاتجاه الانتشار، الأسرع، وتمر في الصلب والسائل. موجات S عرضية (transverse)، عمودية، ولا تمر في السائل.",
+  "trap": "",
+  "verify": false,
+  "concept": "P vs S waves",
+  "pages": [
+   60,
+   66,
+   181,
+   220,
+   225
+  ],
+  "srcs": [
+   "FIN-2020",
+   "MID-A",
+   "ONL-A"
+  ],
+  "occ": 5,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 14.0,
+  "rank": 51,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 60,
+    "source": "ONL-A",
+    "text": "Primary waves — Select one or more: a. propagate perpendicular to the direction of movement b. are called compressional waves c. are called transverse waves d. propagate parallel to the direction of movement"
+   },
+   {
+    "page": 66,
+    "source": "FIN-2020",
+    "text": "Primary waves (same, Final 2020)"
+   },
+   {
+    "page": 220,
+    "source": "ONL-A",
+    "text": "Primary waves (same, SUM20)"
+   },
+   {
+    "page": 225,
+    "source": "ONL-A",
+    "text": "Primary waves (reordered)"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "The ___ waves shake rocks by oscillating at right angle to the direction of wave travel. → S"
+   }
+  ]
+ },
+ {
+  "id": "T1-03",
+  "topic": 1,
+  "type": "Fill",
+  "answer": "solar nebula (nebular theory/hypothesis) — statement is TRUE",
+  "why": "نظرية السديم (nebular theory): المجموعة الشمسية تكونت من سحابة دوّارة ضخمة من الغاز والغبار اسمها solar nebula.",
+  "trap": "",
+  "verify": false,
+  "concept": "Nebular hypothesis",
+  "pages": [
+   2,
+   15,
+   176,
+   212
+  ],
+  "srcs": [
+   "FIN-W",
+   "ONL-A",
+   "QZ1-ORIGIN"
+  ],
+  "occ": 4,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 13.5,
+  "rank": 52,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 2,
+    "source": "FIN-W",
+    "text": "The Earth and the other planets formed at essentially the same time from an enormous rotating cloud called the ___"
+   },
+   {
+    "page": 15,
+    "source": "ONL-A",
+    "text": "The nebular theory proposes that the bodies of our solar system evolved from an enormous rotating cloud called the solar nebula. (T/F)"
+   },
+   {
+    "page": 212,
+    "source": "ONL-A",
+    "text": "The nebular theory proposes that the bodies of our solar system evolved from an enormous rotating cloud called the solar nebula. (T/F)"
+   },
+   {
+    "page": 176,
+    "source": "QZ1-ORIGIN",
+    "text": "The hypothesis that was proposed for the formation of the solar system is known as ___"
+   }
+  ]
+ },
+ {
+  "id": "T14-03",
+  "topic": 14,
+  "type": "T/F",
+  "answer": "FALSE — Semail ophiolite = Tethyan OCEANIC lithosphere (crust + upper mantle), obducted ~ Late Cretaceous",
+  "why": "الأفيوليت = قطعة من الليثوسفير المحيطي (قشرة + وشاح علوي) من محيط التيثس، أُزيحت فوق الحافة العربية في أواخر الطباشيري.",
+  "trap": "\"island arc\" بدل \"oceanic crust/lithosphere\".",
+  "verify": true,
+  "concept": "Semail ophiolite nature",
+  "pages": [
+   36,
+   75,
+   100,
+   245
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A",
+   "T2-1999"
+  ],
+  "occ": 4,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 13.5,
+  "rank": 53,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 75,
+    "source": "FIN-2020",
+    "text": "The ophiolites of Oman are essentially major parts of the island arc in the ancient Tethys sea. (T/F)"
+   },
+   {
+    "page": 100,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 36,
+    "source": "ONL-A",
+    "text": "Oman's geology is unique because of the complete sequence of ophiolites. (T/F) → T"
+   },
+   {
+    "page": 245,
+    "source": "T2-1999",
+    "text": "What is meant by Samail Ophiolite? (3 points) (answer sheet)"
+   }
+  ]
+ },
+ {
+  "id": "T13-03",
+  "topic": 13,
+  "type": "MCQ",
+  "answer": "a) The atomic number increases by 1 (mass number unchanged)",
+  "why": "Beta decay: نيوترون يتحول إلى بروتون + إلكترون، فيزيد العدد الذري 1 والكتلة ثابتة. Alpha: العدد الذري −2 والكتلة −4. Electron capture: العدد الذري −1.",
+  "trap": "الطالب اختار (d) — خطأ شائع. الكتلة لا تتغير في beta.",
+  "verify": false,
+  "concept": "Radioactive decay types",
+  "pages": [
+   4,
+   180,
+   250
+  ],
+  "srcs": [
+   "FIN-W",
+   "QZ1-ORIGIN",
+   "QZ2"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 13.0,
+  "rank": 54,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 4,
+    "source": "FIN-W",
+    "text": "15. When a beta particle is given off from a nucleus, a. The atomic number increases by 1 b. decreases by 1 c. mass number increases by 1 d. Both atomic and mass number increase by 1"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "beta / atomic number (quiz)"
+   },
+   {
+    "page": 250,
+    "source": "QZ1-ORIGIN",
+    "text": "atomic number (Yes/No quiz)"
+   }
+  ]
+ },
+ {
+  "id": "T2-04",
+  "topic": 2,
+  "type": "MCQ-multi",
+  "answer": "west coast of Africa + east coast of the United States (passive margins)",
+  "why": "مناطق الاندساس: سواحل اليابان، غرب أمريكا الجنوبية (Andes/Peru-Chile trench)، شرق الكاريبي. سواحل الأطلسي (غرب أفريقيا وشرق أمريكا) حواف خاملة passive، بلا اندساس.",
+  "trap": "EXCEPT + Select one or more: اختر الحواف الخاملة كلها.",
+  "verify": false,
+  "concept": "Subduction zone locations",
+  "pages": [
+   31,
+   128,
+   167
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A",
+   "ONL-B"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 13.0,
+  "rank": 55,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 31,
+    "source": "ONL-A",
+    "text": "Major zones of lithospheric plate subduction are located at all of the following except — a. west coast of South America b. along the west coast of Africa c. along the coast of Japan d. along the east coast of the United States e. eastern margin of the Caribbean Sea"
+   },
+   {
+    "page": 128,
+    "source": "FIN-2020",
+    "text": "Major zones of lithospheric plate subduction are located at all of the following except (same, Final 2020)"
+   },
+   {
+    "page": 167,
+    "source": "ONL-B",
+    "text": "Major zones of lithospheric plate subduction are located at all of the following except (Arabic-UI exam)"
+   }
+  ]
+ },
+ {
+  "id": "T2-17",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "Convergent (deep earthquakes > 100 km occur only at subduction zones)",
+  "why": "الزلازل العميقة (أكثر من 100 km، حتى ~700 km) تحدث فقط في مناطق الاندساس (Benioff zone).",
+  "trap": "",
+  "verify": false,
+  "concept": "Deep-focus earthquakes",
+  "pages": [
+   9,
+   150,
+   182
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "MID-A"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 13.0,
+  "rank": 56,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 150,
+    "source": "COLL",
+    "text": "Earthquakes that originate at depths greater than 100 km are associated with ___ plate boundaries. a) Convergent b) Divergent c) Transform d) all"
+   },
+   {
+    "page": 182,
+    "source": "MID-A",
+    "text": "Earthquakes that originate at depths greater than 100 km are associated with ___ plate boundaries. (student chose divergent — marked wrong)"
+   },
+   {
+    "page": 9,
+    "source": "FIN-W",
+    "text": "Q8: Deep earthquakes occur → (convergent / subduction)"
+   }
+  ]
+ },
+ {
+  "id": "T2-20",
+  "topic": 2,
+  "type": "Short",
+  "answer": "Fit of continents (jigsaw), matching fossils (Mesosaurus, Glossopteris), matching rock types & mountain belts, ancient climates (paleoclimate/glacial evidence)",
+  "why": "أدلة Wegener على الانجراف القاري: تطابق السواحل، الأحافير المتشابهة، الصخور والجبال المتطابقة (Appalachians ↔ Caledonian)، والمناخ القديم.",
+  "trap": "",
+  "verify": false,
+  "concept": "Continental drift evidence",
+  "pages": [
+   3,
+   160,
+   184
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W",
+   "MID-A"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 13.0,
+  "rank": 57,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 184,
+    "source": "MID-A",
+    "text": "C. List three evidences proposed by Alfred Wegener to support his continental drift Hypothesis (3 Points)"
+   },
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "Alfred Wegener proposed the hypothesis of continental drift. → T"
+   },
+   {
+    "page": 3,
+    "source": "FIN-W",
+    "text": "Plate tectonics theory is supported by matching mountain ranges across the North Atlantic where the Appalachian are matched on the other side by the a. Rocky b. Andes c. Caledonian d. Ural Mountains → c"
+   }
+  ]
+ },
+ {
+  "id": "T6-07",
+  "topic": 6,
+  "type": "Sketch",
+  "answer": "Corundum (9) > Quartz (7) > Fluorite (4) > Calcite (3) > Gypsum (2) > Talc (1) ; fingernail (≈2.5) scratches talc and gypsum",
+  "why": "مقياس موس: 1 talc، 2 gypsum، 3 calcite، 4 fluorite، 5 apatite، 6 orthoclase، 7 quartz، 8 topaz، 9 corundum، 10 diamond. الظفر ≈2.5، العملة النحاسية ≈3.5، الزجاج ≈5.5. الطالب وضع gypsum بعد quartz وأخذ 3 من 6.",
+  "trap": "اكتب الأقسى أولًا كما يطلب السؤال (Hardest → Softest).",
+  "verify": false,
+  "concept": "Mohs hardness order",
+  "pages": [
+   7,
+   162,
+   189
+  ],
+  "srcs": [
+   "FIN-W",
+   "ONL-B",
+   "T1-2009"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 1,
+  "score": 13.0,
+  "rank": 58,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 7,
+    "source": "FIN-W",
+    "text": "4.C) Arrange the following minerals according to their hardness (6 Points): Quartz, Flourite, Corundum, Calcite, Talc, and Gypsum — Hardest → Softest. Which of these minerals can be easily scratched with fingernail, why?"
+   },
+   {
+    "page": 162,
+    "source": "ONL-B",
+    "text": "A measure of the resistance of a mineral to abrasion or scratching is ___ → hardness"
+   },
+   {
+    "page": 189,
+    "source": "T1-2009",
+    "text": "(same, Test 1 2009)"
+   }
+  ]
+ },
+ {
+  "id": "T14-01",
+  "topic": 14,
+  "type": "Diagram",
+  "answer": "C = Tertiary ; B = Hawasina + Semail Ophiolite (with metamorphic sole) ; A = Hajar Supergroup (upper) + pre-Permian basement/Huqf–Haima (lower)",
+  "why": "سؤال 10 نقاط في النهائي: أكمل عمود السلاسل العليا (supersequences) في عُمان. A = الرصيف القاري (Hajar Supergroup فوق صخور ما قبل البرمي)، B = النابات المزاحة (Hawasina + Semail Ophiolite + metamorphic sole)، C = رسوبيات الحقب الثالث (Tertiary).",
+  "trap": "ترتيب Hawasina فوق Ophiolite أو تحته: في الواقع Semail فوق Hawasina. والطالب كتب العكس.",
+  "verify": true,
+  "concept": "Oman supersequences A-B-C",
+  "pages": [
+   11,
+   76,
+   252
+  ],
+  "srcs": [
+   "FIN-2020",
+   "FIN-W"
+  ],
+  "occ": 3,
+  "nsrc": 2,
+  "fin": 2,
+  "score": 12.5,
+  "rank": 59,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 11,
+    "source": "FIN-W",
+    "text": "Q10. Tectono-stratigraphic Sequence of Oman (10 points) 10.A) Fill in the blanks: Supersequence C (Tertiary), Supersequence B (___ / Metamorphic Sole / ___), Supersequence A (___ / ___)"
+   },
+   {
+    "page": 252,
+    "source": "FIN-W",
+    "text": "(copy of the same final page)"
+   },
+   {
+    "page": 76,
+    "source": "FIN-2020",
+    "text": "The super-sequence A in Oman is composed of two major rock groups one of them is the Hajar super group. (T/F)"
+   }
+  ]
+ },
+ {
+  "id": "T2-05",
+  "topic": 2,
+  "type": "Calc",
+  "answer": "85 yr × 2 in/yr × 2.54 cm = 431.8 cm ≈ 4.3 m (d)",
+  "why": "القانون: المسافة = العمر × السرعة × 2.54 ÷ 100. نفس السؤال يتكرر بأرقام مختلفة: 82 سنة × 4.7 = 9.79 m؛ 88 × 4.4 = 9.83 m؛ 64 × 3.6 = 5.85 m.",
+  "trap": "حوّل inch→cm (×2.54) ثم cm→m (÷100). الأرقام تتغير بين النسخ.",
+  "verify": false,
+  "concept": "Plate-motion calculation",
+  "pages": [
+   27,
+   73,
+   93,
+   217,
+   219,
+   225,
+   256
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A"
+  ],
+  "occ": 7,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 12.0,
+  "rank": 60,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 27,
+    "source": "ONL-A",
+    "text": "If you live to be 85 years old how far (in meters) will the average plate move in your lifetime? Assume plate moves 2 inch/year, 1 inch = 2.54 cm"
+   },
+   {
+    "page": 73,
+    "source": "FIN-2020",
+    "text": "If you live to be 85 years old ... a. 2.2 b. 1.2 c. 5.4 d. 4.3"
+   },
+   {
+    "page": 93,
+    "source": "FIN-2020",
+    "text": "(same, Final 2020)"
+   },
+   {
+    "page": 256,
+    "source": "ONL-A",
+    "text": "(same, copy)"
+   },
+   {
+    "page": 217,
+    "source": "ONL-A",
+    "text": "Assuming a plate moves 4.7 inch/year, how far (in meters) will the plate move in your lifetime when you are 82 years old? Answer: ___ → 9.79 m"
+   },
+   {
+    "page": 219,
+    "source": "ONL-A",
+    "text": "Assuming a plate moves 4.4 inch/year, ... when you are 88 years old? → 9.83 m"
+   },
+   {
+    "page": 225,
+    "source": "ONL-A",
+    "text": "Assuming a plate moves 3.6 inch/year, ... when you are 64 years old? → 5.85 m"
+   }
+  ]
+ },
+ {
+  "id": "T1-05",
+  "topic": 1,
+  "type": "Fill",
+  "answer": "Pluto ; orbits ; 8 planets (TRUE)",
+  "why": "Pluto لم يعد كوكبًا (dwarf planet). المجموعة الشمسية = الشمس + 8 كواكب. المسارات = orbits.",
+  "trap": "",
+  "verify": false,
+  "concept": "Solar system facts",
+  "pages": [
+   157,
+   176,
+   177,
+   193
+  ],
+  "srcs": [
+   "COLL",
+   "MID-C",
+   "QZ1-ORIGIN"
+  ],
+  "occ": 5,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 11.5,
+  "rank": 61,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "___ is no longer considered as one of the Solar System planets. → Pluto"
+   },
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "The planets are revolving around the sun in paths called ___ → orbits"
+   },
+   {
+    "page": 176,
+    "source": "QZ1-ORIGIN",
+    "text": "The circular paths that the planets are revolving through are called ___ → orbits"
+   },
+   {
+    "page": 157,
+    "source": "COLL",
+    "text": "The solar system consists of the Sun and 8 planets. (T,F) → T"
+   },
+   {
+    "page": 177,
+    "source": "QZ1-ORIGIN",
+    "text": "The solar system consists of the Sun and 8 planets. → T"
+   }
+  ]
+ },
+ {
+  "id": "T2-09",
+  "topic": 2,
+  "type": "T/F",
+  "answer": "TRUE — Red Sea = divergent (young ocean)",
+  "why": "البحر الأحمر حد متباعد بين الصفيحتين العربية والأفريقية، مثال على \"young ocean stage\". الصدع الأفريقي = early rifting، والأطلسي = mature ocean.",
+  "trap": "",
+  "verify": false,
+  "concept": "Red Sea / ocean evolution",
+  "pages": [
+   160,
+   163,
+   181,
+   182,
+   186
+  ],
+  "srcs": [
+   "COLL",
+   "MID-A",
+   "ONL-B"
+  ],
+  "occ": 5,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 11.5,
+  "rank": 62,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 160,
+    "source": "COLL",
+    "text": "Red sea is an example of divergent plate boundary. (T,F) → T"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "Red sea is an example of divergent plate boundary. → T"
+   },
+   {
+    "page": 182,
+    "source": "MID-A",
+    "text": "Red sea is formed due to ___ movement of Arabian & African plates a. Divergent b. Convergent c. Transform d. Collision"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "Evolution of a mature seafloor spreading passes through successive stages. Early rifting = East African rift valleys; young ocean stage = ___ (Red Sea); mature ocean stage = ___ (Atlantic)"
+   },
+   {
+    "page": 163,
+    "source": "ONL-B",
+    "text": "Evolution of a mature seafloor spreading passes through various successive stages ..."
+   }
+  ]
+ },
+ {
+  "id": "T4-03",
+  "topic": 4,
+  "type": "MCQ",
+  "answer": "b) synclines (youngest in the core) ; anticline = oldest in core (TRUE)",
+  "why": "Syncline: طية مقعرة للأسفل، أحدث الصخور في مركزها. Anticline: طية محدبة للأعلى، أقدم الصخور في مركزها. Dome = anticline دائري، و basin = syncline دائري.",
+  "trap": "",
+  "verify": false,
+  "concept": "Anticline / syncline / dome",
+  "pages": [
+   22,
+   33,
+   195,
+   197,
+   204
+  ],
+  "srcs": [
+   "MID-C",
+   "ONL-A",
+   "QZ-B"
+  ],
+  "occ": 5,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 11.5,
+  "rank": 63,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 195,
+    "source": "MID-C",
+    "text": "Downfolded structures with the youngest strata in the center are called a. anticlines b. synclines c. domes e. monoclines"
+   },
+   {
+    "page": 204,
+    "source": "QZ-B",
+    "text": "If the core of the fold contains the youngest rocks then it is termed: a) Syncline b) Anticline c) Antiform"
+   },
+   {
+    "page": 33,
+    "source": "ONL-A",
+    "text": "When the oldest rock present in the core of the fold, the fold will be called anticline. (T/F) → T"
+   },
+   {
+    "page": 22,
+    "source": "ONL-A",
+    "text": "Broad up-warps circular structure is called: a. basin b. syncline c. dome d. anticline → c"
+   },
+   {
+    "page": 197,
+    "source": "MID-C",
+    "text": "Which of these indicates that the crust is being compressed or shortened? a. anticlines b. dykes c. sills d. normal faults → a"
+   }
+  ]
+ },
+ {
+  "id": "T2-25",
+  "topic": 2,
+  "type": "T/F",
+  "answer": "TRUE (Arabian plate ↔ Zagros collision zone); Eurasian contains Europe + most (not all) of Asia",
+  "why": "الصفيحة العربية تصطدم بالأوراسية عند Zagros. Eurasian plate = أوروبا ومعظم آسيا (ليس كل آسيا: الهند والعربية صفائح مستقلة).",
+  "trap": "\"all parts\" تجعلها خاطئة.",
+  "verify": false,
+  "concept": "Arabian & Eurasian plates",
+  "pages": [
+   158,
+   161,
+   246,
+   247
+  ],
+  "srcs": [
+   "COLL",
+   "MID-D",
+   "QZ-B"
+  ],
+  "occ": 4,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 11.0,
+  "rank": 64,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 161,
+    "source": "COLL",
+    "text": "Arabian Plate lies opposite to Zagros collision zone. → T"
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "The Eurasian plate contains the continent of Europe and all parts of Asia. → F (\"all\")"
+   },
+   {
+    "page": 247,
+    "source": "MID-D",
+    "text": "The Eurasian plate contains the continent of Europe and parts of Asia. → T"
+   },
+   {
+    "page": 246,
+    "source": "QZ-B",
+    "text": "Which of the following is not a major plate? a) Pacific b) American c) Eurasian d) Arabian → d"
+   }
+  ]
+ },
+ {
+  "id": "T3-06",
+  "topic": 3,
+  "type": "MCQ",
+  "answer": "By observing the travel times of seismic waves through the Earth",
+  "why": "نعرف تركيب باطن الأرض من سرعات الموجات الزلزالية وانكساراتها ومناطق الظل، وليس من الحفر.",
+  "trap": "",
+  "verify": false,
+  "concept": "Seismic study of interior",
+  "pages": [
+   169,
+   182,
+   208,
+   245
+  ],
+  "srcs": [
+   "MID-A",
+   "ONL-B",
+   "T2-1999"
+  ],
+  "occ": 4,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 11.0,
+  "rank": 65,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 169,
+    "source": "ONL-B",
+    "text": "How have geologists learned about the composition and structure of Earth's interior despite never having directly sampled the mantle or core? (options)"
+   },
+   {
+    "page": 182,
+    "source": "MID-A",
+    "text": "Scientists know about the earth's interior layered structure by a. drilling b. observing lava c. observing the travel times of waves generated by large earthquakes d. comparing drill cores from Mars"
+   },
+   {
+    "page": 208,
+    "source": "T2-1999",
+    "text": "Although earthquakes may cause a lot of damage, they are very useful in geology. Give two advantages. (4)"
+   },
+   {
+    "page": 245,
+    "source": "T2-1999",
+    "text": "Earthquake waves provide information about the internal structure and composition of the Earth (answer sheet to \"two advantages of earthquakes\")"
+   }
+  ]
+ },
+ {
+  "id": "T4-12",
+  "topic": 4,
+  "type": "Sketch",
+  "answer": "Draw & label: normal, reverse, dextral fault, graben, anticline, syncline, overfold, angular unconformity, nonconformity",
+  "why": "ارسم كل شكل: (1) مستوى الصدع، (2) سهمين للحركة، (3) تسمية hanging wall و footwall، (4) طبقات مرقّمة، (5) نوع الإجهاد.",
+  "trap": "",
+  "verify": false,
+  "concept": "Structure sketches",
+  "pages": [
+   180,
+   198,
+   204
+  ],
+  "srcs": [
+   "MID-C",
+   "QZ-B",
+   "QZ2"
+  ],
+  "occ": 4,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 11.0,
+  "rank": 66,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 198,
+    "source": "MID-C",
+    "text": "Q. Draw and label simple diagrams to illustrate the following (6 Points): Normal fault; Angular unconformity; Nonconformity; Reverse fault; Syncline; Overfold"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "E- Draw the following: 1- Normal Fault 2- Reverse Fault 3- Dextral Fault 4- Graben Structure 5- Anticline 6- Overfold"
+   },
+   {
+    "page": 204,
+    "source": "QZ-B",
+    "text": "(drawing) Normal Fault: where the hanging wall moves down relative to footwall ..."
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "E- Draw the following on the other side of the page: 1-Normal Fault 2-Reverse Fault 3-Dextral Fault 4-Graben Structure 5-Anticline 6-Overfold"
+   }
+  ]
+ },
+ {
+  "id": "T6-05",
+  "topic": 6,
+  "type": "T/F",
+  "answer": "TRUE ; a mineral is naturally occurring, inorganic, solid, definite chemical composition, ordered crystalline structure",
+  "why": "تعريف المعدن 5 شروط. الصخر = تجمّع معادن. الزجاج البركاني (obsidian) ليس معدنًا لأنه بلا بنية بلورية.",
+  "trap": "",
+  "verify": false,
+  "concept": "Mineral definition",
+  "pages": [
+   53,
+   182,
+   201,
+   212
+  ],
+  "srcs": [
+   "MID-A",
+   "MID-D",
+   "ONL-A"
+  ],
+  "occ": 4,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 11.0,
+  "rank": 67,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 212,
+    "source": "ONL-A",
+    "text": "(same, Spring21)"
+   },
+   {
+    "page": 182,
+    "source": "MID-A",
+    "text": "Quartz is not a metamorphic rock / quartz is a mineral (MCQ: which is not a metamorphic rock? → quartz)"
+   },
+   {
+    "page": 53,
+    "source": "ONL-A",
+    "text": "Rocks consist of smaller crystals or grains called minerals. (T/F) → T"
+   },
+   {
+    "page": 201,
+    "source": "MID-D",
+    "text": "(same T/F block, MID-D)"
+   }
+  ]
+ },
+ {
+  "id": "T2-01",
+  "topic": 2,
+  "type": "MCQ-multi",
+  "answer": "new crust is created + plates move away from one another + associated with sea-floor spreading",
+  "why": "الحد المتباعد (divergent): الصفائح تبتعد، تتكون قشرة محيطية جديدة، ويرتبط بانتشار قاع البحر عند mid-ocean ridge. \"crust destroyed\" و\"moving towards\" صفات الحد المتقارب.",
+  "trap": "Select one or more: لازم تختار كل الصحيح؛ نفس الخيارات بترتيب مختلف كل مرة.",
+  "verify": false,
+  "concept": "Divergent boundary features",
+  "pages": [
+   25,
+   85,
+   119,
+   220,
+   226
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A"
+  ],
+  "occ": 5,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 11.0,
+  "rank": 68,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 25,
+    "source": "ONL-A",
+    "text": "A divergent plate boundary — Select one or more: a. new crust is created ..."
+   },
+   {
+    "page": 85,
+    "source": "FIN-2020",
+    "text": "Select one or more: a. new crust is created b. Crust is destroyed c. Associated with sea floor spreading d. plates are moving towards one another e. Plates are moving away from one another"
+   },
+   {
+    "page": 119,
+    "source": "FIN-2020",
+    "text": "A divergent plate boundary — a. Associated with sea floor spreading b. Crust is destroyed c. Plates are moving away from one another d. new crust is created e. plates are moving towards one another"
+   },
+   {
+    "page": 220,
+    "source": "ONL-A",
+    "text": "A divergent plate boundary — a. where a crust is destroyed b. where plates are moving away from one another c. is associated with sea floor spreading d. where plates are moving towards one another e. where a new crust is created"
+   },
+   {
+    "page": 226,
+    "source": "ONL-A",
+    "text": "A divergent plate boundary (same, SUM20)"
+   }
+  ]
+ },
+ {
+  "id": "T9-01",
+  "topic": 9,
+  "type": "Fill",
+  "answer": "sorting (NOT sphericity / roundness)",
+  "why": "Sorting: درجة تشابه أحجام الحبيبات. Rounding/roundness: تآكل الحواف. Sphericity: قرب الشكل من الكرة. الطالب كتب sphericity وأخذ ✗.",
+  "trap": "الخلط بين sorting و rounding و sphericity.",
+  "verify": false,
+  "concept": "Sorting",
+  "pages": [
+   86,
+   126,
+   141,
+   146,
+   181
+  ],
+  "srcs": [
+   "FIN-2020",
+   "MID-A"
+  ],
+  "occ": 5,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 11.0,
+  "rank": 69,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 86,
+    "source": "FIN-2020",
+    "text": "___ is the degree of similarity in particle size in a sedimentary rock."
+   },
+   {
+    "page": 141,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 146,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 126,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "The degree of similarity in grain size is called ___ → sorting"
+   }
+  ]
+ },
+ {
+  "id": "T1-01",
+  "topic": 1,
+  "type": "MCQ",
+  "answer": "c) eruption of volcano (is NOT a cause)",
+  "why": "أسباب تسخين الأرض المبكرة 3: اصطدام الكويكبات (impacts/accretion)، الانضغاط بالجاذبية (gravitational compression)، التحلل الإشعاعي (radioactive decay). البركان نتيجة للحرارة وليس سببًا لها.",
+  "trap": "صيغة EXCEPT: يبحث عن الخيار الذي هو نتيجة وليس سببًا.",
+  "verify": false,
+  "concept": "Early Earth heating",
+  "pages": [
+   176,
+   195,
+   208
+  ],
+  "srcs": [
+   "MID-C",
+   "QZ1-ORIGIN",
+   "T2-1999"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 10.5,
+  "rank": 70,
+  "tier": "B",
+  "variants": [
+   {
+    "page": 195,
+    "source": "MID-C",
+    "text": "All the following caused the earth to heat up except: a. impact of falling planetesimals b. compression of rocks due to gravity c. eruption of volcano d. radioactive decay"
+   },
+   {
+    "page": 176,
+    "source": "QZ1-ORIGIN",
+    "text": "The three causes that lead the early earth to heat up are: ___ , ___ , ___"
+   },
+   {
+    "page": 208,
+    "source": "T2-1999",
+    "text": "(Q7) State the three mechanisms that caused the early Earth to heat up? (3 Points)"
+   }
+  ]
+ },
+ {
+  "id": "T1-13",
+  "topic": 1,
+  "type": "T/F",
+  "answer": "g242 TRUE? (see note) ; g179 FALSE",
+  "why": "Physical geology = مكونات الأرض والعمليات على/تحت سطحها. Historical geology = أصل الأرض وتطورها عبر الزمن.",
+  "trap": "",
+  "verify": true,
+  "concept": "Physical vs historical geology",
+  "pages": [
+   178,
+   179,
+   242
+  ],
+  "srcs": [
+   "ONL-A",
+   "QZ-FILL",
+   "QZ1-2004"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 10.5,
+  "rank": 71,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 242,
+    "source": "ONL-A",
+    "text": "Physical geology is concerned with earth composition, while Historical geology is concerned with earth's origin. (T/F)"
+   },
+   {
+    "page": 179,
+    "source": "QZ1-2004",
+    "text": "Physical geology is a branch of geology deals with the study of Earth history. → F"
+   },
+   {
+    "page": 178,
+    "source": "QZ-FILL",
+    "text": "Branch of geology that deals with the understanding of the origin of earth and its development through time is ___ → historical geology"
+   }
+  ]
+ },
+ {
+  "id": "T4-04",
+  "topic": 4,
+  "type": "MCQ",
+  "answer": "b) inclined ; horizontal axis = non-plunging (TRUE)",
+  "why": "Plunging fold: محور الطية مائل. Non-plunging: محورها أفقي.",
+  "trap": "",
+  "verify": false,
+  "concept": "Plunging folds",
+  "pages": [
+   158,
+   194,
+   201
+  ],
+  "srcs": [
+   "COLL",
+   "MID-C",
+   "MID-D"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 10.5,
+  "rank": 72,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 194,
+    "source": "MID-C",
+    "text": "In plunging folds the fold axis is a. horizontal b. inclined c. all the above d. none of the above"
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "Folds with horizontal fold axis are known as non-plunging fold. → T"
+   },
+   {
+    "page": 201,
+    "source": "MID-D",
+    "text": "(same) → T"
+   }
+  ]
+ },
+ {
+  "id": "T9-05",
+  "topic": 9,
+  "type": "MCQ",
+  "answer": "Lithification = compaction + cementation",
+  "why": "Lithification: تحوّل الرسوبيات إلى صخر بالانضغاط (compaction) والتلاحم (cementation، بمواد لاحمة مثل calcite و silica و iron oxide). Diagenesis: كل التغيّرات بعد الترسيب.",
+  "trap": "",
+  "verify": false,
+  "concept": "Lithification",
+  "pages": [
+   149,
+   196,
+   213
+  ],
+  "srcs": [
+   "COLL",
+   "MID-C",
+   "ONL-A"
+  ],
+  "occ": 3,
+  "nsrc": 3,
+  "fin": 0,
+  "score": 10.5,
+  "rank": 73,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 196,
+    "source": "MID-C",
+    "text": "Complete the rock cycle: 1 Weathering 2 ___ 3 ___ 4 Lithification"
+   },
+   {
+    "page": 149,
+    "source": "COLL",
+    "text": "compaction and cementation (typed collection)"
+   },
+   {
+    "page": 213,
+    "source": "ONL-A",
+    "text": "Wind action can transport mainly ___ size grains a. Silt b. Pebble c. Boulder d. Cobble → a"
+   }
+  ]
+ },
+ {
+  "id": "T10-01",
+  "topic": 10,
+  "type": "MCQ",
+  "answer": "Gneiss > schist > phyllite > slate (high → low grade) ; slate = low grade",
+  "why": "ترتيب الدرجة من الأدنى للأعلى: slate ثم phyllite ثم schist ثم gneiss (ثم migmatite). الصخر الأم: shale/mudstone.",
+  "trap": "",
+  "verify": false,
+  "concept": "Metamorphic grade sequence",
+  "pages": [
+   61,
+   181,
+   183,
+   186,
+   219,
+   223,
+   224
+  ],
+  "srcs": [
+   "MID-A",
+   "ONL-A"
+  ],
+  "occ": 8,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 10.0,
+  "rank": 74,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 183,
+    "source": "MID-A",
+    "text": "Correct order from highest to lowest grade: a. gneiss, schist, phyllite, slate ..."
+   },
+   {
+    "page": 61,
+    "source": "ONL-A",
+    "text": "(same, online)"
+   },
+   {
+    "page": 223,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 181,
+    "source": "MID-A",
+    "text": "Slate is a ___ grade metamorphic rock → low"
+   },
+   {
+    "page": 186,
+    "source": "MID-A",
+    "text": "Phyllite ... (T/F block)"
+   },
+   {
+    "page": 219,
+    "source": "ONL-A",
+    "text": "Select the correct order from low grade to high grade metamorphism: a. Slate-Gneiss-Schist b. Slate-Schist-Gneiss c. Gneiss-Schist-Slate d. Slate-Gneiss-Phyllite → b"
+   },
+   {
+    "page": 219,
+    "source": "ONL-A",
+    "text": "The very fine-grained sedimentary rocks of shale, mudstone and siltstone can be considered the parent rocks of? a. Schist b. Slate c. Marble d. Quartzite → b"
+   },
+   {
+    "page": 224,
+    "source": "ONL-A",
+    "text": "(same, Spring21)"
+   }
+  ]
+ },
+ {
+  "id": "T13-04",
+  "topic": 13,
+  "type": "T/F",
+  "answer": "FALSE — absolute (radiometric) dating uses radioactive decay, NOT osmosis",
+  "why": "التأريخ المطلق: نظائر مشعة (U-Pb, K-Ar, C-14)، ويعطي عمرًا بالأرقام. C-14 للمواد العضوية الحديثة (< ~70,000 سنة).",
+  "trap": "كلمة علمية غريبة (reversed osmosis) تقلب العبارة إلى خاطئة.",
+  "verify": false,
+  "concept": "Absolute dating basics",
+  "pages": [
+   11,
+   40,
+   257
+  ],
+  "srcs": [
+   "FIN-W",
+   "ONL-A"
+  ],
+  "occ": 3,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 10.0,
+  "rank": 75,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 11,
+    "source": "FIN-W",
+    "text": "Write a statement that best reflects the relationship of radioactive parent atoms and their daughter atoms over time → parent decreases, daughter increases (sum constant)"
+   },
+   {
+    "page": 40,
+    "source": "ONL-A",
+    "text": "In absolute dating we use reversed osmosis to estimate the half life of an isotope. (T/F) → F"
+   },
+   {
+    "page": 257,
+    "source": "ONL-A",
+    "text": "(same, copy)"
+   }
+  ]
+ },
+ {
+  "id": "T14-02",
+  "topic": 14,
+  "type": "Fill",
+  "answer": "Hawasina (deep-sea sediments obducted onto the Arabian margin)",
+  "why": "Hawasina nappes: رسوبيات مياه عميقة (chert راديولاري، وحجر جيري عميق) من قاع Neo-Tethys، دُسرت فوق Hajar Supergroup مع الأفيوليت.",
+  "trap": "",
+  "verify": false,
+  "concept": "Hawasina",
+  "pages": [
+   47,
+   95,
+   124
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A"
+  ],
+  "occ": 3,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 10.0,
+  "rank": 76,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 95,
+    "source": "FIN-2020",
+    "text": "___ Formation is the main geologic unit in the Oman stratigraphy that comprises ancient deep sea floor sediments obducted ... → Hawasina"
+   },
+   {
+    "page": 124,
+    "source": "FIN-2020",
+    "text": "(same, other student)"
+   },
+   {
+    "page": 47,
+    "source": "ONL-A",
+    "text": "One of the Oman's stratigraphic unit is the ___ Formation that represents the ancient deep sediments obducted on the ancient continental platform"
+   }
+  ]
+ },
+ {
+  "id": "T14-06",
+  "topic": 14,
+  "type": "T/F",
+  "answer": "TRUE — chromite is in the Semail ophiolite peridotites = supersequence B",
+  "why": "الكروميت يوجد في peridotite الأفيوليت، أي في supersequence B.",
+  "trap": "",
+  "verify": false,
+  "concept": "Oman ore deposits",
+  "pages": [
+   105,
+   129,
+   147
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-2020"
+  ],
+  "occ": 3,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 10.0,
+  "rank": 77,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 105,
+    "source": "FIN-2020",
+    "text": "The chromites in Oman are found in supersequence B & not C. (T/F)"
+   },
+   {
+    "page": 129,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 147,
+    "source": "COLL",
+    "text": "(same, typed collection)"
+   }
+  ]
+ },
+ {
+  "id": "T14-07",
+  "topic": 14,
+  "type": "MCQ",
+  "answer": "a) Oman was covered by sea (shallow-marine limestones) ; g049 two words → likely \"Hajar Supergroup\" (carbonate shelf) — NEEDS VERIFICATION",
+  "why": "صخور Tertiary في عُمان: حجر جيري بحري ضحل، ترسّب بعد إزاحة الأفيوليت.",
+  "trap": "",
+  "verify": true,
+  "concept": "Tertiary of Oman",
+  "pages": [
+   49,
+   109,
+   144
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A"
+  ],
+  "occ": 3,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 10.0,
+  "rank": 78,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 109,
+    "source": "FIN-2020",
+    "text": "In consideration of the Tertiary rocks in Oman: a. Oman was covered by sea b. Oman was land with dry conditions c. Oman was land with tropical climatic conditions d. Oman was land"
+   },
+   {
+    "page": 144,
+    "source": "FIN-2020",
+    "text": "(same, reordered)"
+   },
+   {
+    "page": 49,
+    "source": "ONL-A",
+    "text": "Similar to the Tertiary sediments in Oman, the ___ (use two words) rocks are also formed in the continental shelf as shallow marine sediments"
+   }
+  ]
+ },
+ {
+  "id": "T2-02",
+  "topic": 2,
+  "type": "MCQ-multi",
+  "answer": "d) hydrothermal solutions occur + e) new basaltic ocean is created",
+  "why": "عند مراكز الانتشار تتكوّن قشرة محيطية بازلتية جديدة (وليست rhyolitic ولا old)، وتنشط المحاليل الحارة (hydrothermal vents / black smokers).",
+  "trap": "كلمتان تتغيران: old/new و basaltic/rhyolitic.",
+  "verify": true,
+  "concept": "Spreading centres",
+  "pages": [
+   28,
+   69,
+   225
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A"
+  ],
+  "occ": 3,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 10.0,
+  "rank": 79,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 69,
+    "source": "FIN-2020",
+    "text": "At divergent or spreading centres — a. old basaltic ocean is created b. new rhyolitic ocean is created c. old rhyolitic ocean is created d. hydrothermal solutions occur e. new basaltic ocean is created"
+   },
+   {
+    "page": 225,
+    "source": "ONL-A",
+    "text": "At divergent or spreading centres (same options, SUM20)"
+   },
+   {
+    "page": 28,
+    "source": "ONL-A",
+    "text": "At divergent or spreading centres — Select one or more: a. new rhyolitic ocean is created ... (online)"
+   }
+  ]
+ },
+ {
+  "id": "T2-11",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "d) subduction of an oceanic plate beneath the western margin of South America",
+  "why": "Andes جبال قوسية بركانية فوق اندساس Nazca (محيطية) تحت أمريكا الجنوبية: حد متقارب محيطي–قاري.",
+  "trap": "",
+  "verify": false,
+  "concept": "Andes / ocean–continent convergence",
+  "pages": [
+   9,
+   183,
+   251
+  ],
+  "srcs": [
+   "FIN-W",
+   "MID-A"
+  ],
+  "occ": 3,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 10.0,
+  "rank": 80,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 183,
+    "source": "MID-A",
+    "text": "The Andes (South America) Mountains are formed due to a. collision NA–SA b. collision SA–Africa c. subduction of Mediterranean beneath Europe d. subduction of an oceanic plate beneath the western margin of South America"
+   },
+   {
+    "page": 251,
+    "source": "FIN-W",
+    "text": "(copy)"
+   },
+   {
+    "page": 9,
+    "source": "FIN-W",
+    "text": "Q8: Peru-Chile → Trench ; Nazca Plate → Oceanic plate"
+   }
+  ]
+ },
+ {
+  "id": "T4-13",
+  "topic": 4,
+  "type": "Diagram",
+  "answer": "Amplitude = half crest-to-trough height ; wavelength = crest-to-crest distance ; describe fold by axial-plane dip, axis plunge, interlimb angle",
+  "why": "سؤال رسم في النهائي: (A) احسب amplitude و wavelength من المقياس. (B) صِف الطيتين بميل axial plane و fold axis و interlimb angle. (C) سمِّ عناصر التركيب ونوع القوى ونوع الحد.",
+  "trap": "",
+  "verify": true,
+  "concept": "Fold & fault diagram analysis",
+  "pages": [
+   7,
+   8,
+   196
+  ],
+  "srcs": [
+   "FIN-W",
+   "MID-C"
+  ],
+  "occ": 3,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 10.0,
+  "rank": 81,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 7,
+    "source": "FIN-W",
+    "text": "Q5. Study the following diagrams (11 points): 5.A Determine the amplitude and wavelength of the folds below (2 points); 5.B Describe the 2 folds below based on their axial plane dip, fold axis, and interlimb angle (3 points)"
+   },
+   {
+    "page": 8,
+    "source": "FIN-W",
+    "text": "5.C label the following structural elements on the sketches, determine the type of structure and the nature of forces in each case. In which type of plate boundaries you expect to find these structures (6 points)"
+   },
+   {
+    "page": 196,
+    "source": "MID-C",
+    "text": "20. What kind of situation do you see here? a. Folds and a normal fault produced by compressional stress b. Folds and a reverse fault produced by compressional stress c. Thrust fault d. Folds associated with graben structure"
+   }
+  ]
+ },
+ {
+  "id": "T2-12",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "c) as far from the mid-Atlantic ridge as you could go",
+  "why": "عمر قاع المحيط يزداد كلما ابتعدنا عن الحافة. أقدم الصخور عند الحواف القارية، وأحدثها على محور الحافة.",
+  "trap": "",
+  "verify": false,
+  "concept": "Age of sea floor",
+  "pages": [
+   183,
+   251
+  ],
+  "srcs": [
+   "FIN-W",
+   "MID-A"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 9.5,
+  "rank": 82,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 183,
+    "source": "MID-A",
+    "text": "If you were given the task of finding oldest submarine rocks in the Atlantic ocean, where would you drill? a. 10 km east of the axis b. directly on the axis c. as far away from the ridge as you could go d. half way"
+   },
+   {
+    "page": 251,
+    "source": "FIN-W",
+    "text": "(copy)"
+   }
+  ]
+ },
+ {
+  "id": "T3-07",
+  "topic": 3,
+  "type": "Fill",
+  "answer": "continental rise",
+  "why": "من الشاطئ للمحيط: continental shelf (رصيف) ثم continental slope (منحدر حاد) ثم continental rise (منحدر لطيف عند قاعدة المنحدر) ثم abyssal plain.",
+  "trap": "عبارة \"base of the continental shelf\": الحد الحقيقي بين القارة والمحيط عند المنحدر (slope). تحتاج تأكيد.",
+  "verify": true,
+  "concept": "Continental margin",
+  "pages": [
+   2,
+   158
+  ],
+  "srcs": [
+   "COLL",
+   "FIN-W"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 9.5,
+  "rank": 83,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 2,
+    "source": "FIN-W",
+    "text": "The gently sloping surface at the base of the continental slope is known as the ___"
+   },
+   {
+    "page": 158,
+    "source": "COLL",
+    "text": "The base of the continental shelf marks the ocean-continental boundary. (T,F)"
+   }
+  ]
+ },
+ {
+  "id": "T4-02",
+  "topic": 4,
+  "type": "Diagram",
+  "answer": "a) NORMAL fault (the reverse-fault answer was marked wrong by the grader)",
+  "why": "في الرسم: الكتلة فوق مستوى الصدع (hanging wall) نزلت نسبة للـ footwall → صدع عادي. ارسم سهمين لتتأكد.",
+  "trap": "سؤال مبني على رسم، ويستخدم سياقًا عمانيًا (نزوى). الطالب اختار reverse وأخذ ✗.",
+  "verify": true,
+  "concept": "Read a fault diagram",
+  "pages": [
+   5,
+   165
+  ],
+  "srcs": [
+   "FIN-W",
+   "ONL-B"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 9.5,
+  "rank": 84,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 5,
+    "source": "FIN-W",
+    "text": "18. While visiting friends in Wilayat Nizwa, last summer, you noticed the following section through rocks in a road cut. Now, you realize that what you saw was nothing but an example of a(n) a. normal fault b. transform fault c. isoclinal fault d. reverse fault"
+   },
+   {
+    "page": 165,
+    "source": "ONL-B",
+    "text": "In the following illustration (normal-fault block with trees), what block is the White Pine located on? a. Miner's hanging wall b. Miner's fault plane c. Footwall d. Miner's fault scarp → c (official ✓)"
+   }
+  ]
+ },
+ {
+  "id": "T4-09",
+  "topic": 4,
+  "type": "Fill",
+  "answer": "perpendicular (strike ⟂ dip direction)",
+  "why": "Strike = خط تقاطع الطبقة مع المستوى الأفقي. Dip = زاوية الميل، واتجاهه عمودي على strike.",
+  "trap": "",
+  "verify": false,
+  "concept": "Strike & dip",
+  "pages": [
+   81,
+   180
+  ],
+  "srcs": [
+   "FIN-2020",
+   "QZ2"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 9.5,
+  "rank": 85,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 81,
+    "source": "FIN-2020",
+    "text": "The bed's strike is always ___ to its dip."
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "The angle of dip is the angle between the horizontal plane and the tilted (bed). → T"
+   }
+  ]
+ },
+ {
+  "id": "T5-06",
+  "topic": 5,
+  "type": "T/F",
+  "answer": "FALSE — seismographs (seismometers) are the instruments; seismograms are the records",
+  "why": "Seismology = علم الموجات الزلزالية. Seismograph = الجهاز. Seismogram = الورقة/التسجيل.",
+  "trap": "كلمة واحدة مبدّلة: seismogram بدل seismograph.",
+  "verify": false,
+  "concept": "Seismograph vs seismogram",
+  "pages": [
+   72,
+   219
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 9.5,
+  "rank": 86,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 72,
+    "source": "FIN-2020",
+    "text": "Seismology is the study of earthquake waves; seismograms are instruments that record these waves. (T/F)"
+   },
+   {
+    "page": 219,
+    "source": "ONL-A",
+    "text": "(same, SUM20)"
+   }
+  ]
+ },
+ {
+  "id": "T5-09",
+  "topic": 5,
+  "type": "Diagram",
+  "answer": "≈ M 3 (line from 100 km on distance scale to 1 mm on amplitude scale)",
+  "why": "استخدام nomogram ريختر: صل بين المسافة (أو S–P) والسعة بخط مستقيم، واقرأ magnitude من التقاطع. بالحساب: ML ≈ log(1) + 3·log(8·10 s) − 2.92 ≈ 2.8 ≈ 3.",
+  "trap": "",
+  "verify": true,
+  "concept": "Richter nomogram",
+  "pages": [
+   67,
+   223
+  ],
+  "srcs": [
+   "FIN-2020",
+   "ONL-A"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 1,
+  "score": 9.5,
+  "rank": 87,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 67,
+    "source": "FIN-2020",
+    "text": "On the above Richter scale diagram, determine the Richter magnitude (ML) for an earthquake at 100 kilometers distance with maximum amplitude of 1 millimeter."
+   },
+   {
+    "page": 223,
+    "source": "ONL-A",
+    "text": "(same, SUM20)"
+   }
+  ]
+ },
+ {
+  "id": "T7-07",
+  "topic": 7,
+  "type": "MCQ",
+  "answer": "Second-largest (exam options): Laccolith (batholith = largest) ; dike = discordant tabular ; sill = concordant ; pillow lava & columnar basalt are NOT intrusive",
+  "why": "الأجسام الجوفية (plutons): batholith > 100 km² (الأكبر)، stock < 100 km². Dike: لوحي يقطع الطبقات (discordant). Sill: لوحي موازٍ للطبقات (concordant). Laccolith: قبّة موازية للطبقات.",
+  "trap": "",
+  "verify": true,
+  "concept": "Intrusive bodies",
+  "pages": [
+   14,
+   50,
+   58,
+   210,
+   215,
+   236
+  ],
+  "srcs": [
+   "ONL-A",
+   "QZ2-SUM20"
+  ],
+  "occ": 6,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 9.0,
+  "rank": 88,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 236,
+    "source": "QZ2-SUM20",
+    "text": "A tabular intrusion oblique (cutting across) the layers is named dike. (T/F) → T"
+   },
+   {
+    "page": 58,
+    "source": "ONL-A",
+    "text": "A volcanic neck is created after volcanic activity and erosion. → T"
+   },
+   {
+    "page": 215,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 210,
+    "source": "ONL-A",
+    "text": "A ___ is the second largest body of intrusive igneous rock. a. Dike b. Batholith c. Laccolith d. Sill"
+   },
+   {
+    "page": 50,
+    "source": "ONL-A",
+    "text": "(same, online)"
+   },
+   {
+    "page": 14,
+    "source": "ONL-A",
+    "text": "All the followings are intrusive structures except for — Select one or more: a. dyke b. pillow lava c. columnar basalt ..."
+   }
+  ]
+ },
+ {
+  "id": "T1-12",
+  "topic": 1,
+  "type": "T/F",
+  "answer": "g044 FALSE (oceans ≈97%) ; g241 TRUE ; g055/g214 FALSE",
+  "why": "المحيطات تحتوي ≈97% من ماء الأرض، وليس الغلاف الجوي. الـ hydrosphere يشمل المحيطات والأنهار والمياه الجوفية والجليد.",
+  "trap": "تبديل اسم الغلاف (atmosphere بدل ocean/hydrosphere) أو نفي (doesn't include).",
+  "verify": false,
+  "concept": "Earth spheres",
+  "pages": [
+   44,
+   55,
+   188,
+   214,
+   241
+  ],
+  "srcs": [
+   "ONL-A",
+   "T1-2009"
+  ],
+  "occ": 5,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 8.5,
+  "rank": 89,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 44,
+    "source": "ONL-A",
+    "text": "The atmosphere represents 97% of all the water on our planet. (T/F) → F"
+   },
+   {
+    "page": 241,
+    "source": "ONL-A",
+    "text": "Over 96 percent of the Earth's water can be found in the ocean. (T/F) → T"
+   },
+   {
+    "page": 55,
+    "source": "ONL-A",
+    "text": "The hydrosphere doesn't include rivers and the freshwater found underground in the rock. (T/F) → F"
+   },
+   {
+    "page": 214,
+    "source": "ONL-A",
+    "text": "The hydrosphere doesn't include rivers and the freshwater found underground in the rock. → F"
+   },
+   {
+    "page": 188,
+    "source": "T1-2009",
+    "text": "The Earth is a major system that includes subsystems that do not interact with each other, e.g. the rock cycle and the water cycle. → F"
+   }
+  ]
+ },
+ {
+  "id": "T1-11",
+  "topic": 1,
+  "type": "T/F",
+  "answer": "TRUE (catastrophism); Hutton = uniformitarianism",
+  "why": "Catastrophism: تشكّل سطح الأرض بكوارث مفاجئة عالمية. Uniformitarianism (James Hutton): القوانين التي تعمل اليوم عملت في الماضي (الحاضر مفتاح الماضي).",
+  "trap": "",
+  "verify": false,
+  "concept": "Catastrophism vs uniformitarianism",
+  "pages": [
+   28,
+   202,
+   212,
+   214
+  ],
+  "srcs": [
+   "ONL-A",
+   "QZ-B"
+  ],
+  "occ": 4,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 8.0,
+  "rank": 90,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 28,
+    "source": "ONL-A",
+    "text": "Catastrophists believed that Earth's landscapes were explained as resulting from sudden and worldwide disasters. (T/F) → T"
+   },
+   {
+    "page": 214,
+    "source": "ONL-A",
+    "text": "Catastrophists believed that Earth's landscapes were explained as resulting from sudden and worldwide disasters. (T/F) → T"
+   },
+   {
+    "page": 212,
+    "source": "ONL-A",
+    "text": "In Theory of the Earth published in late 1700s, James Hutton stated that the physical, chemical, and biological laws that operate today have also operated in the past. (T/F) → T"
+   },
+   {
+    "page": 202,
+    "source": "QZ-B",
+    "text": "Most geological process occur at very slow rates. → T"
+   }
+  ]
+ },
+ {
+  "id": "T2-03",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "Divergent (official answer shown ✓ on g164)",
+  "why": "مناطق الصدع الانفصالي pull-apart rift تنتج عن شدّ (tension) عند الحد المتباعد، ويسمى أيضًا constructive.",
+  "trap": "Divergent و Constructive اسمان لنفس الحد، وكلاهما في الخيارات (Select one). اختر Divergent. مفتاح الإجابة غير متوفر.",
+  "verify": false,
+  "concept": "Rift zones",
+  "pages": [
+   37,
+   164,
+   217,
+   224
+  ],
+  "srcs": [
+   "ONL-A",
+   "ONL-B"
+  ],
+  "occ": 4,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 8.0,
+  "rank": 91,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 37,
+    "source": "ONL-A",
+    "text": "Pull-apart rift zones are generally associated with ___ plate boundary. a. Transform b. Divergent c. Constructive d. Convergent"
+   },
+   {
+    "page": 217,
+    "source": "ONL-A",
+    "text": "Pull-apart rift zones are generally associated with ___ plate boundary. a. Divergent b. Constructive c. Transform d. Convergent"
+   },
+   {
+    "page": 224,
+    "source": "ONL-A",
+    "text": "Pull-apart rift zones ... a. Constructive b. Transform c. Convergent d. Divergent"
+   },
+   {
+    "page": 164,
+    "source": "ONL-B",
+    "text": "Pull-apart rift zones are generally associated with ___ plate boundary: a. Convergent b. Divergent c. Destructive d. Transform → b (official ✓)"
+   }
+  ]
+ },
+ {
+  "id": "T2-18",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "Violent earthquakes, volcanoes, and subduction",
+  "why": "الحد المتقارب = زلازل قوية + براكين + اندساس. الحد المتباعد = شدّ + مراكز انتشار + براكين + صدوع عادية (All of the above).",
+  "trap": "",
+  "verify": false,
+  "concept": "Boundary characteristics",
+  "pages": [
+   150,
+   182,
+   183
+  ],
+  "srcs": [
+   "COLL",
+   "MID-A"
+  ],
+  "occ": 4,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 8.0,
+  "rank": 92,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 150,
+    "source": "COLL",
+    "text": "A convergent plate boundary is characterized by a) Violent earthquakes, volcanoes, and subduction b) Plates moving away c) Plates sliding past d) Sea floor spreading"
+   },
+   {
+    "page": 182,
+    "source": "MID-A",
+    "text": "A convergent plate boundary is characterized by ___ (same)"
+   },
+   {
+    "page": 150,
+    "source": "COLL",
+    "text": "Which of the following is a characteristic feature of divergent plate boundary? a) Extensional stress b) Spreading centers c) Volcanoes d) Normal faults e) All of the above → e"
+   },
+   {
+    "page": 183,
+    "source": "MID-A",
+    "text": "Which of following is characteristic feature of divergent plate boundary? a. Extensional stress b. Spreading centers c. Volcanism d. All of the above → d"
+   }
+  ]
+ },
+ {
+  "id": "T6-04",
+  "topic": 6,
+  "type": "Fill",
+  "answer": "covalent (shares electrons) ; ionic (transfers electrons)",
+  "why": "Ionic bond: انتقال إلكترونات (NaCl). Covalent bond: مشاركة إلكترونات (diamond, quartz). Metallic: إلكترونات حرة (gold).",
+  "trap": "",
+  "verify": false,
+  "concept": "Chemical bonds / atoms",
+  "pages": [
+   62,
+   150,
+   187,
+   190
+  ],
+  "srcs": [
+   "COLL",
+   "T1-2009"
+  ],
+  "occ": 4,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 8.0,
+  "rank": 93,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 187,
+    "source": "T1-2009",
+    "text": "In covalent bonding atoms share electrons. → T"
+   },
+   {
+    "page": 190,
+    "source": "T1-2009",
+    "text": "An atom with atomic number 20 has ___ protons. → 20 (Ca)"
+   },
+   {
+    "page": 62,
+    "source": "T1-2009",
+    "text": "In which type of chemical bonding are electrons shared between adjacent atoms? A. ionic B. subatomic C. covalent D. isotopic → C"
+   },
+   {
+    "page": 150,
+    "source": "COLL",
+    "text": "atomic number (typed collection)"
+   }
+  ]
+ },
+ {
+  "id": "T8-03",
+  "topic": 8,
+  "type": "T/F",
+  "answer": "TRUE (caldera > 1 km, formed by collapse) ; crater < 1 km",
+  "why": "Caldera: منخفض كبير قطره أكثر من 1 km، يتكوّن بانهيار قمة البركان بعد تفريغ غرفة الصهارة. Crater: فوهة صغيرة.",
+  "trap": "",
+  "verify": false,
+  "concept": "Caldera & pyroclastics",
+  "pages": [
+   62,
+   154,
+   187
+  ],
+  "srcs": [
+   "COLL",
+   "T1-2009"
+  ],
+  "occ": 3,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 7.5,
+  "rank": 94,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 187,
+    "source": "T1-2009",
+    "text": "A caldera is a depression greater than 1 km in diameter. → T"
+   },
+   {
+    "page": 62,
+    "source": "T1-2009",
+    "text": "caldera (Test 1 2009)"
+   },
+   {
+    "page": 154,
+    "source": "COLL",
+    "text": "caldera (typed collection)"
+   }
+  ]
+ },
+ {
+  "id": "T1-08",
+  "topic": 1,
+  "type": "T/F",
+  "answer": "g157 FALSE (forces reversed) ; g176 TRUE",
+  "why": "القوة الطاردة (centrifugal) تدفع الكواكب بعيدًا عن الشمس، والجاذبية (gravity) تشدّها نحوها. العكس خطأ.",
+  "trap": "تبديل الكلمتين towards / away.",
+  "verify": false,
+  "concept": "Planet orbits forces",
+  "pages": [
+   157,
+   176
+  ],
+  "srcs": [
+   "COLL",
+   "QZ1-ORIGIN"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 7.0,
+  "rank": 95,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 157,
+    "source": "COLL",
+    "text": "Centrifugal forces pulls planets towards the sun but the gravitational forces pulls them away from the sun. (T,F) → F"
+   },
+   {
+    "page": 176,
+    "source": "QZ1-ORIGIN",
+    "text": "Centrifugal forces pulls planets away from the Sun but the strong gravitational forces keep the planets attracted to the Sun. → T"
+   }
+  ]
+ },
+ {
+  "id": "T2-19",
+  "topic": 2,
+  "type": "Short",
+  "answer": "Divergent: plates move apart / crust created / mostly oceanic ridges ; Convergent: plates move toward / crust destroyed (subduction) / trenches & mountains",
+  "why": "جدول مقارنة: الحركة، القشرة (تُبنى / تُهدم)، الإجهاد (شد / ضغط)، الملامح (حافة وصدع / خندق وجبال وأقواس)، الزلازل (ضحلة / ضحلة إلى عميقة).",
+  "trap": "",
+  "verify": false,
+  "concept": "Compare boundaries",
+  "pages": [
+   185,
+   191
+  ],
+  "srcs": [
+   "MID-A",
+   "PETM-2006"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 7.0,
+  "rank": 96,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 185,
+    "source": "MID-A",
+    "text": "D. List three (3) differences between convergent and divergent plate boundaries (6 Points)"
+   },
+   {
+    "page": 191,
+    "source": "PETM-2006",
+    "text": "Name any two types of plate boundaries. (4)"
+   }
+  ]
+ },
+ {
+  "id": "T4-08",
+  "topic": 4,
+  "type": "Fill",
+  "answer": "right-lateral (dextral) and left-lateral (sinistral)",
+  "why": "صدوع الانزلاق الأفقي (strike-slip): يمينية dextral أو يسارية sinistral، بحسب اتجاه حركة الكتلة المقابلة عند النظر عبر الصدع.",
+  "trap": "",
+  "verify": false,
+  "concept": "Strike-slip faults",
+  "pages": [
+   180,
+   193
+  ],
+  "srcs": [
+   "MID-C",
+   "QZ2"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 7.0,
+  "rank": 97,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "Strike slip faults can be classified into ___ and ___"
+   },
+   {
+    "page": 180,
+    "source": "QZ2",
+    "text": "Draw: Dextral Fault"
+   }
+  ]
+ },
+ {
+  "id": "T5-10",
+  "topic": 5,
+  "type": "MCQ",
+  "answer": "c) Recording the delay time between P-wave and S-wave",
+  "why": "المسافة إلى المركز السطحي تُحسب من الفرق S–P (كلما زاد الفرق زادت المسافة). تحديد الموقع يحتاج 3 محطات (triangulation).",
+  "trap": "",
+  "verify": false,
+  "concept": "Locating earthquakes",
+  "pages": [
+   182,
+   200
+  ],
+  "srcs": [
+   "MID-A",
+   "T2-1999"
+  ],
+  "occ": 2,
+  "nsrc": 2,
+  "fin": 0,
+  "score": 7.0,
+  "rank": 98,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 182,
+    "source": "MID-A",
+    "text": "The distance to the epicenter of an earthquake is calculated by a) arrival time of all waves b) arrival of surface waves c) delay time between P-wave and S-wave d) none"
+   },
+   {
+    "page": 200,
+    "source": "T2-1999",
+    "text": "QUESTION 7 (5 Points): From a record of an earthquake arrival times were read ... Calculate (i) S-P time difference, (ii) epicentral distance and (iii) origin time. Use Vp = 500 km/min and Vs = 300 km/min."
+   }
+  ]
+ },
+ {
+  "id": "T12-02",
+  "topic": 12,
+  "type": "MCQ",
+  "answer": "b) Pleistocene (Quaternary, Cenozoic)",
+  "why": "الإنسان ظهر في Pleistocene (العصر الرباعي Quaternary، حقب Cenozoic). الديناصورات انقرضت نهاية Cretaceous (~66 Ma).",
+  "trap": "Select more: قد يكون Cenozoic و Quaternary صحيحين أيضًا. مفتاح الإجابة غير متوفر.",
+  "verify": true,
+  "concept": "Human appearance",
+  "pages": [
+   98,
+   113,
+   115
+  ],
+  "srcs": [
+   "FIN-2020"
+  ],
+  "occ": 3,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 7.0,
+  "rank": 99,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 98,
+    "source": "FIN-2020",
+    "text": "The humans first appeared in ___ (select one or more)"
+   },
+   {
+    "page": 113,
+    "source": "FIN-2020",
+    "text": "(same)"
+   },
+   {
+    "page": 115,
+    "source": "FIN-2020",
+    "text": "(same)"
+   }
+  ]
+ },
+ {
+  "id": "T13-02",
+  "topic": 13,
+  "type": "Diagram",
+  "answer": "3 HL on graph: read half-life from 50% line (≈1.5–2 My on this graph) then age ≈ 3 × HL",
+  "why": "من منحنى التحلل: اقرأ الزمن عند 50% فهذا عمر النصف، ثم اضربه في عدد الأعمار. الطالب كتب 35 وأخذ ✗ (لا يتوافق مع المحور).",
+  "trap": "اقرأ المحور بدقة؛ العمر بملايين السنين.",
+  "verify": true,
+  "concept": "Decay-curve reading",
+  "pages": [
+   10,
+   11,
+   252
+  ],
+  "srcs": [
+   "FIN-W"
+  ],
+  "occ": 3,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 7.0,
+  "rank": 100,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 10,
+    "source": "FIN-W",
+    "text": "9.C) Use the following graph to answer the following questions (4 Points) — decay curve % Radioactive Parent vs Age (My)"
+   },
+   {
+    "page": 11,
+    "source": "FIN-W",
+    "text": "1. The age of a sample (in millions of years), which has been through three half-lives, is approximately? 2. Write a statement that best reflects the relationship of a radioactive parent atoms and their daughter atoms over time?"
+   },
+   {
+    "page": 252,
+    "source": "FIN-W",
+    "text": "(copy)"
+   }
+  ]
+ },
+ {
+  "id": "T12-04",
+  "topic": 12,
+  "type": "MCQ",
+  "answer": "b) They're between 27.2 and 68.2 Ma (shale is cut by the volcanics = older than 27.2; baked contact shows granite intruded … check sketch)",
+  "why": "نطبق cross-cutting و inclusions: الطبقة التي يقطعها جسم ناري أقدم منه، والطبقة التي تغطيه أحدث منه. هنا وحدة الديناصورات محصورة بين عمري الجسمين الناريين.",
+  "trap": "الطالب اختار b وأخذ ✗ على هذه النسخة. اقرأ الرسم: هل الشيل فوق الجرانيت (بدون baked zone) أم يقطعه الجرانيت؟ مفتاح الإجابة غير مؤكد.",
+  "verify": true,
+  "concept": "Cross-cutting + dating sketch",
+  "pages": [
+   4,
+   253
+  ],
+  "srcs": [
+   "FIN-W"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.5,
+  "rank": 101,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 4,
+    "source": "FIN-W",
+    "text": "12. The following cartoon sketch shows the relationships between rocks, which include a unit of shale that contains dinosaur bones. The Wheeler Volcanics have been dated at 27.2±0.6 Ma, and the Greenberg Granite is 68.2±2.2 Ma. What is the CLOSEST ESTIMATE of the age of the unit that includes the dinosaur bones?"
+   },
+   {
+    "page": 253,
+    "source": "FIN-W",
+    "text": "(copy of final)"
+   }
+  ]
+ },
+ {
+  "id": "T12-05",
+  "topic": 12,
+  "type": "Diagram",
+  "answer": "K: older than 55, younger than 70 ; L, I, E: younger than 55, older than 25? (read sketch) ; J: > 70 Ma ; M: disconformity / erosional surface",
+  "why": "سؤال مقطع جيولوجي (6 نقاط): لابة عمرها 70 مليون سنة، وسدود (dikes) أعمارها 55 و25 و2 مليون سنة. حدد عمر كل طبقة بالمقارنة مع ما يقطعها وما يقطعه، ثم نوع سطح عدم التوافق M.",
+  "trap": "",
+  "verify": true,
+  "concept": "Cross-section age bracketing",
+  "pages": [
+   9,
+   251
+  ],
+  "srcs": [
+   "FIN-W"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.5,
+  "rank": 102,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 9,
+    "source": "FIN-W",
+    "text": "Q7. geological time: The sketch below represents a geological cross section ... 7.a age of layer K (older/younger than 70;55;25;2) 7.b layers L, I and E 7.c age of layer J 7.d What type of unconformity is represented by surface M?"
+   },
+   {
+    "page": 251,
+    "source": "FIN-W",
+    "text": "(copy of final)"
+   }
+  ]
+ },
+ {
+  "id": "T14-08",
+  "topic": 14,
+  "type": "Fill",
+  "answer": "A (supersequence A — autochthonous shelf/basement exposed in the dome)",
+  "why": "جبل أخضر قبة تكشف صخور supersequence A (الحجر الجيري لـ Hajar Supergroup فوق صخور ما قبل البرمي) من تحت النابات.",
+  "trap": "",
+  "verify": true,
+  "concept": "Jabal Akhdar",
+  "pages": [
+   136,
+   258
+  ],
+  "srcs": [
+   "FIN-2020"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.5,
+  "rank": 103,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 136,
+    "source": "FIN-2020",
+    "text": "The core of the Jabal Akhdar represents the super-sequence ___"
+   },
+   {
+    "page": 258,
+    "source": "FIN-2020",
+    "text": "(same)"
+   }
+  ]
+ },
+ {
+  "id": "T2-13",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "sea floor spreading",
+  "why": "مشروع الحفر في أعماق البحر (Deep Sea/Ocean Drilling Project) أكد أن الرسوبيات والقشرة أحدث قرب الحافة: دليل على انتشار قاع البحر.",
+  "trap": "",
+  "verify": false,
+  "concept": "Evidence for sea-floor spreading",
+  "pages": [
+   125,
+   139
+  ],
+  "srcs": [
+   "FIN-2020"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.5,
+  "rank": 104,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 125,
+    "source": "FIN-2020",
+    "text": "The deep Ocean Drilling Project has yielded important data to confirm a. sea floor spreading b. continental plate density c. ophiolites presence in deep sea d. subduction zones"
+   },
+   {
+    "page": 139,
+    "source": "FIN-2020",
+    "text": "(same, other student)"
+   }
+  ]
+ },
+ {
+  "id": "T2-14",
+  "topic": 2,
+  "type": "T/F",
+  "answer": "FALSE — the OLDER (colder, denser) oceanic plate subducts",
+  "why": "في التصادم محيطي–محيطي تندس الصفيحة الأقدم لأنها أبرد وأكثف. كلمة always + youngest = خطأ.",
+  "trap": "كلمة \"always\" + \"youngest\".",
+  "verify": false,
+  "concept": "Ocean–ocean subduction",
+  "pages": [
+   111,
+   137
+  ],
+  "srcs": [
+   "FIN-2020"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.5,
+  "rank": 105,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 111,
+    "source": "FIN-2020",
+    "text": "In the oceanic to the oceanic collision, the subducted plate is always the youngest plate. (T/F)"
+   },
+   {
+    "page": 137,
+    "source": "FIN-2020",
+    "text": "(same, other student)"
+   }
+  ]
+ },
+ {
+  "id": "T14-04",
+  "topic": 14,
+  "type": "Fill",
+  "answer": "Bottom → top: peridotite (harzburgite / mantle) → layered gabbro → sheeted dykes → pillow lavas → (pelagic sediments / chert)",
+  "why": "عمود الأفيوليت من الأسفل للأعلى: peridotite ثم Moho ثم gabbro ثم sheeted dykes ثم pillow lava ثم رسوبيات (chert). الطالب كتب العكس (من الأعلى للأسفل) وأخذ نصف الدرجة.",
+  "trap": "\"from bottom to top\": ابدأ بـ peridotite.",
+  "verify": false,
+  "concept": "Ophiolite sequence",
+  "pages": [
+   11
+  ],
+  "srcs": [
+   "FIN-W"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.0,
+  "rank": 106,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 11,
+    "source": "FIN-W",
+    "text": "10.C) Samail Ophiolite is composed of different rocks, they are from bottom to top: ___, ___, ___, ___, ___"
+   }
+  ]
+ },
+ {
+  "id": "T14-05",
+  "topic": 14,
+  "type": "Sketch",
+  "answer": "Pillow lava: rounded convex TOP, flat/pointed (cusp) BASE that fits into pillows below → indicates way up",
+  "why": "الوسائد: سطحها العلوي محدّب مستدير، وقاعدتها تتشكل حسب الوسائد التي تحتها (ذيل مدبّب يتجه للأسفل)، فتدل على الاتجاه الأصلي للأعلى.",
+  "trap": "",
+  "verify": false,
+  "concept": "Pillow lava way-up",
+  "pages": [
+   11
+  ],
+  "srcs": [
+   "FIN-W"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.0,
+  "rank": 107,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 11,
+    "source": "FIN-W",
+    "text": "10.D) Pillow lava is good indicator for the right way up. Draw a diagram to explain this statement."
+   }
+  ]
+ },
+ {
+  "id": "T2-23",
+  "topic": 2,
+  "type": "MCQ-multi",
+  "answer": "e) alignment of hot-spot island chains (age progression) — also magnetic-stripe pattern gives spreading direction",
+  "why": "اتجاه حركة الصفيحة يُعرف من سلسلة الجزر البركانية فوق النقطة الساخنة (مثل Hawaii–Emperor)، فأعمارها تزداد في اتجاه الحركة.",
+  "trap": "",
+  "verify": true,
+  "concept": "Plate-motion direction",
+  "pages": [
+   120
+  ],
+  "srcs": [
+   "FIN-2020"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.0,
+  "rank": 108,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 120,
+    "source": "FIN-2020",
+    "text": "Which of the following indicates direction of plate motion — a. trend of magnetic reversal patterns b. trend of the earthquakes c. depth of the subducting slab d. trend of oceanic trenches e. alignment of hot springs formed island arcs"
+   }
+  ]
+ },
+ {
+  "id": "T5-12",
+  "topic": 5,
+  "type": "Diagram",
+  "answer": "Label: lithosphere (rigid, top ~100 km) → asthenosphere (low-velocity zone) → mantle → outer core (~2900 km: S-waves vanish, P drops) → inner core (~5150 km: P speeds up)",
+  "why": "رسم سرعات P و S مع العمق: عند ~2900 km تختفي موجات S (لب خارجي سائل) وتنخفض سرعة P فجأة. عند ~5150 km تزيد سرعة P (لب داخلي صلب). المنطقة قليلة السرعة قرب 100–250 km = asthenosphere.",
+  "trap": "",
+  "verify": false,
+  "concept": "P/S velocity–depth graph",
+  "pages": [
+   8
+  ],
+  "srcs": [
+   "FIN-W"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.0,
+  "rank": 109,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 8,
+    "source": "FIN-W",
+    "text": "Q6. Complete the diagram below by filling in the blanks. This is a graph of P and S wave velocities against depth in the Earth (7 Points)"
+   }
+  ]
+ },
+ {
+  "id": "T7-03",
+  "topic": 7,
+  "type": "MCQ",
+  "answer": "Pyroxene (augite) + Ca-plagioclase in basalt/gabbro ; gabbro = Ca-plagioclase + augite (+ olivine)",
+  "why": "البازلت والجابرو (mafic): Ca-plagioclase + pyroxene (augite) ± olivine. الجرانيت والريوليت (felsic): quartz + K-feldspar + Na-plagioclase + muscovite/biotite.",
+  "trap": "",
+  "verify": true,
+  "concept": "Mineral content of igneous rocks",
+  "pages": [
+   14,
+   54,
+   58,
+   213,
+   215
+  ],
+  "srcs": [
+   "ONL-A"
+  ],
+  "occ": 6,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 6.0,
+  "rank": 110,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 213,
+    "source": "ONL-A",
+    "text": "Q15: Which mineral is common in basalt? → pyroxene"
+   },
+   {
+    "page": 213,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 58,
+    "source": "ONL-A",
+    "text": "Gabbro contains: a) quartz, orthoclase b) muscovite ... d) Ca-plagioclase, augite, biotite and hornblende → (d per exam)"
+   },
+   {
+    "page": 215,
+    "source": "ONL-A",
+    "text": "(same)"
+   },
+   {
+    "page": 14,
+    "source": "ONL-A",
+    "text": "Pyroxene is abundant in ___ a. Andesite b. Granite c. Diorite d. Basalt → d"
+   },
+   {
+    "page": 54,
+    "source": "ONL-A",
+    "text": "(same, online)"
+   }
+  ]
+ },
+ {
+  "id": "T8-02",
+  "topic": 8,
+  "type": "MCQ",
+  "answer": "d) None of the above (aa lava) ; pahoehoe = smooth ropy",
+  "why": "Aa: سطح خشن مسنّن. Pahoehoe: سطح أملس حبلي. Pillow lava: لابة تحت الماء (وسائد). Lapilli: فتات 2–64 mm وليس لابة. الخيار الصحيح \"aa\" غير موجود، فالجواب None of the above.",
+  "trap": "الجواب الصحيح (aa) غير موجود، فاختر \"None of the above\".",
+  "verify": false,
+  "concept": "Lava types",
+  "pages": [
+   4
+  ],
+  "srcs": [
+   "FIN-W"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.0,
+  "rank": 111,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 4,
+    "source": "FIN-W",
+    "text": "13. A lava flow with a surface of rough, jagged blocks and sharp, angular projections is termed ___ lava. a. Pillow b. pahoehoe c. lapilli d. Non of the above"
+   }
+  ]
+ },
+ {
+  "id": "T9-06",
+  "topic": 9,
+  "type": "T/F",
+  "answer": "FALSE — smaller pieces → MORE surface area → faster weathering",
+  "why": "تكسّر الصخر يزيد المساحة السطحية، فتزيد سرعة التجوية الكيميائية.",
+  "trap": "نصف العبارة صحيح (increases) والسبب خاطئ (less area).",
+  "verify": false,
+  "concept": "Weathering & surface area",
+  "pages": [
+   74
+  ],
+  "srcs": [
+   "FIN-2020"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 1,
+  "score": 6.0,
+  "rank": 112,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 74,
+    "source": "FIN-2020",
+    "text": "As a rock breaks into smaller pieces, weathering rate increases as less surface area becomes available. (T/F)"
+   }
+  ]
+ },
+ {
+  "id": "T12-09",
+  "topic": 12,
+  "type": "MCQ",
+  "answer": "d) they provide information about the age and characteristics of sedimentary rocks",
+  "why": "المؤشرات البيئية (environmental indicators) في المضاهاة: الأحافير تعطي معلومات عن العمر وعن بيئة الترسيب وخصائص الصخور الرسوبية.",
+  "trap": "",
+  "verify": true,
+  "concept": "Fossils as environmental indicators",
+  "pages": [
+   220,
+   225,
+   226
+  ],
+  "srcs": [
+   "ONL-A"
+  ],
+  "occ": 3,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 4.5,
+  "rank": 113,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 220,
+    "source": "ONL-A",
+    "text": "Environmental Indicators are important in fossil correlation because: a. they provide knowledge about the type of rocks b. they provide information about the age and characteristics of sedimentary rocks c. knowledge about animal kingdom d. important indicators in sequence stratigraphy"
+   },
+   {
+    "page": 225,
+    "source": "ONL-A",
+    "text": "(same, reordered)"
+   },
+   {
+    "page": 226,
+    "source": "ONL-A",
+    "text": "(same)"
+   }
+  ]
+ },
+ {
+  "id": "T6-06",
+  "topic": 6,
+  "type": "T/F",
+  "answer": "g233 TRUE (biotite & hornblende are ferromagnesian) ; g237 TRUE (quartz, muscovite, orthoclase are felsic)",
+  "why": "المعادن الداكنة (ferromagnesian, mafic) غنية بـ Fe و Mg: olivine, pyroxene (augite), amphibole (hornblende), biotite. المعادن الفاتحة (felsic): quartz, K-feldspar (orthoclase), muscovite, Na-plagioclase.",
+  "trap": "g235 تحتاج تأكيد: الداكنة فيها Fe/Mg أكثر من الفاتحة، لكن Si يبقى أكثر من Fe فيها.",
+  "verify": true,
+  "concept": "Light vs dark silicates",
+  "pages": [
+   233,
+   235,
+   238
+  ],
+  "srcs": [
+   "QZ2-SUM20"
+  ],
+  "occ": 3,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 4.5,
+  "rank": 114,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 233,
+    "source": "QZ2-SUM20",
+    "text": "Biotite and hornblende minerals are ferromagnesian. (T/F)"
+   },
+   {
+    "page": 238,
+    "source": "QZ2-SUM20",
+    "text": "Common felsic minerals are quartz, muscovite and orthoclase. (T/F)"
+   },
+   {
+    "page": 235,
+    "source": "QZ2-SUM20",
+    "text": "Dark coloured minerals contain more Fe than Si. (T/F)"
+   }
+  ]
+ },
+ {
+  "id": "T1-15",
+  "topic": 1,
+  "type": "T/F",
+  "answer": "TRUE",
+  "why": "Titius–Bode law: بعد كل كوكب عن الشمس ≈ ضعف بعد الكوكب الداخلي الذي قبله (قاعدة تقريبية).",
+  "trap": "",
+  "verify": true,
+  "concept": "Titius-Bode law",
+  "pages": [
+   202,
+   246
+  ],
+  "srcs": [
+   "QZ-B"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 4.0,
+  "rank": 115,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 202,
+    "source": "QZ-B",
+    "text": "Titius-Bode Law states that the distance between a planet and the Sun is roughly twice the distance between the Sun and the next inner planet. → T"
+   },
+   {
+    "page": 246,
+    "source": "QZ-B",
+    "text": "Titius-Bode Law ... (copy)"
+   }
+  ]
+ },
+ {
+  "id": "T2-15",
+  "topic": 2,
+  "type": "MCQ",
+  "answer": "d) collided and welded together",
+  "why": "Suture zone = خط التحام قارتين بعد التصادم (مثل Indus-Tsangpo suture في الهيمالايا).",
+  "trap": "",
+  "verify": false,
+  "concept": "Suture zone",
+  "pages": [
+   221,
+   227
+  ],
+  "srcs": [
+   "ONL-A"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 4.0,
+  "rank": 116,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 221,
+    "source": "ONL-A",
+    "text": "Suture is the zone where two continents are a. separated and folded b. fractured and pulled apart c. both a and b d. collided and welded together"
+   },
+   {
+    "page": 227,
+    "source": "ONL-A",
+    "text": "(same)"
+   }
+  ]
+ },
+ {
+  "id": "T4-05",
+  "topic": 4,
+  "type": "Fill",
+  "answer": "axial plane (axial surface) ; inflection points",
+  "why": "Axial plane: سطح يقسم الطية إلى نصفين متماثلين تقريبًا. Inflection point: نقطة تغيّر انحناء الطية بين طيتين. Limbs = الجناحان. Hinge = خط أقصى انحناء.",
+  "trap": "",
+  "verify": false,
+  "concept": "Fold anatomy",
+  "pages": [
+   193
+  ],
+  "srcs": [
+   "MID-C"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 4.0,
+  "rank": 117,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "The surface which divides fold into two equal halves is known as ___"
+   },
+   {
+    "page": 193,
+    "source": "MID-C",
+    "text": "The ___ are the points where the sense of curvature changes from one fold into the next."
+   }
+  ]
+ },
+ {
+  "id": "T8-04",
+  "topic": 8,
+  "type": "Short",
+  "answer": "Hot spot / mantle plume (intraplate) e.g. Hawaii ; flood basalts ; fissure eruptions",
+  "why": "النشاط البركاني داخل الصفيحة (intraplate) سببه mantle plume / hot spot، مثل Hawaii و Yellowstone.",
+  "trap": "",
+  "verify": false,
+  "concept": "Intraplate volcanism",
+  "pages": [
+   64,
+   209
+  ],
+  "srcs": [
+   "T2-1999"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 4.0,
+  "rank": 118,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 209,
+    "source": "T2-1999",
+    "text": "(Q10) What is meant by intraplate volcanism? Give an example. (3+1 points)"
+   },
+   {
+    "page": 64,
+    "source": "T2-1999",
+    "text": "Intraplate volcanoes are caused by ___"
+   }
+  ]
+ },
+ {
+  "id": "T1-09",
+  "topic": 1,
+  "type": "MCQ",
+  "answer": "b) accretion",
+  "why": "Accretion = نمو الأرض بتجمّع الجسيمات والكويكبات (planetesimals). Differentiation = انفصال الأرض إلى طبقات.",
+  "trap": "الخلط بين accretion (نمو) و differentiation (تطبّق).",
+  "verify": false,
+  "concept": "Accretion vs differentiation",
+  "pages": [
+   194
+  ],
+  "srcs": [
+   "MID-C"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 3.5,
+  "rank": 119,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 194,
+    "source": "MID-C",
+    "text": "During the formation of the Earth, the planetesimals attracted additional material and continued to grow by the ___ of particles a. differentiation b. accretion c. outgassing d. deformation e. rotation"
+   }
+  ]
+ },
+ {
+  "id": "T1-14",
+  "topic": 1,
+  "type": "T/F",
+  "answer": "TRUE (sedimentary rocks form at Earth's surface)",
+  "why": "الصخور الرسوبية تتكون عند/قرب سطح الأرض من التجوية والترسيب.",
+  "trap": "",
+  "verify": true,
+  "concept": "Where sedimentary rocks form",
+  "pages": [
+   243
+  ],
+  "srcs": [
+   "ONL-A"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 3.5,
+  "rank": 120,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 243,
+    "source": "ONL-A",
+    "text": "Sedimentary rocks always originate at the surface of the geosphere. (T/F)"
+   }
+  ]
+ },
+ {
+  "id": "T14-09",
+  "topic": 14,
+  "type": "Fill",
+  "answer": "Tethys (Neo-Tethys) Ocean",
+  "why": "محيط التيثس (Neo-Tethys) انفتح بين الصفيحة العربية وأوراسيا، وإغلاقه أدى إلى إزاحة الأفيوليت وتكوين جبال الحجر.",
+  "trap": "",
+  "verify": true,
+  "concept": "Tethys Ocean",
+  "pages": [
+   19
+  ],
+  "srcs": [
+   "ONL-A"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 3.5,
+  "rank": 121,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 19,
+    "source": "ONL-A",
+    "text": "The ancient sea that was open around 120 million years ago and its closure resulted in the formation of the spectacular Oman's geology is called ___"
+   }
+  ]
+ },
+ {
+  "id": "T2-06",
+  "topic": 2,
+  "type": "Calc",
+  "answer": "d) 62 km² (9.4 km/yr × 6.6 yr = 62.04 → per km of ridge length)",
+  "why": "المساحة المضافة = معدل الانتشار × الزمن × طول الحافة. الخيارات غير مقروءة في الصفحة.",
+  "trap": "",
+  "verify": true,
+  "concept": "Spreading-rate calculation",
+  "pages": [
+   35
+  ],
+  "srcs": [
+   "ONL-A"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 3.5,
+  "rank": 122,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 35,
+    "source": "ONL-A",
+    "text": "Sea floor spreading at center of an ocean is taking place at a rate of 9.4 km/year. What will be the increased surface area of the ocean after 6.6 years of continuous and constant spreading?"
+   }
+  ]
+ },
+ {
+  "id": "T3-09",
+  "topic": 3,
+  "type": "T/F",
+  "answer": "FALSE (likely) — the lower mantle is rigid/strong but still flows very slowly (solid-state convection)",
+  "why": "الوشاح كله صلب لكنه يتحرك ببطء شديد (يزحف). الوشاح السفلي أقوى من الـ asthenosphere.",
+  "trap": "",
+  "verify": true,
+  "concept": "Lower mantle",
+  "pages": [
+   239
+  ],
+  "srcs": [
+   "ONL-A"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 3.5,
+  "rank": 123,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 239,
+    "source": "ONL-A",
+    "text": "Lower mantle is rigid layer but it cannot flow. (T/F)"
+   }
+  ]
+ },
+ {
+  "id": "T4-07",
+  "topic": 4,
+  "type": "MCQ",
+  "answer": "a) listric normal fault",
+  "why": "Listric fault: صدع مستوى سطحه مقعر ومنحنٍ، يقل ميله مع العمق. غالبًا normal.",
+  "trap": "",
+  "verify": false,
+  "concept": "Listric fault",
+  "pages": [
+   197
+  ],
+  "srcs": [
+   "MID-C"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 3.5,
+  "rank": 124,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 197,
+    "source": "MID-C",
+    "text": "When the fault plane is curved the fault is known as ___ a. listric normal fault b. thrust fault c. listric reverse fault d. listric strike-slip fault"
+   }
+  ]
+ },
+ {
+  "id": "T4-10",
+  "topic": 4,
+  "type": "MCQ-multi",
+  "answer": "All four: confining pressure, temperature, time, rock type",
+  "why": "العوامل المؤثرة في تشوّه الصخور: الضغط المحيط، الحرارة، الزمن، نوع الصخر (ومعه السوائل).",
+  "trap": "",
+  "verify": false,
+  "concept": "Deformation factors",
+  "pages": [
+   16
+  ],
+  "srcs": [
+   "ONL-A"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 3.5,
+  "rank": 125,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 16,
+    "source": "ONL-A",
+    "text": "Factors that affect how rocks deform are — a. confining pressure b. temperature c. time d. the type of rock"
+   }
+  ]
+ }
+]
