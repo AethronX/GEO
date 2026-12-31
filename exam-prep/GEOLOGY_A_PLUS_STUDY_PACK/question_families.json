@@ -541,6 +541,7 @@
    160,
    164,
    165,
+   172,
    179,
    188,
    193,
@@ -557,7 +558,7 @@
    "QZ1-2004",
    "T1-2009"
   ],
-  "occ": 12,
+  "occ": 13,
   "nsrc": 6,
   "fin": 0,
   "score": 24.0,
@@ -623,6 +624,11 @@
     "page": 165,
     "source": "ONL-B",
     "text": "Referring to the diagram above, path A is: a. cooling and uplift b. weathering and deposition c. burial and lithification d. cooling and crystallization → c (official ✓)"
+   },
+   {
+    "page": 172,
+    "source": "ONL-B",
+    "text": "Referring to the diagram what factor(s) are responsible for path C (sedimentary → metamorphic)? a. heat and pressure b. melting c. burial and lithification d. crystallization → a (official ✓)"
    }
   ]
  },
@@ -6262,6 +6268,41 @@
   ]
  },
  {
+  "id": "T12-10",
+  "topic": 12,
+  "type": "Diagram",
+  "answer": "NEEDS VERIFICATION: c is false (Dike A and Fault A do not meet). a and b cannot be decided by cross-cutting because Dike A touches neither the sill nor Fault B. d depends on whether Dike A stops beneath the shale (if it does, d is true).",
+  "why": "قاعدة cross-cutting تعمل فقط بين جسمين يتقاطعان فعلًا. ابحث أولًا: هل يلمس الجسمان بعضهما؟ إن لم يلمسا فلا يمكن الحكم بالقطع.",
+  "trap": "«Select one or more»: لا تختر عبارة لا يثبتها الرسم.",
+  "verify": true,
+  "concept": "Block-diagram cross-cutting statements",
+  "pages": [
+   26,
+   256
+  ],
+  "srcs": [
+   "ONL-A"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 4.0,
+  "rank": 116,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 26,
+    "source": "ONL-A",
+    "text": "The following statements are correct based on the diagram below (block diagram: conglomerate, shale, sandstone, sill, batholith, Dike A, Dike B, Fault A, Fault B). Select one or more: a. Dike A is younger than the sill b. Dike A is younger than Fault B c. Dike A cross cuts fault A d. Shale is younger than Dike A"
+   },
+   {
+    "page": 256,
+    "source": "ONL-A",
+    "text": "(same, online copy, rotated photo)"
+   }
+  ]
+ },
+ {
   "id": "T2-15",
   "topic": 2,
   "type": "MCQ",
@@ -6281,7 +6322,7 @@
   "nsrc": 1,
   "fin": 0,
   "score": 4.0,
-  "rank": 116,
+  "rank": 117,
   "tier": "C",
   "variants": [
    {
@@ -6315,7 +6356,7 @@
   "nsrc": 1,
   "fin": 0,
   "score": 4.0,
-  "rank": 117,
+  "rank": 118,
   "tier": "C",
   "variants": [
    {
@@ -6327,6 +6368,40 @@
     "page": 193,
     "source": "MID-C",
     "text": "The ___ are the points where the sense of curvature changes from one fold into the next."
+   }
+  ]
+ },
+ {
+  "id": "T5-13",
+  "topic": 5,
+  "type": "Calc",
+  "answer": "S−P = 08:05.2 − 07:58.2 = 7 min ; Δ = 7 ÷ (1/300 − 1/500) = 5250 km ; t0 = tp − Δ/Vp = 07:58.2 − 10.5 min = 07 h 47.7 min",
+  "why": "من سجل الزلزال: الفرق بين وصول S و P يحدد المسافة: d = (ts − tp) ÷ (1/Vs − 1/Vp). وقت الحدوث: t0 = tp − d/Vp. نفس الطريقة في Lab 5 (Earthquakes).",
+  "trap": "وقت الحدوث = ساعة كاملة (07 h 47.7 min) وليس 7.7 min. الطالب كتب 7.7 min فأُعطي ✗.",
+  "verify": false,
+  "concept": "S–P epicentral distance & origin time",
+  "pages": [
+   200
+  ],
+  "srcs": [
+   "T2-1999"
+  ],
+  "occ": 2,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 4.0,
+  "rank": 119,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 200,
+    "source": "T2-1999",
+    "text": "QUESTION 7 (5 Points): P-wave arrival 07 Hrs 58.2 Min, S-wave arrival 08 Hrs 05.2 Min. Calculate (i) S-P time difference (ii) epicentral distance (Δ) and (iii) origin time (t0). Use Vp = 500 km/min and Vs = 300 km/min."
+   },
+   {
+    "page": 200,
+    "source": "T2-1999",
+    "text": "QUESTION 6 (4 Points): Draw a figure with labels showing different earthquake parameters as discussed in the class: focus, epicentre, epicentral distance, focal depth"
    }
   ]
  },
@@ -6350,7 +6425,7 @@
   "nsrc": 1,
   "fin": 0,
   "score": 4.0,
-  "rank": 118,
+  "rank": 120,
   "tier": "C",
   "variants": [
    {
@@ -6384,7 +6459,7 @@
   "nsrc": 1,
   "fin": 0,
   "score": 3.5,
-  "rank": 119,
+  "rank": 121,
   "tier": "C",
   "variants": [
    {
@@ -6413,13 +6488,42 @@
   "nsrc": 1,
   "fin": 0,
   "score": 3.5,
-  "rank": 120,
+  "rank": 122,
   "tier": "C",
   "variants": [
    {
     "page": 243,
     "source": "ONL-A",
     "text": "Sedimentary rocks always originate at the surface of the geosphere. (T/F)"
+   }
+  ]
+ },
+ {
+  "id": "T12-11",
+  "topic": 12,
+  "type": "Diagram",
+  "answer": "NEEDS VERIFICATION: the photo of the cross-section is cut off. The student wrote B (oldest) and C (youngest); this cannot be checked from the page.",
+  "why": "الأقدم: أسفل طبقة لم يقطعها شيء. الأحدث: الجسم الذي يقطع كل شيء (dike أو fault) أو الطبقة فوق سطح التعرية.",
+  "trap": "",
+  "verify": true,
+  "concept": "Cross-section oldest / youngest unit",
+  "pages": [
+   197
+  ],
+  "srcs": [
+   "MID-C"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 3.5,
+  "rank": 123,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 197,
+    "source": "MID-C",
+    "text": "19. Using the cross-section, the oldest rock unit is ___ and the youngest rock unit is ___ (units A–D; figure cut off in the photo)"
    }
   ]
  },
@@ -6442,7 +6546,7 @@
   "nsrc": 1,
   "fin": 0,
   "score": 3.5,
-  "rank": 121,
+  "rank": 124,
   "tier": "C",
   "variants": [
    {
@@ -6471,7 +6575,7 @@
   "nsrc": 1,
   "fin": 0,
   "score": 3.5,
-  "rank": 122,
+  "rank": 125,
   "tier": "C",
   "variants": [
    {
@@ -6500,7 +6604,7 @@
   "nsrc": 1,
   "fin": 0,
   "score": 3.5,
-  "rank": 123,
+  "rank": 126,
   "tier": "C",
   "variants": [
    {
@@ -6529,7 +6633,7 @@
   "nsrc": 1,
   "fin": 0,
   "score": 3.5,
-  "rank": 124,
+  "rank": 127,
   "tier": "C",
   "variants": [
    {
@@ -6558,13 +6662,42 @@
   "nsrc": 1,
   "fin": 0,
   "score": 3.5,
-  "rank": 125,
+  "rank": 128,
   "tier": "C",
   "variants": [
    {
     "page": 16,
     "source": "ONL-A",
     "text": "Factors that affect how rocks deform are — a. confining pressure b. temperature c. time d. the type of rock"
+   }
+  ]
+ },
+ {
+  "id": "T4-14",
+  "topic": 4,
+  "type": "Diagram",
+  "answer": "b) right-lateral strike-slip fault (official ✓)",
+  "why": "صف البامبو انقطع وانزاح أفقيًا ← الحركة أفقية موازية لاتجاه الصدع = strike-slip. قف على كتلة وانظر للكتلة المقابلة: إذا تحركت لليمين فهو right-lateral (dextral).",
+  "trap": "لا يهم من أي جهة تنظر: الكتلة المقابلة تتحرك لنفس الجهة دائمًا.",
+  "verify": false,
+  "concept": "Strike-slip fault from offset feature",
+  "pages": [
+   170
+  ],
+  "srcs": [
+   "ONL-B"
+  ],
+  "occ": 1,
+  "nsrc": 1,
+  "fin": 0,
+  "score": 3.5,
+  "rank": 129,
+  "tier": "C",
+  "variants": [
+   {
+    "page": 170,
+    "source": "ONL-B",
+    "text": "In the following block diagram (row of bamboo offset), what kind of fault is illustrated? a. left-lateral strike-slip fault b. right-lateral strike-slip fault c. strike-dip fault d. slip-dip fault → b (official ✓)"
    }
   ]
  }

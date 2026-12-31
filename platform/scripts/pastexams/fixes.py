@@ -139,3 +139,24 @@ F('T5-12', 5, 'Diagram', 'Label: lithosphere (rigid, top ~100 km) → asthenosph
   'رسم سرعات P و S مع العمق: عند ~2900 km تختفي موجات S (لب خارجي سائل) وتنخفض سرعة P فجأة. عند ~5150 km تزيد سرعة P (لب داخلي صلب). المنطقة قليلة السرعة قرب 100–250 km = asthenosphere.',
   [(8, 'Q6. Complete the diagram below by filling in the blanks. This is a graph of P and S wave velocities against depth in the Earth (7 Points)')],
   img=True, c='P/S velocity–depth graph')
+
+# --- Diagram questions found in the diagrams pass (31 Dec): previously missing from the bank ---
+add('T3-08', (172, 'Referring to the diagram what factor(s) are responsible for path C (sedimentary → metamorphic)? a. heat and pressure b. melting c. burial and lithification d. crystallization → a (official ✓)'))
+F('T4-14', 4, 'Diagram', 'b) right-lateral strike-slip fault (official ✓)',
+  'صف البامبو انقطع وانزاح أفقيًا ← الحركة أفقية موازية لاتجاه الصدع = strike-slip. قف على كتلة وانظر للكتلة المقابلة: إذا تحركت لليمين فهو right-lateral (dextral).',
+  [(170, 'In the following block diagram (row of bamboo offset), what kind of fault is illustrated? a. left-lateral strike-slip fault b. right-lateral strike-slip fault c. strike-dip fault d. slip-dip fault → b (official ✓)')],
+  trap='لا يهم من أي جهة تنظر: الكتلة المقابلة تتحرك لنفس الجهة دائمًا.', img=True, c='Strike-slip fault from offset feature')
+F('T12-10', 12, 'Diagram', 'NEEDS VERIFICATION: c is false (Dike A and Fault A do not meet). a and b cannot be decided by cross-cutting because Dike A touches neither the sill nor Fault B. d depends on whether Dike A stops beneath the shale (if it does, d is true).',
+  'قاعدة cross-cutting تعمل فقط بين جسمين يتقاطعان فعلًا. ابحث أولًا: هل يلمس الجسمان بعضهما؟ إن لم يلمسا فلا يمكن الحكم بالقطع.',
+  [(26, 'The following statements are correct based on the diagram below (block diagram: conglomerate, shale, sandstone, sill, batholith, Dike A, Dike B, Fault A, Fault B). Select one or more: a. Dike A is younger than the sill b. Dike A is younger than Fault B c. Dike A cross cuts fault A d. Shale is younger than Dike A'),
+   (256, '(same, online copy, rotated photo)')],
+  trap='«Select one or more»: لا تختر عبارة لا يثبتها الرسم.', ver=True, img=True, c='Block-diagram cross-cutting statements')
+F('T12-11', 12, 'Diagram', 'NEEDS VERIFICATION: the photo of the cross-section is cut off. The student wrote B (oldest) and C (youngest); this cannot be checked from the page.',
+  'الأقدم: أسفل طبقة لم يقطعها شيء. الأحدث: الجسم الذي يقطع كل شيء (dike أو fault) أو الطبقة فوق سطح التعرية.',
+  [(197, '19. Using the cross-section, the oldest rock unit is ___ and the youngest rock unit is ___ (units A–D; figure cut off in the photo)')],
+  ver=True, img=True, c='Cross-section oldest / youngest unit')
+F('T5-13', 5, 'Calc', 'S−P = 08:05.2 − 07:58.2 = 7 min ; Δ = 7 ÷ (1/300 − 1/500) = 5250 km ; t0 = tp − Δ/Vp = 07:58.2 − 10.5 min = 07 h 47.7 min',
+  'من سجل الزلزال: الفرق بين وصول S و P يحدد المسافة: d = (ts − tp) ÷ (1/Vs − 1/Vp). وقت الحدوث: t0 = tp − d/Vp. نفس الطريقة في Lab 5 (Earthquakes).',
+  [(200, 'QUESTION 7 (5 Points): P-wave arrival 07 Hrs 58.2 Min, S-wave arrival 08 Hrs 05.2 Min. Calculate (i) S-P time difference (ii) epicentral distance (Δ) and (iii) origin time (t0). Use Vp = 500 km/min and Vs = 300 km/min.'),
+   (200, 'QUESTION 6 (4 Points): Draw a figure with labels showing different earthquake parameters as discussed in the class: focus, epicentre, epicentral distance, focal depth')],
+  trap='وقت الحدوث = ساعة كاملة (07 h 47.7 min) وليس 7.7 min. الطالب كتب 7.7 min فأُعطي ✗.', img=True, c='S–P epicentral distance & origin time')
