@@ -1,5 +1,5 @@
 # 08 — Smart priority revision: one file, ordered by evidence-based priority.
-import sys, pathlib, collections
+import sys, pathlib, collections, re
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_pack as bp
 from build_pack import FAM, RANK, TOPICS, TN, TAR, occ_t, fin_t, TOT, FIN_TOT, pct, e, CONF, CROP_OF
@@ -11,10 +11,47 @@ LVL = lambda t: '🔴' if TP[t] >= 9 else ('🟠' if TP[t] >= 5.5 else '🟢')
 ICON = {'A': '🔴', 'B': '🟠', 'C': '🟢'}
 EXTRA = '''.big{font-size:12.2px}.fx{direction:ltr;text-align:left;font-family:Inter;background:#f3f7f6;border:1px dashed #9cc3bd;border-radius:7px;padding:6px 9px;margin:4px 0}
 .mn{background:#eef0fb;border-right:4px solid #5b63c9;padding:5px 9px;border-radius:6px;margin:6px 0}.self td:last-child{color:#fff}.self td:last-child:hover{color:#000}
-.chk{font-size:13px}.two{columns:2;column-gap:14px}.two .card{break-inside:avoid}'''
+.chk{font-size:13px}table.qa{font-size:10.4px}table.qa td{vertical-align:top}.qc{direction:ltr;text-align:left}.qc .fh{direction:rtl;text-align:right;margin-bottom:3px}.qq{margin:2px 0 3px;font-family:Inter}.ac .en{direction:ltr;text-align:left}.sp{border-top:1px dotted #9cb;margin-top:3px;padding-top:2px}.wy{color:#3d4b49;margin-top:3px}.tr{color:#9a3412;margin-top:3px}.toc li{margin:2px 0}.two{columns:2;column-gap:14px}.two .card{break-inside:avoid}'''
 bp.CSS += EXTRA
 
 def short(f): return f'<span class="en">{e(f["answer"])}</span>'
+from build_pack import source_of
+from sources import FINALS
+def split(t):
+    if ' → ' in t: q, a = t.rsplit(' → ', 1); return q.strip(), a.strip()
+    return t.strip(), None
+STOP = set('waves wave seismic rock rocks earth the a an of and or to in is are be by for on at as with from that this which what following all none above its it into than then each other only both more most less these those there their they can will was were has have not true false select one answer'.split())
+def toks(t): return {w for w in re.findall(r'[a-z0-9]+', t.lower()) if len(w) > 2 and w not in STOP}
+def qlist(f, k=3):
+    """Original wordings to show. Every shown question carries its OWN answer:
+    either the answer the bank recorded for that exact wording, or — for at most one wording —
+    the family answer, and only when that wording clearly matches it."""
+    vs = [v for v in f['variants'] if not v[1].startswith('(')]
+    seen, own, bare = set(), [], []
+    for p, t in sorted(vs, key=lambda v: (source_of(v[0]) not in FINALS, v[0])):
+        q, a = split(t); key = q.lower()[:70]
+        if key in seen: continue
+        seen.add(key); (own if a else bare).append((p, q, a))
+    at = toks(f['answer'])
+    sc = lambda v: len(toks(v[1] + ' ' + (v[2] or '')) & at)
+    cand = sorted(own + bare, key=lambda v: -sc(v))
+    best = next((v for v in cand if v[2] or sc(v) >= 3 or not own), None)
+    pick = [(best[0], best[1], best[2] or f['answer'])] if best else []
+    pick += [v for v in own if not best or v[0] != best[0] or v[1] != best[1]][:k - len(pick)]
+    pick.sort(key=lambda v: (source_of(v[0]) not in FINALS, v[0]))
+    return pick, max(0, len(own) + len(bare) - len(pick))
+def qa_row(f, k=3, why=True):
+    qs, more = qlist(f, k)
+    qh = ''.join(f'<div class="qq"><b>{i}.</b> {e(q)} <span class="pg">g{p:03d} · {e(source_of(p) or "")}{" ⭐" if source_of(p) in FINALS else ""}</span></div>' for i, (p, q, a) in enumerate(qs, 1))
+    if more: qh += f'<div class="small">+ {more} صيغة أخرى لنفس الفكرة (في الملف 03)</div>'
+    ah = ''.join(f'<div class="en"><b>{i}. ✅ {e(a)}</b></div>' for i, (p, q, a) in enumerate(qs, 1))
+    if why and f['why']: ah += f'<div class="wy">💡 {e(f["why"])}</div>'
+    if f['trap']: ah += f'<div class="tr">⚠️ {e(f["trap"])}</div>'
+    if f['verify']: ah += '<span class="tag nv">NEEDS VERIFICATION</span>'
+    head = (f'<div class="fh">☐ <b class="en">{e(f["concept"])}</b> <span class="small">#{f["rank"]} · تكرر في {f["nsrc"]} مصادر ({f["occ"]} مرة)'
+            f'{" · <b style=color:#c0392b>جاء في فاينل</b>" if f["fin"] else ""}</span></div>')
+    return f'<tr><td class="qc">{head}{qh}</td><td class="ac">{ah}</td></tr>'
+QA_HEAD = '<table class="qa"><tr><th style="width:56%">السؤال كما جاء في الاختبارات</th><th>الإجابة (غطِّ هذا العمود واختبر نفسك)</th></tr>'
 
 def build():
     B = [f'''<div class="cover"><h1>08 — ملف المراجعة الشامل بالأولوية</h1>
@@ -26,9 +63,14 @@ def build():
     B.append('<h2>ترتيب الموضوعات حسب الأولوية</h2><table><tr><th>#</th><th>الموضوع</th><th>نسبته في الفاينل</th><th>نسبته في كل الأوراق</th><th>الأولوية</th></tr>' + ''.join(
         f'<tr><td>{i}</td><td>{LVL(t)} T{t} {TAR[t]} <span class="small en">{TN[t]}</span></td><td>{pct(fin_t[t], FIN_TOT)}%</td><td>{pct(occ_t[t], TOT)}%</td><td><span class="bar" style="width:{TP[t] * 7:.0f}px"></span> {TP[t]}</td></tr>'
         for i, t in enumerate(ORDER, 1)) + '</table>')
-    # top 30 one page
-    B.append('<h2>🔴 الصفحة الذهبية: أهم 30 معلومة (الأكثر تكرارًا)</h2><table><tr><th>#</th><th>المفهوم</th><th>الإجابة التي تأتي في الاختبار</th></tr>' + ''.join(
-        f'<tr><td>{f["rank"]}</td><td class="en"><b>{e(f["concept"])}</b> <span class="small">T{f["topic"]} · {f["nsrc"]} مصادر</span></td><td>{short(f)}{" ⚠" if f["verify"] else ""}</td></tr>' for f in RANK[:30]) + '</table>')
+    B.append('<h2>📊 متتبّع اللفّات (ضع ✔ عند إنهاء كل لفة)</h2><table><tr><th>الموضوع</th><th>عدد الأسئلة</th><th>لفة 1 🔴</th><th>لفة 2 🟠</th><th>لفة 3 🟢</th><th>أخطائي</th></tr>' + ''.join(
+        f'<tr><td>{LVL(t)} T{t} {TAR[t]}</td><td>{sum(1 for f in FAM if f["topic"] == t)}</td><td>☐</td><td>☐</td><td>☐</td><td></td></tr>' for t in ORDER) + '</table>')
+    # contents
+    B.append('<h2>📑 محتويات الملف</h2><ol class="toc"><li>🔴 الصفحات الذهبية: أهم 30 سؤالًا مع إجاباتها</li><li>🔴 ورقة الحسابات</li><li>🔴 الرسومات (التفصيل في الملف 10)</li><li>🧠 حيل للحفظ</li>'
+             + ''.join(f'<li>{LVL(t)} T{t} {TAR[t]}</li>' for t in ORDER) + '<li>🔄 أزواج يخلط بينها الطلاب</li><li>🎯 كيف تجيب على كل نوع سؤال</li><li>✅ قائمة التحقق</li></ol>'
+             '<div class="note">كل بند فيه: <b>السؤال كما جاء في الاختبار</b> (⭐ = من ورقة فاينل) ← <b>الإجابة</b> ← السبب ← الفخ. ضع ✔ في المربع ☐ عندما تجيب صح بدون نظر.</div>')
+    # top 30 as questions
+    B.append('<h2 class="pb">🔴 الصفحات الذهبية: أهم 30 سؤالًا (الأكثر تكرارًا)</h2>' + QA_HEAD + ''.join(qa_row(f, 2, why=False) for f in RANK[:30]) + '</table>')
     # calculations
     B.append('''<h2>🔴 ورقة الحسابات (تتكرر بأرقام جديدة كل مرة)</h2>
 <div class="card"><b>1) حركة الصفيحة في عمرك</b> <span class="pg">g027 g073 g093 g217 g219 g225 g256</span>
@@ -74,15 +116,12 @@ def build():
         fs = sorted([f for f in FAM if f['topic'] == t], key=lambda f: f['rank'])
         B.append(f'<h2 class="pb">{LVL(t)} {i}. T{t} — {TAR[t]} <span class="en" style="font-weight:400">· {TN[t]}</span></h2>'
                  f'<div class="small">الفاينل {pct(fin_t[t], FIN_TOT)}% · كل الأوراق {pct(occ_t[t], TOT)}% · {len(fs)} عائلة أسئلة</div>')
+        mins = sum({'A': 4, 'B': 2.5, 'C': 1.5}[f['tier']] for f in fs)
+        B.append(f'<div class="small">⏱ وقت مقترح: {mins:.0f} دقيقة · ابدأ بـ: ' + '، '.join(f'<span class="en">{e(f["concept"])}</span>' for f in fs[:3]) + '</div>')
         for tier in 'ABC':
             ft = [f for f in fs if f['tier'] == tier]
             if not ft: continue
-            B.append(f'<h3>{ICON[tier]} أولوية {tier}</h3>' + ''.join(
-                f'<div class="card"><b class="en">{e(f["concept"])}</b> <span class="small">#{f["rank"]} · {f["nsrc"]} مصادر{" · فاينل" if f["fin"] else ""}</span>'
-                f'{" <span class=tag nv>NEEDS VERIFICATION</span>" if f["verify"] else ""}<div class="ans"><b>الجواب:</b> {short(f)}</div><div class="ans">{e(f["why"])}</div>'
-                + (f'<div class="ans"><b>⚠️</b> {e(f["trap"])}</div>' if f['trap'] else '') + f'<div class="pg">{bp.pages_str(f)}</div></div>' for f in ft))
-        B.append('<h3>✍️ اختبر نفسك (غطِّ عمود الإجابة)</h3><table class="self"><tr><th style="width:62%">السؤال الأصلي</th><th>الإجابة</th></tr>' + ''.join(
-            f'<tr><td class="en">{e(f["variants"][0][1][:230])} <span class="pg">g{f["variants"][0][0]:03d}</span></td><td class="en" style="color:#1d2726">{e(f["answer"][:140])}</td></tr>' for f in fs[:6]) + '</table>')
+            B.append(f'<h3>{ICON[tier]} أولوية {tier} ({len(ft)})</h3>' + QA_HEAD + ''.join(qa_row(f) for f in ft) + '</table>')
     B.append('<h2>🔄 أزواج يخلط بينها الطلاب</h2><table><tr><th>English</th><th>الفرق</th></tr>' + ''.join(f'<tr><td class="en">{a}</td><td>{b}</td></tr>' for a, b in CONF) + '</table>')
     B.append('<h2>🎯 كيف تجيب على كل نوع سؤال</h2><table><tr><th>النوع</th><th>الاستراتيجية</th></tr>' + ''.join(f'<tr><td>{a}</td><td>{b}</td></tr>' for a, b in [
         ('T/F', 'ابحث عن الكلمة المبدّلة أو المطلقة: always، all، only، youngest، atmosphere، seismogram، island arc. نصف جملة صحيح ونصفها خاطئ = False.'),
@@ -98,7 +137,7 @@ def build():
         'أحسب حركة الصفيحة وعمر النصف بأي أرقام', 'أرسم الصدوع الستة (normal، reverse، dextral، graben، anticline، overfold) مع التسميات',
         'أرتب: الأزمنة، درجة التحول، Mohs، Bowen، اللزوجة، الأفيوليت', 'أكمل عمود عُمان A/B/C وأشرح pillow lava',
         'أكمل جدول الصهارة (silica %، النوع، البركاني، الجوفي) وجدول الحبيبات', 'أقرأ رسم P/S ومنحنى التحلل والمقطع الجيولوجي',
-        'أفرّق كل الأزواج المتشابهة في الجدول أعلاه', 'حللت الاختبار التجريبي 06 وصححته']) + '</div>')
+        'أفرّق كل الأزواج المتشابهة في الجدول أعلاه', 'حللت الاختبارات التجريبية 12 (1 و2 و3) وصححتها، ودرجتي 117 من 138 أو أكثر']) + '</div>')
     bp.render('08_SMART_PRIORITY_REVISION', ''.join(B), 'Smart Priority Revision')
 
 if __name__ == '__main__':
