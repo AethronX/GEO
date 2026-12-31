@@ -11,7 +11,7 @@ LVL = lambda t: '🔴' if TP[t] >= 9 else ('🟠' if TP[t] >= 5.5 else '🟢')
 ICON = {'A': '🔴', 'B': '🟠', 'C': '🟢'}
 EXTRA = '''.big{font-size:12.2px}.fx{direction:ltr;text-align:left;font-family:Inter;background:#f3f7f6;border:1px dashed #9cc3bd;border-radius:7px;padding:6px 9px;margin:4px 0}
 .mn{background:#eef0fb;border-right:4px solid #5b63c9;padding:5px 9px;border-radius:6px;margin:6px 0}.self td:last-child{color:#fff}.self td:last-child:hover{color:#000}
-.chk{font-size:13px}table.qa{font-size:10.4px}table.qa td{vertical-align:top}.qc{direction:ltr;text-align:left}.qc .fh{direction:rtl;text-align:right;margin-bottom:3px}.qq{margin:2px 0 3px;font-family:Inter}.ac .en{direction:ltr;text-align:left}.sp{border-top:1px dotted #9cb;margin-top:3px;padding-top:2px}.wy{color:#3d4b49;margin-top:3px}.tr{color:#9a3412;margin-top:3px}.toc li{margin:2px 0}.two{columns:2;column-gap:14px}.two .card{break-inside:avoid}'''
+.chk{font-size:13px}table.qa{font-size:10.4px}table.qa td{vertical-align:top}.qc{direction:ltr;text-align:left}.qc .fh{direction:rtl;text-align:right;margin-bottom:3px}.qq{margin:2px 0 3px;font-family:Inter}.ac .en{direction:ltr;text-align:left}.sp{border-top:1px dotted #9cb;margin-top:3px;padding-top:2px}.wy{color:#3d4b49;margin-top:3px}.tr{color:#9a3412;margin-top:3px}.toc li{margin:2px 0}.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.dg{border:1.3px solid #0e5a57;border-radius:9px;padding:5px 8px;break-inside:avoid;font-size:10.5px}.dg svg{max-height:48mm!important}.lab{direction:ltr;text-align:left;font-family:Inter;font-size:9.6px;background:#f3f7f6;border-radius:6px;padding:2px 6px;margin:3px 0}.two{columns:2;column-gap:14px}.two .card{break-inside:avoid}'''
 bp.CSS += EXTRA
 
 def short(f): return f'<span class="en">{e(f["answer"])}</span>'
@@ -66,13 +66,13 @@ def build():
     B.append('<h2>📊 متتبّع اللفّات (ضع ✔ عند إنهاء كل لفة)</h2><table><tr><th>الموضوع</th><th>عدد الأسئلة</th><th>لفة 1 🔴</th><th>لفة 2 🟠</th><th>لفة 3 🟢</th><th>أخطائي</th></tr>' + ''.join(
         f'<tr><td>{LVL(t)} T{t} {TAR[t]}</td><td>{sum(1 for f in FAM if f["topic"] == t)}</td><td>☐</td><td>☐</td><td>☐</td><td></td></tr>' for t in ORDER) + '</table>')
     # contents
-    B.append('<h2>📑 محتويات الملف</h2><ol class="toc"><li>🔴 الصفحات الذهبية: أهم 30 سؤالًا مع إجاباتها</li><li>🔴 ورقة الحسابات</li><li>🔴 الرسومات (التفصيل في الملف 10)</li><li>🧠 حيل للحفظ</li>'
+    B.append('<h2>📑 محتويات الملف</h2><ol class="toc"><li>🔴 الصفحات الذهبية: أهم 30 سؤالًا مع إجاباتها</li><li>🔴 ورقة الحسابات</li><li>🔴 الرسومات الـ 16 بالصور</li><li>🧠 حيل للحفظ</li>'
              + ''.join(f'<li>{LVL(t)} T{t} {TAR[t]}</li>' for t in ORDER) + '<li>🔄 أزواج يخلط بينها الطلاب</li><li>🎯 كيف تجيب على كل نوع سؤال</li><li>✅ قائمة التحقق</li></ol>'
              '<div class="note">كل بند فيه: <b>السؤال كما جاء في الاختبار</b> (⭐ = من ورقة فاينل) ← <b>الإجابة</b> ← السبب ← الفخ. ضع ✔ في المربع ☐ عندما تجيب صح بدون نظر.</div>')
     # top 30 as questions
     B.append('<h2 class="pb">🔴 الصفحات الذهبية: أهم 30 سؤالًا (الأكثر تكرارًا)</h2>' + QA_HEAD + ''.join(qa_row(f, 2, why=False) for f in RANK[:30]) + '</table>')
     # calculations
-    B.append('''<h2>🔴 ورقة الحسابات (تتكرر بأرقام جديدة كل مرة)</h2>
+    B.append('''<h2 class="pb">🔴 ورقة الحسابات (تتكرر بأرقام جديدة كل مرة)</h2>
 <div class="card"><b>1) حركة الصفيحة في عمرك</b> <span class="pg">g027 g073 g093 g217 g219 g225 g256</span>
 <div class="fx">distance (m) = years × rate (inch/yr) × 2.54 ÷ 100</div><div class="fx">85 × 2 = 170 in → ×2.54 = 431.8 cm → 4.3 m &nbsp;|&nbsp; 82 × 4.7 → 9.79 m &nbsp;|&nbsp; 88 × 4.4 → 9.83 m &nbsp;|&nbsp; 64 × 3.6 → 5.85 m</div></div>
 <div class="card"><b>2) عمر النصف</b> <span class="pg">g003 g006 g011 g013 g018 g084 g092 g195 g255</span>
@@ -85,24 +85,12 @@ def build():
 <div class="card"><b>5) المسافة إلى المركز السطحي</b> <span class="pg">g182 g200</span><div class="fx">S–P time difference ↑ → distance ↑ ; distance = Δt × (Vp·Vs)/(Vp − Vs) ; three stations → triangulation</div></div>
 <div class="card"><b>6) الطيات</b> <span class="pg">g007</span><div class="fx">wavelength = crest → crest ; amplitude = ½ (crest → trough height)</div></div>''')
     # diagrams
-    B.append('''<h2>🔴 الرسومات: ماذا ترسم وبماذا تسمّي</h2><div class="two">''' + ''.join(f'<div class="card"><b>{a}</b><div>{b}</div><div class="pg">{c}</div></div>' for a, b, c in [
-        ('Normal fault', 'شد (tension). الـ hanging wall ينزل. سهمان متعاكسان. يوجد في الحد المتباعد (divergent).', 'g180 g193 g198 g008'),
-        ('Reverse / thrust fault', 'ضغط (compression). الـ hanging wall يصعد. يوجد في الحد المتقارب. الـ thrust يضع صخورًا أقدم فوق أحدث.', 'g180 g198 g083 g009'),
-        ('Graben / Horst', 'Graben كتلة هابطة بين صدعين عاديين، و horst كتلة مرتفعة.', 'g180 g193 g158'),
-        ('Dextral fault', 'strike-slip: الكتلة المقابلة تتحرك لليمين (ارسم المنظر من فوق).', 'g180'),
-        ('Anticline / Syncline', 'Anticline محدب، أقدم الصخور في مركزه. Syncline مقعر، أحدثها في مركزه. سمِّ: limbs، hinge، axial plane.', 'g033 g195 g204 g180'),
-        ('Overfold (overturned)', 'axial plane مائل جدًا، والجناحان يميلان في نفس الاتجاه، وأحدهما تجاوز الوضع الرأسي.', 'g198 g217 g222 g227'),
-        ('Angular unconformity / Nonconformity / Disconformity', 'طبقات مائلة تحت أفقية / صخر ناري أو متحول تحت رسوبي / سطح تعرية بين طبقات متوازية.', 'g198 g221 g180'),
-        ('Pillow lava way-up', 'سطح علوي محدّب مستدير، وقاعدة مدبّبة تملأ الفراغ بين الوسائد التي تحتها.', 'g011'),
-        ('Ophiolite column (bottom → top)', 'peridotite ← Moho ← layered gabbro ← sheeted dykes ← pillow lava ← chert/sediments.', 'g011'),
-        ('Oman supersequences', 'C = Tertiary ؛ B = Hawasina + metamorphic sole + Semail ophiolite (فوق) ؛ A = Hajar Supergroup فوق صخور ما قبل البرمي.', 'g011 g076 g136 g258'),
-        ('Rock cycle', 'Igneous ← (uplift, weathering & erosion, deposition) ← sediments ← (burial & lithification) ← sedimentary ← (heat & pressure) ← metamorphic ← (melting) ← magma ← (cooling & crystallization).', 'g164 g165 g196'),
-        ('P/S velocity–depth graph', 'lithosphere ثم asthenosphere (منطقة سرعة منخفضة) ثم mantle. عند 2900 km تختفي S (لب خارجي سائل). عند 5150 km تزيد سرعة P (لب داخلي صلب).', 'g008'),
-        ('Decay curve', 'اقرأ الزمن عند 50% فهذا عمر النصف. العمر بعد n عمر = n × HL.', 'g010 g011'),
-        ('Cross-section ages', 'الجسم الذي يقطع طبقة أحدث منها (cross-cutting). ما فوق سطح التعرية أحدث مما قطعه هذا السطح. اللابة: الطبقة تحتها أقدم منها.', 'g009 g004'),
-        ('Solar system', 'Mercury، Venus، Earth، Mars: كواكب داخلية صخرية صغيرة كثيفة. Jupiter، Saturn، Uranus، Neptune: خارجية غازية كبيرة. Pluto ليس كوكبًا.', 'g010')]) + '</div>')
+    import build_draw as D
+    B.append('<h2 class="pb">🔴 الرسومات الـ 16 بالصور: ماذا ترسم وبماذا تسمّي</h2><div class="small">✏️ = سؤال يطلب رسمها · 🔍 = تأتي كسؤال على الرسم. الرسومات النموذجية من إعدادي للتوضيح، والأسئلة الأصلية في الملف 10.</div><div class="dgrid">' + ''.join(
+        f'<div class="dg"><b>{i}. {x[1]}</b> <span class="en small">{e(x[0])}</span> {"✏️" if x[2] == "draw" else "🔍"}{" <b style=color:#c0392b>· فاينل</b>" if x[4] else ""}'
+        f'{x[5]}<div class="lab">{e(x[6])}</div><div class="small">💡 {e(x[7])}</div></div>' for i, x in enumerate(D.X, 1)) + '</div>')
     # mnemonics
-    B.append('<h2>🧠 حيل للحفظ</h2>' + ''.join(f'<div class="mn">{x}</div>' for x in [
+    B.append('<h2 class="pb">🧠 حيل للحفظ</h2>' + ''.join(f'<div class="mn">{x}</div>' for x in [
         '<b>Mohs 1→10</b>: Talc، Gypsum، Calcite، Fluorite، Apatite، Orthoclase، Quartz، Topaz، Corundum، Diamond. جملة للحفظ: <span class="en">"Tall Girls Can Flirt And Other Queer Things Can Do"</span>. الظفر 2.5، والزجاج 5.5.',
         '<b>الزمن من الأقدم</b>: Pre → Paleo → Meso → Ceno (قديم ← متوسط ← حديث). العصور: Triassic ← Jurassic ← Cretaceous ← Tertiary ← Quaternary. الإنسان في Pleistocene.',
         '<b>درجة التحول من الأدنى</b>: Slate ← Phyllite ← Schist ← Gneiss. جملة للحفظ: <span class="en">"Some People Should Graduate"</span>.',
@@ -122,7 +110,7 @@ def build():
             ft = [f for f in fs if f['tier'] == tier]
             if not ft: continue
             B.append(f'<h3>{ICON[tier]} أولوية {tier} ({len(ft)})</h3>' + QA_HEAD + ''.join(qa_row(f) for f in ft) + '</table>')
-    B.append('<h2>🔄 أزواج يخلط بينها الطلاب</h2><table><tr><th>English</th><th>الفرق</th></tr>' + ''.join(f'<tr><td class="en">{a}</td><td>{b}</td></tr>' for a, b in CONF) + '</table>')
+    B.append('<h2 class="pb">🔄 أزواج يخلط بينها الطلاب</h2><table><tr><th>English</th><th>الفرق</th></tr>' + ''.join(f'<tr><td class="en">{a}</td><td>{b}</td></tr>' for a, b in CONF) + '</table>')
     B.append('<h2>🎯 كيف تجيب على كل نوع سؤال</h2><table><tr><th>النوع</th><th>الاستراتيجية</th></tr>' + ''.join(f'<tr><td>{a}</td><td>{b}</td></tr>' for a, b in [
         ('T/F', 'ابحث عن الكلمة المبدّلة أو المطلقة: always، all، only، youngest، atmosphere، seismogram، island arc. نصف جملة صحيح ونصفها خاطئ = False.'),
         ('Select one or more', 'قيّم كل خيار وحده (صح أو خطأ)، واختر كل الصحيح. الخيارات تتكرر بترتيب مختلف.'),
