@@ -8,7 +8,7 @@ bp.CSS += '''.big{font-size:12.5px}.step{border:2px solid #0e5a57;border-radius:
 def rows(items): return ''.join(f'<tr><td><span class="box"></span></td><td>{a}</td><td>{b}</td><td>{c}</td></tr>' for a, b, c in items)
 T = '<table><tr><th style="width:5%">✔</th><th style="width:30%">المهمة</th><th style="width:15%">المدة</th><th>من أين بالضبط</th></tr>'
 B = ['''<div class="cover"><h1>00 — الخطة الوحيدة 🎯</h1><div class="sub big">هذه الورقة تلغي كل الخطط السابقة. امشِ عليها من أعلى لأسفل وضع ✔ بعد كل مهمة.</div>
-<div class="ok big"><b>تحتاج ملفين فقط:</b><br>📘 <b>08_SMART_PRIORITY_REVISION</b>: للمذاكرة والمراجعة.<br>📝 <b>06_MOCK_FINAL_EXAM</b> + <b>KEY</b>: للاختبار التجريبي.<br>🎨 <b>09_DIAGRAMS_FINAL_ONLY</b>: رسومات الفاينل للقراءة والتسمية · ✏️ <b>10_ALL_DRAWINGS</b>: كل الرسومات (16): المطلوب رسمها + التي تأتي كسؤال.</div>
+<div class="ok big"><b>تحتاج ملفين فقط:</b><br>📘 <b>08_SMART_PRIORITY_REVISION</b>: للمذاكرة والمراجعة.<br>📝 <b>06_MOCK_FINAL_EXAM</b> + <b>KEY</b>: للاختبار التجريبي.<br>🎨 <b>09_DIAGRAMS_FINAL_ONLY</b>: رسومات الفاينل للقراءة والتسمية · ✏️ <b>10_ALL_DRAWINGS</b>: كل الرسومات (16) · 📝 <b>12_PRACTICE_FINAL 1–3</b>: ثلاثة اختبارات بشكل الفاينل.</div>
 <div class="no big"><b>❌ لا تفتح الملفات القديمة</b> (TOPIC_PACKS، Mock 03، PRINT booklet، الخطط السابقة) ولا الملفات 01–05 و07.<br>
 الملف 08 مبني من أسئلة الاختبارات الحقيقية ويغطي كل المواضيع، فالرجوع للقديم تكرار وتشتيت. الملفات 03 و04 فقط للرجوع إلى سؤال معيّن عند الحاجة.</div></div>''',
  '''<h2>❓ هل أعيد مذاكرة ما ذاكرته سابقًا؟</h2><div class="big"><b>لا تعِد القراءة من البداية. اختبر نفسك فقط:</b></div>
