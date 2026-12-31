@@ -136,19 +136,30 @@ def page(i, t):
             f'<div class="map"><svg class="ln"></svg><div class="col">{left}</div><div class="ctr"><div class="core"><div class="a">{TAR[t]}</div><div class="e">{TN[t]}</div><div class="k">🔑 {hook}</div></div></div><div class="col">{right}</div></div>'
             f'<div class="ft">{ft}</div></div>')
 
-def build():
+BW_CSS = '''.br{border-width:1.6px;border-color:#000!important}.red{box-shadow:none;border-width:3px}.br h4{color:#000}.br h4 .n{background:#000}
+.core{background:#fff;color:#000;border:3.5px solid #000}.core .k{background:#000;color:#fff}.hd{border-bottom-color:#000}.hd .bd{background:#fff;border:1px solid #000}
+.trap{background:#fff;border:1px solid #000;border-left:4px solid #000}.nv{border-style:dashed}.cv h1{color:#000}.cv .st{background:#fff;border:1.5px solid #000}'''
+BW_SUB = [('🔴', '★'), ('🟠', '◆'), ('🟢', '○'), ('⚠️', '<b>!</b>'), ('🔑', '⚑'), ('🧠', ''), ('1️⃣', '1)'), ('2️⃣', '2)'), ('3️⃣', '3)')]
+
+def build(bw=False):
     cover = ('<div class="pg cv"><h1>13 — الخرائط الذهنية 🧠</h1><div style="font-size:16px">خريطة واحدة لكل موضوع، مرتّبة حسب أهميته في الفاينل. كل معلومة فيها تكررت في الاختبارات السابقة.</div>'
              '<div class="st"><b>طريقة الحفظ (3 دقائق لكل خريطة):</b><br>1️⃣ انظر للخريطة دقيقة واحدة: المركز ثم الفروع بالترتيب 1، 2، 3…<br>2️⃣ اقلب الورقة، وارسم الخريطة من ذاكرتك على ورقة بيضاء.<br>'
              '3️⃣ قارن، وأكمل الناقص بقلم أحمر. الناقص هو ما تراجعه في المرة القادمة.<br>🔴 = فرع يأتي كثيرًا في الفاينل · 🔑 = جملة تذكير للموضوع كله · ⚠️ = الفخ الأشهر.</div>'
              '<table><tr><th>#</th><th>الموضوع</th><th>الأولوية</th><th>نسبته في الفاينل</th></tr>'
              + ''.join(f'<tr><td>{i}</td><td>{LVL(t)} T{t} {TAR[t]} <span style="font-family:Inter;font-size:12px">{TN[t]}</span></td><td>{TP[t]}</td><td>{pct(fin_t[t], FIN_TOT)}%</td></tr>' for i, t in enumerate(ORDER, 1))
              + '</table></div>')
-    doc = f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>/*FONTS*/{CSS}</style>{JS}</head><body>{cover}' + ''.join(page(i, t) for i, t in enumerate(ORDER, 1)) + '</body></html>'
-    h = bp.TMP / 'mindmaps.html'; h.write_text(doc, encoding='utf-8')
-    out = bp.OUT / '13_MIND_MAPS.pdf'
+    css = CSS + (BW_CSS if bw else '')
+    if bw:
+        cover = cover.replace('🔴 = فرع', '★ = فرع')
+    doc = f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>/*FONTS*/{css}</style>{JS}</head><body>{cover}' + ''.join(page(i, t) for i, t in enumerate(ORDER, 1)) + '</body></html>'
+    if bw:
+        for a, b in BW_SUB: doc = doc.replace(a, b)
+        doc = doc.replace("getComputedStyle(b).getPropertyValue('--c')", "'#000'").replace('stroke-width="5"', 'stroke-width="2.4"').replace('opacity=".85"', "stroke-dasharray=\"'+(i++%2?'7 4':'1 0')+'\"").replace("m.querySelectorAll('.br').forEach(function(b){", "var i=0;m.querySelectorAll('.br').forEach(function(b){")
+    h = bp.TMP / ('mindmaps_bw.html' if bw else 'mindmaps.html'); h.write_text(doc, encoding='utf-8')
+    out = bp.OUT / ('13_MIND_MAPS_BW.pdf' if bw else '13_MIND_MAPS.pdf')
     subprocess.run(['node', str(bp.ROOT / 'platform/scripts/pdf_render_landscape.js'), str(h), str(out)], check=True, cwd=str(bp.ROOT / 'platform'))
     print(out)
 
 if __name__ == '__main__':
     assert set(M) == set(ORDER), set(ORDER) ^ set(M)
-    build()
+    build(); build(bw=True)
