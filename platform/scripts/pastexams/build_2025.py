@@ -33,7 +33,7 @@ F = [
  (8, 12, 'Which is used by geologists to determine the relative ages in a rock sequence?', 'A. stratigraphy · B. fossils · C. cross-cutting relationship · D. all of these', 'D. All of these', 'الثلاثة أدوات للتأريخ النسبي', '', 'ALL'),
  (9, 2, 'Mid-ocean ridges are places where old oceanic crust is destroyed. (T/F)', '', 'F', 'Ridges تُنشئ قشرة جديدة، والقديمة تُستهلك في trenches (subduction)', 'destroyed ↔ created', 'FLIP'),
  (14, 13, 'Half-life 500 yr; only 6.25% of the parent is left. Estimate the age (no precise calculation):', 'A. 500 · B. 1000 · C. 1500 · D. 2000 yr', 'D. 2000 years', '100←50←25←12.5←6.25، أي 4 أعمار نصف × 500 = 2000', 'لا تضرب في 6.25 ولا تقسم. عُدّ القفزات', 'GRAPH'),
- (15, 13, 'Approximately how much of the parent isotope remains after 3.5 half-lives?', 'A. 16% · B. 12% · C. 4% · D. 8%', 'D. 8%', 'بعد 3 = 12.5%، وبعد 4 = 6.25%، فبعد 3.5 بينهما ≈ 8.8%، والأقرب 8%', '12% قريبة من 12.5% لكنها بعد 3 فقط، وهذا فخ', 'GRAPH'),
+ (15, 13, 'Approximately how much of the parent isotope remains after 3.5 half-lives?', 'A. 16% · B. 12% · C. 4% · D. 8%', 'D. 8% (حسابيًا) ⚠️ NEEDS VERIFICATION', 'حسابيًا (½)^3.5 = 8.8%، بين 12.5% و 6.25%، والأقرب 8%. لكن الإجابة المظللة في ملف 2025 = <b>B. 12%</b>، ولا أعرف إن كان التظليل مفتاحًا رسميًا أو إجابة طالب', 'إذا أعطوك رسمًا فاقرأ القيمة من المنحنى عند 3.5. وإذا لم يوجد رسم فالعلم يقول ≈ 9%', 'GRAPH'),
  (16, 12, 'The principle of ___ states that the present is the key to the past.', 'A. original horizontality · B. superposition · C. faunal succession · D. uniformitarianism', 'D. Uniformitarianism', 'James Hutton: العمليات اليوم = العمليات في الماضي', '', 'DEF'),
  (17, 13, 'If the parent and daughter isotopes are both 50% of the total, how many half-lives have passed?', 'A. 0 · B. 1 · C. 2 · D. 3', 'B. 1', 'P:D = 1:1 = عمر نصف واحد = نقطة التقاطع في الرسم', '', 'GRAPH'),
  (18, 12, 'The principle of superposition states that ___.', 'A. younger strata overlie older strata · B. an intrusion is younger than the rock around it · C. the present is the key to the past · D. sediments are deposited horizontally', 'A. Younger strata overlie older strata', 'كل خيار = مبدأ مختلف: B = cross-cutting، C = uniformitarianism، D = original horizontality', 'اقرأ كل الخيارات: كلها مبادئ صحيحة، لكن واحدًا فقط اسمه superposition', 'DEF'),
@@ -41,8 +41,8 @@ F = [
  (21, 8, 'The volcanic neck is created:', 'A. during volcanic activity · B. after activity and sedimentation · C. after activity and the action of erosion · D. all correct', 'C. After volcanic activity + erosion', 'الصهارة تتصلب في القناة، ثم تعرّي التعرية المخروط اللين فيبقى العنق الصلب', 'ليس «All»: هنا خيار واحد فقط صحيح', 'LINK'),
  (22, 5, 'Body waves are seismic waves that ___.', 'A. cause most damage · B. are the last to arrive · C. spread out from the focus in all directions', 'C. Spread from the focus in all directions', 'P و S تنتشر داخل الأرض من البؤرة', 'A و B وصف موجات السطح (surface waves)', 'NOT'),
  (23, 2, 'Plate tectonics is a unifying idea that helps explain where and why there are ___ on Earth.', 'earthquakes · volcanoes · mountain belts · ridges & trenches · all', 'E. All of the answers are correct', 'جملة Tarbuck: النظرية تفسّر كل هذه المظاهر', '', 'ALL'),
- (24, 5, 'The Richter scale measures:', 'A. the smallest amplitude · B. the largest fault displacement · C. the energy released · D. the largest amplitude of seismic wave', 'D. The largest amplitude', 'ريختر = أكبر amplitude على الـ seismogram (مع تصحيح المسافة)', 'الطاقة تُحسب منها (×32 لكل درجة)، لكنها ليست ما يقيسه', 'DEF'),
- (25, 10, 'Chlorite and zeolite are associated with low-grade metamorphism, whereas staurolite is an index mineral for intermediate grades. (T/F)', '', 'T', 'Index minerals: chlorite (منخفض) ← garnet / staurolite (متوسط) ← sillimanite (عالٍ). المصدر: الكتاب (Tarbuck)، ولم أجد محاضرة التحول', 'لو قلبوها: staurolite = low grade، فهي F', 'FLIP'),
+ (24, 5, 'The Richter scale measures:', 'A. the smallest amplitude · B. the largest fault displacement · C. the energy released · D. the largest amplitude of seismic wave', 'D. The largest amplitude', 'ريختر = أكبر amplitude على الـ seismogram (مع تصحيح المسافة)', 'الطاقة = <b>Moment magnitude</b> (ملاحظة مكتوبة على ملف 2025)، أما ريختر فيقيس الـ amplitude', 'DEF'),
+ (25, 10, 'Chlorite and zeolite are associated with low-grade metamorphism, whereas staurolite is an index mineral for intermediate grades. (T/F)', '', 'T', 'Index minerals: chlorite (منخفض) ← garnet / staurolite (متوسط) ← sillimanite (عالٍ). ✓ الإجابة المظللة في ملف 2025 = True، ومطابقة للكتاب', 'لو قلبوها: staurolite = low grade، فهي F', 'FLIP'),
  (26, 2, 'Which of the following indicates the direction of plate motion?', 'A. trend of magnetic reversal patterns · B. depth of subducting slab · C. trend of oceanic trenches', 'A. Magnetic reversal patterns', 'الشرائط المغناطيسية متماثلة على جانبي الـ ridge، فتدل على اتجاه الابتعاد عنه', '', 'LINK'),
  (27, 7, 'Which pair of extrusive and intrusive rocks have the same chemical composition?', 'A. andesite–granite · B. basalt–diorite · C. basalt–gabbro · D. granite–gabbro', 'C. Basalt & gabbro', 'كلاهما mafic', 'نفس فكرة سؤال 6 بصيغة ثانية', 'ANA'),
  (28, 8, 'Which of the following is NOT decreasing the magma viscosity?', 'A. water · B. gas · C. silica · D. temperature', 'C. Silica', 'silica تزيد اللزوجة. أما الماء والغاز والحرارة فتُنقصها', 'NOT: ابحث عن الوحيد الذي يعمل عكس الباقي', 'NOT'),
@@ -73,6 +73,16 @@ def build():
 <div class="sub">المصدر: مجلد Drive «ERSC2101 ← Exam»: فاينل MCQ (غالبًا <b>Spring 2025</b>) + Quiz 1 Spring 2025 + ملاحظات الدكتورة. ⏱ حوالي 40 دقيقة.</div>
 <div class="box2">✅ <b>كل سؤال مع إجابته</b> (لا أسئلة بدون إجابة) · ☐ ضع ✓ إذا عرفته قبل النظر · <b>النمط</b> = أسلوب الصياغة (شرحه في الصفحة 2)<br>
 ⚠️ هذا <b>تحليل</b> لاختبار واحد ({N} سؤالًا ظاهرًا)، وليس توقعًا لأسئلة الغد. الأسئلة 1 و 10–13 و 20 <b>غير موجودة في الملف</b> (غالبًا كانت على رسم).</div></div>''']
+    B.append('<h2>0. ماذا تعلّمت من كل ملف يخص الدكتورة؟</h2><table class="q"><tr><th>الملف</th><th>أهم ما فيه لك</th></tr>'
+             + ''.join(f'<tr><td><b>{a}</b></td><td>{b}</td></tr>' for a, b in [
+               ('Course Outline (Dr. Amani = منسقة المقرر)', 'الفاينل <b>45%</b> · <b>نفس الـ 13 موضوعًا</b> في ملفاتك ✅ (لا يوجد Topic 11، فهو رحلة ميدانية) · الكتاب: <b>Tarbuck & Lutgens, Essentials of Geology</b> · الفاينل يقيس CLO1 و CLO2 و CLO3 فقط'),
+               ('ماذا يقيس الفاينل (CLO)', '<b>CLO1</b>: نظريات أصل الأرض + أنواع الصخور و<b>بيئتها التكتونية</b> + الصدوع والطيات مع الإجهاد (<b>tensional / compressional / shear</b>) · <b>CLO2</b>: مقاطع عرضية ورسم صدوع وطيات · <b>CLO3</b>: «كم ابن وكم أب ← كم سنة» · أما <b>CLO4</b> (التعرّف على الصخور) فهو <b>للمختبر فقط</b>'),
+               ('فاينل 2025 (MCQ)', 'كل الإجابات المظللة تطابق إجاباتي، <b>ما عدا سؤال 15</b> (انظر الجدول) · الأسئلة 1 و 10–13 و 20 غير موجودة حتى في الملف الأصلي'),
+               ('محاضراتها: التأريخ وعُمان (2024)', 'شرائح من Tarbuck مع صورها · عُمان: A / B / C + Tethys (تحقّقت منها في الملف 15)'),
+               ('ملاحظات الفصل الأول', 'أسئلة «لماذا»: مصدر الحرارة، لماذا الكواكب الخارجية أكبر، differentiation، S لا تمر في السائل'),
+               ('Lab 10: Dating', '<b>4 مبادئ</b>: horizontality، superposition، cross-cutting، و<b>inclusions</b> (الشظايا أقدم من الطبقة التي تحويها) · 3 أنواع unconformity · المعادلة t = (1/λ) ln(1 + D/P)، λ = 0.693 / HL (للمختبر غالبًا)'),
+               ('ملفات ملاحظاتها الكبيرة (4 ملفات)', '❌ صور ممسوحة 80–340 MB، لم أستطع قراءتها'),
+             ]) + '</table>')
     # 1. shares
     rows = ''
     for t in sorted(bp.TOPICS, key=lambda t: -new[t]):
@@ -107,7 +117,7 @@ def build():
     B.append('<h2>5. ⚠️ الأخطاء الأكثر احتمالًا (راجعها قبل الدخول)</h2><table class="q">'
              + ''.join(f'<tr><td class="ck">☐</td><td>{a}</td><td>{b}</td></tr>' for a, b in [
                ('Electron capture ↔ beta', 'capture: Z <b>−1</b> · beta: Z <b>+1</b> · الكتلة ثابتة في الاثنين · alpha: Z −2 و A −4'),
-               ('3.5 half-lives', 'بين 12.5% و 6.25%، أي ≈ <b>8–9%</b>، وليس 12%'),
+               ('3.5 half-lives', 'حسابيًا بين 12.5% و 6.25%، أي ≈ <b>8–9%</b>. ملف 2025 ظلّل 12% ⚠️، فاقرأ الرسم إن وُجد'),
                ('Felsic ↔ mafic', 'Felsic = silica عالية، لزج، <b>انفجاري</b>، بطيء · Mafic = سائل، هادئ، سريع'),
                ('Silica والماء في اللزوجة', 'Silica ↑ = لزوجة ↑ · الماء والغاز والحرارة ↑ = لزوجة ↓'),
                ('المبادئ الأربعة', 'Uniformitarianism = present key to past · Superposition = الأحدث فوق · Original horizontality = أفقي · Cross-cutting = القاطع أحدث'),
