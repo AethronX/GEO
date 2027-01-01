@@ -95,9 +95,9 @@ def key(n, E):
     q9 = E['q9']
     K.append('<h2 dir="ltr" style="text-align:left">Q9</h2>' + L(f'9.A <b>{e(q9["A"][1])}</b>{ref(q9["A"][2])}<br>9.B <b>{e(q9["B"][2])}</b><br>9.C 1. <b>{e(q9["C"][4])}</b> · 2. <b>{e(q9["C"][6])}</b> <span class="pg">T13-01 · T13-02</span>'))
     q10 = E['q10']
-    K.append('<h2 dir="ltr" style="text-align:left">Q10</h2>' + L(f'10.A <b>{e(q10["A"])}</b> <span class="tag nv">NEEDS VERIFICATION</span><br>10.B <b>{e(q10["B"][1])}</b>' + (' <span class="tag nv">NEEDS VERIFICATION</span>' if q10['B'][2] else '')
+    K.append('<h2 dir="ltr" style="text-align:left">Q10</h2>' + L(f'10.A <b>{e(q10["A"])}</b> <span class="pg">✓ lecture slides 7 &amp; 43</span><br>10.B <b>{e(q10["B"][1])}</b>' + (' <span class="tag nv">NEEDS VERIFICATION</span>' if q10['B'][2] else '')
              + f'<br>10.C <b>{e(q10["C"][1])}</b> <span class="pg">T14-04</span><br>10.D Draw pillows with <b>rounded convex tops</b> and <b>pointed (cusp) bases</b> that sag into the gaps between the pillows below, and an arrow “UP”. <span class="pg">T14-05</span>'))
-    K.append('<div class="note">⚠️ <b>NEEDS VERIFICATION</b> = لم أتأكد منها من محاضرات الدكتورة (خصوصًا أسماء سلاسل عُمان). راجعها من ملاحظاتك قبل الاختبار.</div>')
+    K.append('<div class="note">⚠️ <b>NEEDS VERIFICATION</b> = لم أتأكد منها من محاضرات الدكتورة (الصيغة الدقيقة لوصف الطيات). أسماء سلاسل عُمان تحققت منها من محاضرة Geology of Oman. راجعها من ملاحظاتك قبل الاختبار.</div>')
     bp.render(f'12_PRACTICE_FINAL_{n}_KEY', ''.join(K), f'Practice Final {n} — Key')
 
 if __name__ == '__main__':

@@ -114,8 +114,8 @@ def oman():
     s += f'<rect x="{x0}" y="170" width="90" height="28" fill="#e9e2ee" class="s"/>' + ''.join(f'<text x="{x0+6+(i%7)*12}" y="{182+(i//7)*11}" class="t">+</text>' for i in range(14))
     s += '<line x1="30" y1="96" x2="140" y2="96" stroke="#c0392b" stroke-width="1.8"/><line x1="30" y1="130" x2="140" y2="130" stroke="#c0392b" stroke-width="1.8"/><text x="2" y="133" class="r" font-size="8">thrust</text>'
     br = lambda y1, y2, t1, t2: f'<path d="M140,{y1} h6 v{y2-y1} h-6" class="s"/><text x="152" y="{(y1+y2)/2-2}" class="tb">{t1}</text><text x="152" y="{(y1+y2)/2+9}" class="t">{t2}</text>'
-    s += br(10, 45, 'Supersequence C', 'Tertiary (after emplacement)') + br(45, 130, 'Supersequence B', 'Semail ophiolite / metamorphic sole / Hawasina') + br(130, 198, 'Supersequence A', 'Hajar Supergroup over pre-Permian basement')
-    s += ''.join(f'<text x="{x0+45}" y="{y}" class="t" text-anchor="middle" fill="{c}">{t}</text>' for y, t, c in [(30, 'Tertiary limestone', '#1d2726'), (68, 'Semail ophiolite', '#fff'), (94, 'met. sole', '#fff'), (116, 'Hawasina', '#1d2726'), (153, 'Hajar Supergroup', '#1d2726'), (196, 'basement', '#1d2726')])
+    s += br(10, 45, 'Supersequence C', 'Tertiary (after emplacement)') + br(45, 130, 'Supersequence B', 'Semail ophiolite / metamorphic sole / Hawasina') + br(130, 198, 'Supersequence A', 'Hajar Supergroup over Pre-Permian')
+    s += ''.join(f'<text x="{x0+45}" y="{y}" class="t" text-anchor="middle" fill="{c}">{t}</text>' for y, t, c in [(30, 'Tertiary limestone', '#1d2726'), (68, 'Semail ophiolite', '#fff'), (94, 'met. sole', '#fff'), (116, 'Hawasina', '#1d2726'), (153, 'Hajar Supergroup', '#1d2726'), (196, 'Pre-Permian', '#1d2726')])
     return svg(s, '0 0 330 202')
 def rockcycle():
     def box(x, y, t, c): return f'<rect x="{x-38}" y="{y-11}" width="76" height="22" rx="6" fill="{c}" class="s"/><text x="{x}" y="{y+3}" class="tb" text-anchor="middle">{t}</text>'
@@ -180,7 +180,7 @@ X = [
  ('Pillow lava (way-up)', 'اللابة الوسائدية', 'draw', [(11, '10.D) Pillow lava is good indicator for the right way up. Draw a diagram to explain this statement.')], True,
   pillow(), 'convex rounded tops · pointed (cusp) bases · arrow “UP”', 'تتكون عندما تنفجر اللابة تحت الماء. القمة المستديرة تدل على الأعلى، والقاعدة المدببة تملأ الفراغ بين الوسائد تحتها.'),
  ('Oman tectono-stratigraphic column', 'عمود عُمان (السلاسل A و B و C)', 'q', [(11, 'Q10 (10 pts): fill in the supersequences'), (76, 'Final 2020: supersequences'), (136, 'Jabal Akhdar core = supersequence A'), (258, '(same)')], True,
-  oman(), 'C Tertiary · B Semail ophiolite + metamorphic sole + Hawasina · A Hajar Supergroup + basement', 'الأفيوليت فوق Hawasina وليس تحتها. ⚠ تأكد من الأسماء الدقيقة في ملاحظات الدكتورة (NEEDS VERIFICATION).'),
+  oman(), 'C Tertiary · B Semail ophiolite + metamorphic sole + Hawasina · A Hajar Supergroup + Pre-Permian (on the basement)', 'الأفيوليت فوق Hawasina وليس تحتها. ✓ تحققت من الأسماء في محاضرة Geology of Oman.'),
  ('Ophiolite column', 'تتابع الأفيوليت', 'q', [(11, 'Q10: complete the ophiolite sequence (final)'), (36, 'complete ophiolite sequence (online)')], True,
   ophiolite(), 'peridotite · Moho · layered gabbro · sheeted dykes · pillow lavas · chert', 'رتّب من الأسفل للأعلى، والطالب في الورقة رتّبه بالعكس.'),
  ('Cross-section: order of events & ages', 'المقطع الجيولوجي وترتيب الأحداث', 'q', [(9, 'Q7 (6 pts): ages of layers from dated lava & dikes (final)'), (4, 'dinosaur-bones sketch: closest age (final)'), (26, 'block diagram: cross-cutting statements'), (197, 'oldest / youngest unit')], True,

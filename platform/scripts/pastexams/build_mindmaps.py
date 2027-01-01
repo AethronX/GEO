@@ -97,14 +97,14 @@ M = {
   ('Basics', 0, ['Absolute (radiometric) dating uses <b>radioactive decay</b> (not osmosis)', 'C-14 half-life = 5730 yr'])],
  ['1:7 means 1/8 parent left = 3 half-lives, NOT 7', 'find n first, then multiply by the half-life']),
 14: ('Oman: C on top · B brought in · A at the base', [
-  ('Supersequences', 1, ['<b>C</b> = Tertiary (shallow-marine limestones)', '<b>B</b> = Semail Ophiolite (top) · metamorphic sole · Hawasina (bottom)', '<b>A</b> = Hajar Supergroup over pre-Permian basement · Jabal Akhdar = A']),
+  ('Supersequences', 1, ['<b>C</b> = Tertiary (shallow-marine limestones)', '<b>B</b> = Semail Ophiolite (top) · metamorphic sole · Hawasina (bottom)', '<b>A</b> = Hajar Supergroup over Pre-Permian (angular unconformity between them) · Jabal Akhdar = A']),
   ('Semail Ophiolite', 1, ['Piece of <b>Tethys</b> oceanic lithosphere (crust + upper mantle)', 'Pushed onto Arabia (obducted) in the Late Cretaceous', '<b>Chromite</b> in its peridotite (supersequence B)']),
   ('Ophiolite bottom → top', 1, ['<b>Peridotite</b> (harzburgite, mantle) → Moho', '<b>Layered gabbro</b> → <b>sheeted dykes</b>', '<b>Pillow lavas</b> → pelagic sediments / chert']),
   ('Pillow lava', 1, ['Rounded, <b>convex top</b>', 'Pointed (cusp) <b>base</b> sags into the gap below', '→ tells which way is <b>UP</b>']),
   ('Hawasina', 0, ['Deep-sea sediments', 'Pushed onto the Arabian margin with the ophiolite'])],
  ['the ophiolite lies ABOVE Hawasina, not below', 'order the ophiolite from the bottom: P-G-S-P-S']),
 }
-NV = {14: 'Oman names: NEEDS VERIFICATION against the doctor\'s slides'}
+NV = {}
 COL = ['#0e5a57', '#c0392b', '#2c5aa0', '#8e44ad', '#b9770e', '#1e8449', '#6c3483', '#a04000']
 CSS = '''@page{size:A4 landscape;margin:0}*{box-sizing:border-box}body{margin:0;font-family:Inter,Tajawal,sans-serif;color:#1d2726}
 .pg{width:297mm;height:210mm;position:relative;padding:7mm 8mm 6mm;break-after:page;overflow:hidden}

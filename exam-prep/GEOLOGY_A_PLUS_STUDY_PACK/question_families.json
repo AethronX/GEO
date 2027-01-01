@@ -3585,7 +3585,7 @@
   "answer": "FALSE — Semail ophiolite = Tethyan OCEANIC lithosphere (crust + upper mantle), obducted ~ Late Cretaceous",
   "why": "الأفيوليت = قطعة من الليثوسفير المحيطي (قشرة + وشاح علوي) من محيط التيثس، أُزيحت فوق الحافة العربية في أواخر الطباشيري.",
   "trap": "\"island arc\" بدل \"oceanic crust/lithosphere\".",
-  "verify": true,
+  "verify": false,
   "concept": "Semail ophiolite nature",
   "pages": [
    36,
@@ -3846,10 +3846,10 @@
   "id": "T14-01",
   "topic": 14,
   "type": "Diagram",
-  "answer": "C = Tertiary ; B = Hawasina + Semail Ophiolite (with metamorphic sole) ; A = Hajar Supergroup (upper) + pre-Permian basement/Huqf–Haima (lower)",
+  "answer": "C = Tertiary ; B = Semail Ophiolite (top) + Metamorphic Sole + Hawasina (bottom) ; A = Hajar Supergroup (top) + Pre-Permian (bottom), on the basement",
   "why": "سؤال 10 نقاط في النهائي: أكمل عمود السلاسل العليا (supersequences) في عُمان. A = الرصيف القاري (Hajar Supergroup فوق صخور ما قبل البرمي)، B = النابات المزاحة (Hawasina + Semail Ophiolite + metamorphic sole)، C = رسوبيات الحقب الثالث (Tertiary).",
   "trap": "ترتيب Hawasina فوق Ophiolite أو تحته: في الواقع Semail فوق Hawasina. والطالب كتب العكس.",
-  "verify": true,
+  "verify": false,
   "concept": "Oman supersequences A-B-C",
   "pages": [
    11,
@@ -4790,10 +4790,10 @@
   "id": "T14-07",
   "topic": 14,
   "type": "MCQ",
-  "answer": "a) Oman was covered by sea (shallow-marine limestones) ; g049 two words → likely \"Hajar Supergroup\" (carbonate shelf) — NEEDS VERIFICATION",
+  "answer": "a) Oman was covered by sea (shallow-marine limestones) ; two words → \"Hajar Supergroup\" (shallow-water carbonates on the continental shelf)",
   "why": "صخور Tertiary في عُمان: حجر جيري بحري ضحل، ترسّب بعد إزاحة الأفيوليت.",
   "trap": "",
-  "verify": true,
+  "verify": false,
   "concept": "Tertiary of Oman",
   "pages": [
    49,
@@ -5820,7 +5820,7 @@
   "answer": "A (supersequence A — autochthonous shelf/basement exposed in the dome)",
   "why": "جبل أخضر قبة تكشف صخور supersequence A (الحجر الجيري لـ Hajar Supergroup فوق صخور ما قبل البرمي) من تحت النابات.",
   "trap": "",
-  "verify": true,
+  "verify": false,
   "concept": "Jabal Akhdar",
   "pages": [
    136,
